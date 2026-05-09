@@ -1,0 +1,2001 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for TriCore: C compiler v6.2r2 Build 18041957 SN 53216552"
+	.compiler_invocation	"ctc -f cc3180a --dep-file=iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\.Ifx_LutAtan2F32.o.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc23x -D__CPU_TC23X__ --core=tc1.6.x --fp-model=+float -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config\\Common -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader\\CANTP -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS\\Flah_app -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Cfg_Illd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Communication -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Main -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\brd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\CAN -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\custom_delay -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\ScuClock -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\STM -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Tmr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Build -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\CStart -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A\\_Reg -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\_Utilities -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -g2 --make-target=iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.o -t4 --language=-gcc,-volatile,+strings,-kanji --default-near-size=8 -O2 --default-a1-size=0 --default-a0-size=0 --source --align=0 --compact-max-size=200 --switch=auto --error-limit=42 -o iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.src ..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c"
+	.compiler_name		"ctc"
+	;source	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c'
+
+	
+$TC16X
+	.sdecl	'.zrodata.Ifx_LutAtan2F32..1.cnt',data,rom
+	.sect	'.zrodata.Ifx_LutAtan2F32..1.cnt'
+	.align	2
+.1.cnt:	.type	object
+	.size	.1.cnt,4
+	.word	-1068953637
+	.sdecl	'.zrodata.Ifx_LutAtan2F32..2.cnt',data,rom
+	.sect	'.zrodata.Ifx_LutAtan2F32..2.cnt'
+	.align	2
+.2.cnt:	.type	object
+	.size	.2.cnt,4
+	.word	-1077342245
+	.sdecl	'.zrodata.Ifx_LutAtan2F32..3.cnt',data,rom
+	.sect	'.zrodata.Ifx_LutAtan2F32..3.cnt'
+	.align	2
+.3.cnt:	.type	object
+	.size	.3.cnt,4
+	.word	1078530011
+	.sdecl	'.zrodata.Ifx_LutAtan2F32..4.cnt',data,rom
+	.sect	'.zrodata.Ifx_LutAtan2F32..4.cnt'
+	.align	2
+.4.cnt:	.type	object
+	.size	.4.cnt,4
+	.word	1070141403
+	
+	.sdecl	'.text.Ifx_LutAtan2F32.Ifx_LutAtan2F32_init',code,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.text.Ifx_LutAtan2F32.Ifx_LutAtan2F32_init'
+	.align	2
+	
+	.global	Ifx_LutAtan2F32_init
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     1  /**
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     2   * \file Ifx_LutAtan2F32.c
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     3   * \brief ATAN2 lookup functions with fixed-point angle data type
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     4   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     5   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     6   * \version disabled
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     7   * \copyright Copyright (c) 2013 Infineon Technologies AG. All rights reserved.
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     8   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	     9   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    10   *                                 IMPORTANT NOTICE
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    11   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    12   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    13   * Use of this file is subject to the terms of use agreed between (i) you or 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    14   * the company in which ordinary course of business you are acting and (ii) 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    15   * Infineon Technologies AG or its licensees. If and as long as no such 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    16   * terms of use are agreed, use of this file is subject to following:
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    17  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    18  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    19   * Boost Software License - Version 1.0 - August 17th, 2003
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    20  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    21   * Permission is hereby granted, free of charge, to any person or 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    22   * organization obtaining a copy of the software and accompanying 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    23   * documentation covered by this license (the "Software") to use, reproduce,
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    24   * display, distribute, execute, and transmit the Software, and to prepare
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    25   * derivative works of the Software, and to permit third-parties to whom the 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    26   * Software is furnished to do so, all subject to the following:
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    27  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    28   * The copyright notices in the Software and this entire statement, including
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    29   * the above license grant, this restriction and the following disclaimer, must
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    30   * be included in all copies of the Software, in whole or in part, and all
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    31   * derivative works of the Software, unless such copies or derivative works are
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    32   * solely in the form of machine-executable object code generated by a source
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    33   * language processor.
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    34  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    35   * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    36   * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    37   * FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    38   * SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    39   * FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    40   * ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    41   * DEALINGS IN THE SOFTWARE.
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    42  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    43   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    44   */
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    45  #include "Ifx_LutAtan2F32.h"
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    46  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    47  #include <math.h>
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    48  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    49  void Ifx_LutAtan2F32_init(void)
+; Function Ifx_LutAtan2F32_init
+.L33:
+Ifx_LutAtan2F32_init:	.type	func
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    50  {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    51  #if IFX_LUT_TABLE_CONST == 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    52      {   /* generate arctan table */
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    53          sint32  k;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    54          float32 Step, value;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    55          Step = (double)IFX_LUT_ATAN_LIMIT_LOW / IFX_LUT_ATAN_SIZE_LOW;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    56  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    57          for (k = 0; k < IFX_LUTATAN2F32_SIZE; k++)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    58          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    59              Ifx_g_LutAtan2F32_FxpAngle_table[k] = IFX_LUT_F32_TO_FXPANGLE(atanf(k / Step));
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    60          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    61      }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    62  #endif
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    63  }
+	ret
+.L99:
+	
+__Ifx_LutAtan2F32_init_function_end:
+	.size	Ifx_LutAtan2F32_init,__Ifx_LutAtan2F32_init_function_end-Ifx_LutAtan2F32_init
+.L58:
+	; End of function
+	
+	.sdecl	'.text.Ifx_LutAtan2F32.Ifx_LutAtan2F32_fxpAngle',code,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.text.Ifx_LutAtan2F32.Ifx_LutAtan2F32_fxpAngle'
+	.align	2
+	
+	.global	Ifx_LutAtan2F32_fxpAngle
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    64  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    65  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    66  IFX_INLINE Ifx_Lut_FxpAngle Ifx_LutAtan2F32_fxpAnglePrivate(float32 valf)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    67  {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    68      uint32 vali;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    69      valf = IFX_LUTATAN2F32_SIZE * valf;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    70      vali = (uint32)valf;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    71  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    72      if ((valf - (float32)vali) > 0.5)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    73      {   /* Round to nearest */
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    74          vali++;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    75      }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    76  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    77      return Ifx_g_LutAtan2F32_FxpAngle_table[vali];
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    78  }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    79  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    80  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    81  IFX_INLINE float32 Ifx_LutAtan2F32_float32Private(float32 val)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    82  {   /* FIXME round to nearest ?? */
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    83      return Ifx_g_LutAtan2F32_table[(int)(val * IFX_LUTATAN2F32_SIZE)];
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    84  }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    85  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    86  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    87  Ifx_Lut_FxpAngle Ifx_LutAtan2F32_fxpAngle(float32 x, float32 y)
+; Function Ifx_LutAtan2F32_fxpAngle
+.L35:
+Ifx_LutAtan2F32_fxpAngle:	.type	func
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    88  {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    89      Ifx_Lut_FxpAngle angle;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    90      float32          fx = (float32)x;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    91      float32          fy = (float32)y;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    92  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    93      if (y < 0)
+	mov	d15,#0
+.L168:
+	cmp.f	d0,d5,d15
+.L169:
+	jz.t	d0:0,.L2
+.L170:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    94      {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    95          if (x < 0)
+	cmp.f	d15,d4,d15
+	movh.a	a15,#@his(Ifx_g_LutAtan2F32_FxpAngle_table)
+.L171:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    96          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    97              if (-y < -x)
+	insn.t	d1,d5:31,d5:31
+	lea	a15,[a15]@los(Ifx_g_LutAtan2F32_FxpAngle_table)
+.L107:
+	movh	d0,#17536
+.L172:
+	movh	d3,#16128
+.L108:
+	jz.t	d15:0,.L3
+.L173:
+	insn.t	d15,d4:31,d4:31
+.L174:
+	cmp.f	d2,d1,d15
+.L175:
+	jz.t	d2:0,.L4
+.L113:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    98              {   // 180 .. 225 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	    99                  angle = -IFX_LUT_ANGLE_PI + Ifx_LutAtan2F32_fxpAnglePrivate(-fy / -fx);
+	div.f	d15,d1,d15
+.L176:
+	fcall	.cocofun_5
+.L114:
+	addi	d15,d15,#-2048
+	j	.L5
+.L4:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   100              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   101              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   102              {   // 225 .. 270 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   103                  angle = -(IFX_LUT_ANGLE_PI / 2) - Ifx_LutAtan2F32_fxpAnglePrivate(-fx / -fy);
+	div.f	d15,d15,d1
+.L177:
+	mul.f	d15,d15,d0
+.L178:
+	ftouz	d0,d15
+.L146:
+	utof	d1,d0
+.L179:
+	sub.f	d15,d15,d1
+.L180:
+	cmp.f	d15,d15,d3
+	extr.u	d15,d15,#2,#1
+.L181:
+	add	d0,d15
+.L182:
+	addsc.a	a15,a15,d0,#2
+.L119:
+	mov	d15,#-1024
+	j	.L6
+.L3:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   104              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   105          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   106          else // x >= 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   107          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   108              if (-y < x)
+	cmp.f	d15,d1,d4
+.L183:
+	jz.t	d15:0,.L7
+.L121:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   109              { // 315 .. 360 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   110                  angle = -Ifx_LutAtan2F32_fxpAnglePrivate(-fy / fx); // ok
+	div.f	d15,d1,d4
+.L184:
+	fcall	.cocofun_5
+.L122:
+	rsub	d15,#0
+	j	.L8
+.L7:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   111              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   112              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   113              {                                                         // 225 .. 270 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   114                  angle = -(IFX_LUT_ANGLE_PI / 2) + Ifx_LutAtan2F32_fxpAnglePrivate(fx / -fy);
+	div.f	d15,d4,d1
+.L185:
+	fcall	.cocofun_5
+.L124:
+	addi	d15,d15,#-1024
+	j	.L9
+.L2:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   115              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   116          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   117      }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   118      else // y >= 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   119      {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   120          if (x < 0)
+	cmp.f	d15,d4,d15
+	movh.a	a15,#@his(Ifx_g_LutAtan2F32_FxpAngle_table)
+.L115:
+	movh	d0,#17536
+	lea	a15,[a15]@los(Ifx_g_LutAtan2F32_FxpAngle_table)
+.L186:
+	movh	d2,#16128
+.L116:
+	jz.t	d15:0,.L10
+.L187:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   121          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   122              if (y < -x)
+	insn.t	d15,d4:31,d4:31
+.L188:
+	cmp.f	d1,d5,d15
+.L189:
+	jz.t	d1:0,.L11
+.L126:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   123              {                                                                                 // 135 .. 180 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   124                  angle = IFX_LUT_ANGLE_PI - Ifx_LutAtan2F32_fxpAnglePrivate(fy / -fx);       // ok
+	div.f	d15,d5,d15
+.L190:
+	fcall	.cocofun_9
+.L127:
+	mov	d15,#2048
+	j	.L12
+.L11:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   125              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   126              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   127              {                                                                                 // 90 .. 135 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   128                  angle = (IFX_LUT_ANGLE_PI / 2) + Ifx_LutAtan2F32_fxpAnglePrivate(-fx / fy); // ok
+	div.f	d15,d15,d5
+.L191:
+	fcall	.cocofun_6
+.L130:
+	addi	d15,d15,#1024
+	j	.L13
+.L10:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   129              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   130          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   131          else // x >= 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   132          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   133              if (y < x)
+	cmp.f	d15,d5,d4
+	jnz.t	d15:0,.L14
+.L133:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   134              {                                                                                // 0 .. 45 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   135                  angle = Ifx_LutAtan2F32_fxpAnglePrivate(fy / fx);                          // ok
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   136              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   137              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   138              {                                                                                // 45 .. 90 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   139                  angle = (IFX_LUT_ANGLE_PI / 2) - Ifx_LutAtan2F32_fxpAnglePrivate(fx / fy); // ok
+	div.f	d15,d4,d5
+.L192:
+	fcall	.cocofun_9
+.L134:
+	mov	d15,#1024
+.L6:
+.L12:
+	ld.w	d0,[a15]
+.L136:
+	sub	d15,d0
+	j	.L15
+.L14:
+	div.f	d15,d5,d4
+.L193:
+	fcall	.cocofun_6
+.L15:
+.L13:
+.L9:
+.L8:
+.L5:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   140              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   141          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   142      }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   143  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   144      return angle & (IFX_LUT_ANGLE_RESOLUTION - 1);
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   145  }
+	insert	d2,d15,#0,#12,#20
+	ret
+.L101:
+	
+__Ifx_LutAtan2F32_fxpAngle_function_end:
+	.size	Ifx_LutAtan2F32_fxpAngle,__Ifx_LutAtan2F32_fxpAngle_function_end-Ifx_LutAtan2F32_fxpAngle
+.L63:
+	; End of function
+	
+	.sdecl	'.text.Ifx_LutAtan2F32..cocofun_9',code,cluster('.cocofun_9')
+	.sect	'.text.Ifx_LutAtan2F32..cocofun_9'
+	.align	2
+; Function .cocofun_9
+.L37:
+.cocofun_9:	.type	func
+; Function body .cocofun_9, coco_iter:1
+	fcall	.cocofun_10
+.L149:
+	cmp.f	d0,d0,d2
+.L148:
+	extr.u	d0,d0,#2,#1
+.L254:
+	add	d15,d0
+.L255:
+	addsc.a	a15,a15,d15,#2
+	fret
+.L93:
+	; End of function
+	.sdecl	'.text.Ifx_LutAtan2F32..cocofun_10',code,cluster('.cocofun_10')
+	.sect	'.text.Ifx_LutAtan2F32..cocofun_10'
+	.align	2
+; Function .cocofun_10
+.L39:
+.cocofun_10:	.type	func
+; Function body .cocofun_10, coco_iter:2
+	mul.f	d0,d15,d0
+.L260:
+	ftouz	d15,d0
+.L144:
+	utof	d1,d15
+.L261:
+	sub.f	d0,d0,d1
+	fret
+.L98:
+	; End of function
+	.sdecl	'.text.Ifx_LutAtan2F32..cocofun_6',code,cluster('.cocofun_6')
+	.sect	'.text.Ifx_LutAtan2F32..cocofun_6'
+	.align	2
+; Function .cocofun_6
+.L41:
+.cocofun_6:	.type	func
+; Function body .cocofun_6, coco_iter:0
+	fcall	.cocofun_9
+.L150:
+	ld.w	d15,[a15]
+.L151:
+	fret
+.L78:
+	; End of function
+	.sdecl	'.text.Ifx_LutAtan2F32..cocofun_5',code,cluster('.cocofun_5')
+	.sect	'.text.Ifx_LutAtan2F32..cocofun_5'
+	.align	2
+; Function .cocofun_5
+.L43:
+.cocofun_5:	.type	func
+; Function body .cocofun_5, coco_iter:0
+	fcall	.cocofun_10
+.L145:
+	cmp.f	d0,d0,d3
+	extr.u	d0,d0,#2,#1
+.L234:
+	add	d15,d0
+.L235:
+	addsc.a	a15,a15,d15,#2
+	ld.w	d15,[a15]
+.L147:
+	fret
+.L73:
+	; End of function
+	.sdecl	'.text.Ifx_LutAtan2F32.Ifx_LutAtan2F32_float32',code,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.text.Ifx_LutAtan2F32.Ifx_LutAtan2F32_float32'
+	.align	2
+	
+	.global	Ifx_LutAtan2F32_float32
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   146  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   147  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   148  float32 Ifx_LutAtan2F32_float32(float32 y, float32 x)
+; Function Ifx_LutAtan2F32_float32
+.L45:
+Ifx_LutAtan2F32_float32:	.type	func
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   149  {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   150      float32 angle;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   151  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   152      if (y < 0)
+	mov	d15,#0
+.L198:
+	cmp.f	d0,d4,d15
+.L199:
+	jz.t	d0:0,.L17
+.L200:
+	fcall	.cocofun_8
+.L201:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   153      {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   154          if (x < 0)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   155          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   156              if (-y < -x)
+	insn.t	d1,d4:31,d4:31
+.L202:
+	cmp.f	d15,d5,d15
+.L203:
+	jz.t	d15:0,.L18
+.L204:
+	insn.t	d15,d5:31,d5:31
+.L205:
+	cmp.f	d2,d1,d15
+.L206:
+	jz.t	d2:0,.L19
+.L207:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   157              {   // 180 .. 225 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   158                  angle = -IFX_PI + Ifx_LutAtan2F32_float32Private(-y / -x);
+	div.f	d15,d1,d15
+.L208:
+	mul.f	d15,d15,d0
+	ld.w	d0,.1.cnt
+.L209:
+	j	.L20
+.L19:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   159              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   160              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   161              {   // 225 .. 270 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   162                  angle = -(IFX_PI / 2) - Ifx_LutAtan2F32_float32Private(-x / -y);
+	div.f	d15,d15,d1
+	ld.w	d2,.2.cnt
+.L152:
+	fcall	.cocofun_7
+.L153:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   163              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   164          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   165          else // x >= 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   166          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   167              if (-y < x)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   168              { // 315 .. 360 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   169                  angle = -Ifx_LutAtan2F32_float32Private(-y / x); // ok
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   170              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   171              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   172              {                                                      // 225 .. 270 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   173                  angle = -(IFX_PI / 2) + Ifx_LutAtan2F32_float32Private(x / -y);
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   174              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   175          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   176      }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   177      else // y >= 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   178      {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   179          if (x < 0)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   180          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   181              if (y < -x)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   182              {                                                                    // 135 .. 180 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   183                  angle = IFX_PI - Ifx_LutAtan2F32_float32Private(y / -x);       // ok
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   184              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   185              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   186              {                                                                    // 90 .. 135 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   187                  angle = (IFX_PI / 2) + Ifx_LutAtan2F32_float32Private(-x / y); // ok
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   188              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   189          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   190          else // x >= 0
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   191          {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   192              if (y < x)
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   193              {                                                                   // 0 .. 45 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   194                  angle = Ifx_LutAtan2F32_float32Private(y / x);                // ok
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   195              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   196              else
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   197              {                                                                   // 45 .. 90 deg
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   198                  angle = (IFX_PI / 2) - Ifx_LutAtan2F32_float32Private(x / y); // ok
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   199              }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   200          }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   201      }
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   202  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   203      return angle;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\SysSe\Math\Ifx_LutAtan2F32.c	   204  }
+	sub.f	d2,d2,d15
+	ret
+.L18:
+	cmp.f	d15,d1,d5
+.L210:
+	jz.t	d15:0,.L22
+.L211:
+	div.f	d15,d1,d5
+.L212:
+	fcall	.cocofun_7
+.L213:
+	insn.t	d2,d15:31,d15:31
+	ret
+.L22:
+	div.f	d15,d5,d1
+.L214:
+	mul.f	d15,d15,d0
+	ld.w	d0,.2.cnt
+.L215:
+	j	.L24
+.L17:
+	fcall	.cocofun_8
+.L216:
+	cmp.f	d15,d5,d15
+.L217:
+	jz.t	d15:0,.L25
+.L218:
+	insn.t	d15,d5:31,d5:31
+.L219:
+	cmp.f	d1,d4,d15
+.L220:
+	jz.t	d1:0,.L26
+.L221:
+	ld.w	d1,.3.cnt
+.L222:
+	div.f	d15,d4,d15
+	j	.L27
+.L26:
+	div.f	d15,d15,d4
+.L223:
+	mul.f	d15,d15,d0
+	ld.w	d0,.4.cnt
+.L20:
+.L24:
+	ftoiz	d15,d15
+.L224:
+	addsc.a	a15,a15,d15,#2
+	ld.w	d15,[a15]
+.L225:
+	add.f	d2,d15,d0
+	ret
+.L25:
+	cmp.f	d15,d4,d5
+	jnz.t	d15:0,.L29
+.L226:
+	div.f	d15,d5,d4
+	ld.w	d1,.4.cnt
+.L27:
+	fcall	.cocofun_7
+.L154:
+	sub.f	d2,d1,d15
+	ret
+.L29:
+	div.f	d15,d4,d5
+.L227:
+	mul.f	d15,d15,d0
+.L228:
+	ftoiz	d15,d15
+.L229:
+	addsc.a	a15,a15,d15,#2
+	ld.w	d2,[a15]
+.L155:
+	ret
+.L139:
+	
+__Ifx_LutAtan2F32_float32_function_end:
+	.size	Ifx_LutAtan2F32_float32,__Ifx_LutAtan2F32_float32_function_end-Ifx_LutAtan2F32_float32
+.L68:
+	; End of function
+	
+	.sdecl	'.text.Ifx_LutAtan2F32..cocofun_8',code,cluster('.cocofun_8')
+	.sect	'.text.Ifx_LutAtan2F32..cocofun_8'
+	.align	2
+; Function .cocofun_8
+.L47:
+.cocofun_8:	.type	func
+; Function body .cocofun_8, coco_iter:0
+	movh	d0,#17536
+	movh.a	a15,#@his(Ifx_g_LutAtan2F32_table)
+	lea	a15,[a15]@los(Ifx_g_LutAtan2F32_table)
+	fret
+.L88:
+	; End of function
+	.sdecl	'.text.Ifx_LutAtan2F32..cocofun_7',code,cluster('.cocofun_7')
+	.sect	'.text.Ifx_LutAtan2F32..cocofun_7'
+	.align	2
+; Function .cocofun_7
+.L49:
+.cocofun_7:	.type	func
+; Function body .cocofun_7, coco_iter:0
+	mul.f	d15,d15,d0
+.L244:
+	ftoiz	d15,d15
+.L245:
+	addsc.a	a15,a15,d15,#2
+	ld.w	d15,[a15]
+	fret
+.L83:
+	; End of function
+	.calls	'Ifx_LutAtan2F32_fxpAngle','.cocofun_5'
+	.calls	'Ifx_LutAtan2F32_fxpAngle','.cocofun_9'
+	.calls	'Ifx_LutAtan2F32_fxpAngle','.cocofun_6'
+	.calls	'.cocofun_9','.cocofun_10'
+	.calls	'.cocofun_6','.cocofun_9'
+	.calls	'.cocofun_5','.cocofun_10'
+	.calls	'Ifx_LutAtan2F32_float32','.cocofun_8'
+	.calls	'Ifx_LutAtan2F32_float32','.cocofun_7'
+	.calls	'Ifx_LutAtan2F32_init','',0
+	.calls	'Ifx_LutAtan2F32_fxpAngle','',0
+	.calls	'.cocofun_9','',0
+	.calls	'.cocofun_10','',0
+	.calls	'.cocofun_6','',0
+	.calls	'.cocofun_5','',0
+	.calls	'Ifx_LutAtan2F32_float32','',0
+	.calls	'.cocofun_8','',0
+	.extern	Ifx_g_LutAtan2F32_FxpAngle_table
+	.extern	Ifx_g_LutAtan2F32_table
+	.calls	'.cocofun_7','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L51:
+	.word	1109
+	.half	3
+	.word	.L52
+	.byte	4
+.L50:
+	.byte	1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L53
+	.byte	2,1,1,3
+	.word	192
+	.byte	4
+	.byte	'Ifx__jump_and_link',0,3,1,61,17,1,1,5
+	.byte	'fun',0,1,61,43
+	.word	195
+	.byte	6,0,7
+	.byte	'__fract',0,4,128,1
+.L102:
+	.byte	7
+	.byte	'float',0,4,4,8
+	.byte	'Ifx__float_to_fract',0,3,1,152,2,18
+	.word	240
+	.byte	1,1,5
+	.byte	'a',0,1,152,2,44
+	.word	252
+	.byte	6,0,7
+	.byte	'unsigned long long int',0,8,7,9
+	.byte	'void',0,3
+	.word	332
+	.byte	8
+	.byte	'__ld64',0,3,2,135,1,19
+	.word	306
+	.byte	1,1,5
+	.byte	'addr',0,2,135,1,32
+	.word	338
+	.byte	6,0,4
+	.byte	'__st64',0,3,2,143,1,17,1,1,5
+	.byte	'addr',0,2,143,1,30
+	.word	338
+	.byte	5
+	.byte	'value',0,2,143,1,43
+	.word	306
+	.byte	6,0
+.L100:
+	.byte	7
+	.byte	'long int',0,4,5
+.L106:
+	.byte	8
+	.byte	'Ifx_LutAtan2F32_fxpAnglePrivate',0,3,3,66,29
+	.word	424
+	.byte	1,1
+.L109:
+	.byte	5
+	.byte	'valf',0,3,66,69
+	.word	252
+.L111:
+	.byte	6,0,8
+	.byte	'Ifx_LutAtan2F32_float32Private',0,3,3,81,20
+	.word	252
+	.byte	1,1,5
+	.byte	'val',0,3,81,59
+	.word	252
+	.byte	6,0,10
+	.word	200
+	.byte	11
+	.word	226
+	.byte	6,0,10
+	.word	261
+	.byte	11
+	.word	293
+	.byte	6,0,10
+	.word	343
+	.byte	11
+	.word	362
+	.byte	6,0,10
+	.word	378
+	.byte	11
+	.word	393
+	.byte	11
+	.word	407
+	.byte	6,0
+.L117:
+	.byte	7
+	.byte	'unsigned long int',0,4,7,10
+	.word	436
+	.byte	11
+	.word	479
+	.byte	6,0,10
+	.word	494
+	.byte	11
+	.word	536
+	.byte	6,0,7
+	.byte	'short int',0,2,5,12
+	.byte	'__wchar_t',0,3,1,1
+	.word	648
+	.byte	7
+	.byte	'unsigned int',0,4,7,12
+	.byte	'__size_t',0,3,1,1
+	.word	679
+	.byte	7
+	.byte	'int',0,4,5,12
+	.byte	'__ptrdiff_t',0,3,1,1
+	.word	712
+	.byte	13,1,3
+	.word	739
+	.byte	12
+	.byte	'__codeptr',0,3,1,1
+	.word	741
+	.byte	7
+	.byte	'unsigned char',0,1,8,12
+	.byte	'uint8',0,4,105,29
+	.word	764
+	.byte	7
+	.byte	'unsigned short int',0,2,7,12
+	.byte	'uint16',0,4,109,29
+	.word	795
+	.byte	12
+	.byte	'uint32',0,4,113,29
+	.word	603
+	.byte	12
+	.byte	'uint64',0,4,118,29
+	.word	306
+	.byte	12
+	.byte	'sint16',0,4,126,29
+	.word	648
+	.byte	12
+	.byte	'sint32',0,4,131,1,29
+	.word	424
+	.byte	7
+	.byte	'long long int',0,8,5,12
+	.byte	'sint64',0,4,138,1,29
+	.word	893
+	.byte	12
+	.byte	'float32',0,4,167,1,29
+	.word	252
+	.byte	12
+	.byte	'pvoid',0,5,57,28
+	.word	338
+	.byte	12
+	.byte	'Ifx_TickTime',0,5,79,28
+	.word	893
+	.byte	12
+	.byte	'Ifx_Lut_FxpAngle',0,6,84,16
+	.word	424
+	.byte	14,132,32
+	.word	424
+	.byte	15,128,8,0,16
+	.word	1003
+	.byte	17
+	.byte	'Ifx_g_LutAtan2F32_FxpAngle_table',0,7,60,43
+	.word	1014
+	.byte	1,1,14,132,32
+	.word	252
+	.byte	15,128,8,0,16
+	.word	1062
+	.byte	17
+	.byte	'Ifx_g_LutAtan2F32_table',0,7,61,43
+	.word	1073
+	.byte	1,1,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L52:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,21,0,54,15,39,12,0,0,3,15,0,73,19,0,0,4,46,1,3,8,32,13
+	.byte	58,15,59,15,57,15,54,15,39,12,0,0,5,5,0,3,8,58,15,59,15,57,15,73,19,0,0,6,11,0,0,0,7,36,0,3,8,11,15,62
+	.byte	15,0,0,8,46,1,3,8,32,13,58,15,59,15,57,15,73,19,54,15,39,12,0,0,9,59,0,3,8,0,0,10,46,1,49,19,0,0,11,5
+	.byte	0,49,19,0,0,12,22,0,3,8,58,15,59,15,57,15,73,19,0,0,13,21,0,54,15,0,0,14,1,1,11,15,73,19,0,0,15,33,0,47
+	.byte	15,0,0,16,38,0,73,19,0,0,17,52,0,3,8,58,15,59,15,57,15,73,19,63,12,60,12,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L53:
+	.word	.L157-.L156
+.L156:
+	.half	3
+	.word	.L159-.L158
+.L158:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std',0
+	.byte	0
+	.byte	'IfxCpu_IntrinsicsTasking.h',0,1,0,0
+	.byte	'IfxCpu_Intrinsics.h',0,1,0,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0
+	.byte	'Platform_Types.h',0,1,0,0
+	.byte	'Ifx_Types.h',0,1,0,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_Lut.h',0,0,0,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.h',0,0,0,0,0
+.L159:
+.L157:
+	.sdecl	'.debug_info',debug,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.debug_info'
+.L54:
+	.word	248
+	.half	3
+	.word	.L55
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L57,.L56
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'Ifx_LutAtan2F32_init',0,1,49,6,1,1,1
+	.word	.L33,.L99,.L32
+	.byte	4
+	.word	.L33,.L99
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.debug_abbrev'
+.L55:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.debug_line'
+.L56:
+	.word	.L161-.L160
+.L160:
+	.half	3
+	.word	.L163-.L162
+.L162:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L163:
+	.byte	5,1,7,0,5,2
+	.word	.L33
+	.byte	3,62,1,7,9
+	.half	.L58-.L33
+	.byte	0,1,1
+.L161:
+	.sdecl	'.debug_ranges',debug,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.debug_ranges'
+.L57:
+	.word	-1,.L33,0,.L58-.L33,0,0
+	.sdecl	'.debug_info',debug,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.debug_info'
+.L59:
+	.word	788
+	.half	3
+	.word	.L60
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L62,.L61
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'Ifx_LutAtan2F32_fxpAngle',0,1,87,18
+	.word	.L100
+	.byte	1,1,1
+	.word	.L35,.L101,.L34
+	.byte	4
+	.byte	'x',0,1,87,51
+	.word	.L102,.L103
+	.byte	4
+	.byte	'y',0,1,87,62
+	.word	.L102,.L104
+	.byte	5
+	.word	.L35,.L101
+	.byte	6
+	.byte	'angle',0,1,89,22
+	.word	.L100,.L105
+	.byte	7
+	.word	.L106,.L107,.L108
+	.byte	8
+	.word	.L109,.L110
+	.byte	9
+	.word	.L111,.L112
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L118
+	.byte	0,0,7
+	.word	.L106,.L113,.L114
+	.byte	8
+	.word	.L109,.L110
+	.byte	0,7
+	.word	.L106,.L4,.L119
+	.byte	8
+	.word	.L109,.L110
+	.byte	10
+	.word	.L111,.L4,.L119
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L120
+	.byte	0,0,7
+	.word	.L106,.L121,.L122
+	.byte	8
+	.word	.L109,.L110
+	.byte	10
+	.word	.L111,.L121,.L122
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L123
+	.byte	0,0,7
+	.word	.L106,.L7,.L124
+	.byte	8
+	.word	.L109,.L110
+	.byte	10
+	.word	.L111,.L7,.L124
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L125
+	.byte	0,0,7
+	.word	.L106,.L115,.L116
+	.byte	8
+	.word	.L109,.L110
+	.byte	0,7
+	.word	.L106,.L126,.L127
+	.byte	8
+	.word	.L109,.L110
+	.byte	9
+	.word	.L111,.L128
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L129
+	.byte	0,0,7
+	.word	.L106,.L11,.L130
+	.byte	8
+	.word	.L109,.L110
+	.byte	9
+	.word	.L111,.L131
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L132
+	.byte	0,0,7
+	.word	.L106,.L133,.L134
+	.byte	8
+	.word	.L109,.L110
+	.byte	9
+	.word	.L111,.L135
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L137
+	.byte	0,0,7
+	.word	.L106,.L12,.L136
+	.byte	8
+	.word	.L109,.L110
+	.byte	0,7
+	.word	.L106,.L14,.L5
+	.byte	8
+	.word	.L109,.L110
+	.byte	10
+	.word	.L111,.L14,.L5
+	.byte	6
+	.byte	'vali',0,1,68,12
+	.word	.L117,.L138
+	.byte	0,0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.debug_abbrev'
+.L60:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,7,29,1,49,16,17,1,18,1,0,0,8,5,0,49,16,2,6,0,0,9,11,1,49,16,85
+	.byte	6,0,0,10,11,1,49,16,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.debug_line'
+.L61:
+	.word	.L165-.L164
+.L164:
+	.half	3
+	.word	.L167-.L166
+.L166:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L167:
+	.byte	5,13,7,0,5,2
+	.word	.L35
+	.byte	3,220,0,1,5,11,9
+	.half	.L168-.L35
+	.byte	1,5,5,9
+	.half	.L169-.L168
+	.byte	1,5,15,7,9
+	.half	.L170-.L169
+	.byte	3,2,1,5,12,3,110,1,5,17,9
+	.half	.L171-.L170
+	.byte	3,20,1,5,12,3,108,1,9
+	.half	.L107-.L171
+	.byte	3,120,1,5,34,9
+	.half	.L172-.L107
+	.byte	3,3,1,5,9,9
+	.half	.L108-.L172
+	.byte	3,23,1,5,22,7,9
+	.half	.L173-.L108
+	.byte	3,2,1,5,20,9
+	.half	.L174-.L173
+	.byte	1,5,13,9
+	.half	.L175-.L174
+	.byte	1,5,81,7,9
+	.half	.L113-.L175
+	.byte	3,2,1,5,33,9
+	.half	.L176-.L113
+	.byte	3,98,1,5,76,9
+	.half	.L114-.L176
+	.byte	3,30,1,5,87,1,9
+	.half	.L4-.L114
+	.byte	3,4,1,5,33,9
+	.half	.L177-.L4
+	.byte	3,94,1,5,12,9
+	.half	.L178-.L177
+	.byte	3,1,1,5,17,9
+	.half	.L146-.L178
+	.byte	3,2,1,5,15,9
+	.half	.L179-.L146
+	.byte	1,5,32,9
+	.half	.L180-.L179
+	.byte	1,5,13,9
+	.half	.L181-.L180
+	.byte	3,2,1,5,44,9
+	.half	.L182-.L181
+	.byte	3,3,1,5,25,9
+	.half	.L119-.L182
+	.byte	3,26,1,5,13,3,126,1,5,20,9
+	.half	.L3-.L119
+	.byte	3,7,1,5,13,9
+	.half	.L183-.L3
+	.byte	1,5,62,7,9
+	.half	.L121-.L183
+	.byte	3,2,1,5,33,9
+	.half	.L184-.L121
+	.byte	3,87,1,5,25,9
+	.half	.L122-.L184
+	.byte	3,41,1,5,67,1,5,86,9
+	.half	.L7-.L122
+	.byte	3,4,1,5,33,9
+	.half	.L185-.L7
+	.byte	3,83,1,5,82,9
+	.half	.L124-.L185
+	.byte	3,45,1,5,9,3,120,1,5,15,9
+	.half	.L2-.L124
+	.byte	3,14,1,5,12,3,85,1,9
+	.half	.L115-.L2
+	.byte	3,120,1,3,8,1,5,34,9
+	.half	.L186-.L115
+	.byte	3,123,1,5,9,9
+	.half	.L116-.L186
+	.byte	3,48,1,5,21,7,9
+	.half	.L187-.L116
+	.byte	3,2,1,5,19,9
+	.half	.L188-.L187
+	.byte	1,5,13,9
+	.half	.L189-.L188
+	.byte	1,5,79,7,9
+	.half	.L126-.L189
+	.byte	3,2,1,5,33,9
+	.half	.L190-.L126
+	.byte	3,73,1,5,25,9
+	.half	.L127-.L190
+	.byte	3,55,1,5,85,1,5,86,9
+	.half	.L11-.L127
+	.byte	3,4,1,5,33,9
+	.half	.L191-.L11
+	.byte	3,69,1,5,81,9
+	.half	.L130-.L191
+	.byte	3,59,1,5,13,3,126,1,9
+	.half	.L10-.L130
+	.byte	3,7,1,5,85,9
+	.half	.L133-.L10
+	.byte	3,6,1,5,33,9
+	.half	.L192-.L133
+	.byte	3,186,127,1,5,43,9
+	.half	.L134-.L192
+	.byte	3,198,0,1,5,44,9
+	.half	.L12-.L134
+	.byte	3,66,1,5,48,9
+	.half	.L136-.L12
+	.byte	3,62,1,5,65,3,124,1,5,60,9
+	.half	.L14-.L136
+	.byte	1,5,33,9
+	.half	.L193-.L14
+	.byte	3,190,127,1,5,18,9
+	.half	.L5-.L193
+	.byte	3,203,0,1,5,1,3,1,1,7,9
+	.half	.L63-.L5
+	.byte	0,1,1
+.L165:
+	.sdecl	'.debug_ranges',debug,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.debug_ranges'
+.L62:
+	.word	-1,.L35,0,.L63-.L35,0,0
+.L112:
+	.word	-1,.L35,.L107-.L35,.L108-.L35,.L113-.L35,.L114-.L35,.L115-.L35,.L116-.L35,-1,.L43,0,.L73-.L43,0,0
+.L128:
+	.word	-1,.L35,.L126-.L35,.L127-.L35,-1,.L37,0,.L93-.L37,-1,.L39,0,.L98-.L39,0,0
+.L131:
+	.word	-1,.L35,.L11-.L35,.L130-.L35,-1,.L41,0,.L78-.L41,0,0
+.L135:
+	.word	-1,.L35,.L133-.L35,.L134-.L35,.L12-.L35,.L136-.L35,0,0
+	.sdecl	'.debug_info',debug,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.debug_info'
+.L64:
+	.word	302
+	.half	3
+	.word	.L65
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L67,.L66
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'Ifx_LutAtan2F32_float32',0,1,148,1,9
+	.word	.L102
+	.byte	1,1,1
+	.word	.L45,.L139,.L44
+	.byte	4
+	.byte	'y',0,1,148,1,41
+	.word	.L102,.L140
+	.byte	4
+	.byte	'x',0,1,148,1,52
+	.word	.L102,.L141
+	.byte	5
+	.word	.L142
+	.byte	6
+	.byte	'angle',0,1,150,1,13
+	.word	.L102,.L143
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.debug_abbrev'
+.L65:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,85,6,0,0,6,52,0
+	.byte	3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.debug_line'
+.L66:
+	.word	.L195-.L194
+.L194:
+	.half	3
+	.word	.L197-.L196
+.L196:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L197:
+	.byte	5,13,7,0,5,2
+	.word	.L45
+	.byte	3,151,1,1,5,11,9
+	.half	.L198-.L45
+	.byte	1,5,5,9
+	.half	.L199-.L198
+	.byte	1,5,48,7,9
+	.half	.L200-.L199
+	.byte	3,187,127,1,5,17,9
+	.half	.L201-.L200
+	.byte	3,201,0,1,5,15,9
+	.half	.L202-.L201
+	.byte	3,126,1,5,9,9
+	.half	.L203-.L202
+	.byte	1,5,22,7,9
+	.half	.L204-.L203
+	.byte	3,2,1,5,20,9
+	.half	.L205-.L204
+	.byte	1,5,13,9
+	.half	.L206-.L205
+	.byte	1,5,69,7,9
+	.half	.L207-.L206
+	.byte	3,2,1,5,46,9
+	.half	.L208-.L207
+	.byte	3,181,127,1,5,25,3,203,0,1,5,74,9
+	.half	.L209-.L208
+	.byte	1,5,75,9
+	.half	.L19-.L209
+	.byte	3,4,1,5,25,1,5,46,9
+	.half	.L152-.L19
+	.byte	3,177,127,1,5,39,9
+	.half	.L153-.L152
+	.byte	3,207,0,1,5,1,3,42,1,5,20,7,9
+	.half	.L18-.L153
+	.byte	3,91,1,5,13,9
+	.half	.L210-.L18
+	.byte	1,5,60,7,9
+	.half	.L211-.L210
+	.byte	3,2,1,5,46,9
+	.half	.L212-.L211
+	.byte	3,170,127,1,5,25,9
+	.half	.L213-.L212
+	.byte	3,214,0,1,5,1,3,35,1,5,74,7,9
+	.half	.L22-.L213
+	.byte	3,97,1,5,46,9
+	.half	.L214-.L22
+	.byte	3,166,127,1,5,25,3,218,0,1,5,9,9
+	.half	.L215-.L214
+	.byte	3,120,1,5,48,9
+	.half	.L17-.L215
+	.byte	3,174,127,1,5,15,9
+	.half	.L216-.L17
+	.byte	3,224,0,1,5,9,9
+	.half	.L217-.L216
+	.byte	1,5,21,7,9
+	.half	.L218-.L217
+	.byte	3,2,1,5,19,9
+	.half	.L219-.L218
+	.byte	1,5,13,9
+	.half	.L220-.L219
+	.byte	1,5,25,7,9
+	.half	.L221-.L220
+	.byte	3,2,1,5,67,9
+	.half	.L222-.L221
+	.byte	1,5,72,1,5,74,9
+	.half	.L26-.L222
+	.byte	3,4,1,5,46,9
+	.half	.L223-.L26
+	.byte	3,152,127,1,5,33,3,232,0,1,5,36,9
+	.half	.L24-.L223
+	.byte	3,152,127,1,5,35,9
+	.half	.L224-.L24
+	.byte	1,5,70,9
+	.half	.L225-.L224
+	.byte	3,232,0,1,5,1,3,17,1,5,13,7,9
+	.half	.L25-.L225
+	.byte	3,116,1,5,73,9
+	.half	.L226-.L25
+	.byte	3,6,1,5,33,1,5,46,9
+	.half	.L27-.L226
+	.byte	3,141,127,1,5,38,9
+	.half	.L154-.L27
+	.byte	3,243,0,1,5,1,3,6,1,5,58,7,9
+	.half	.L29-.L154
+	.byte	3,118,1,5,46,9
+	.half	.L227-.L29
+	.byte	3,145,127,1,5,36,9
+	.half	.L228-.L227
+	.byte	1,5,35,9
+	.half	.L229-.L228
+	.byte	1,5,1,9
+	.half	.L155-.L229
+	.byte	3,249,0,1,7,9
+	.half	.L68-.L155
+	.byte	0,1,1
+.L195:
+	.sdecl	'.debug_ranges',debug,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.debug_ranges'
+.L67:
+	.word	-1,.L45,0,.L68-.L45,0,0
+.L142:
+	.word	-1,.L45,0,.L139-.L45,-1,.L47,0,.L88-.L47,-1,.L49,0,.L83-.L49,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_5')
+	.sect	'.debug_info'
+.L69:
+	.word	226
+	.half	3
+	.word	.L70
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L72,.L71
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'.cocofun_5',0,1,87,18,1
+	.word	.L43,.L73,.L42
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_5')
+	.sect	'.debug_abbrev'
+.L70:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_5')
+	.sect	'.debug_line'
+.L71:
+	.word	.L231-.L230
+.L230:
+	.half	3
+	.word	.L233-.L232
+.L232:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L233:
+	.byte	5,33,7,0,5,2
+	.word	.L43
+	.byte	3,196,0,1,5,32,9
+	.half	.L145-.L43
+	.byte	3,3,1,5,13,9
+	.half	.L234-.L145
+	.byte	3,2,1,5,44,9
+	.half	.L235-.L234
+	.byte	3,3,1,9
+	.half	.L73-.L235
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L43
+	.byte	3,196,0,1,5,32,9
+	.half	.L145-.L43
+	.byte	3,3,1,5,13,9
+	.half	.L234-.L145
+	.byte	3,2,1,5,44,9
+	.half	.L235-.L234
+	.byte	3,3,1,9
+	.half	.L73-.L235
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L43
+	.byte	3,196,0,1,5,32,9
+	.half	.L145-.L43
+	.byte	3,3,1,5,13,9
+	.half	.L234-.L145
+	.byte	3,2,1,5,44,9
+	.half	.L235-.L234
+	.byte	3,3,1,9
+	.half	.L73-.L235
+	.byte	0,1,1
+.L231:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_5')
+	.sect	'.debug_ranges'
+.L72:
+	.word	-1,.L43,0,.L73-.L43,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_6')
+	.sect	'.debug_info'
+.L74:
+	.word	226
+	.half	3
+	.word	.L75
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L77,.L76
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'.cocofun_6',0,1,87,18,1
+	.word	.L41,.L78,.L40
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_6')
+	.sect	'.debug_abbrev'
+.L75:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_6')
+	.sect	'.debug_line'
+.L76:
+	.word	.L237-.L236
+.L236:
+	.half	3
+	.word	.L239-.L238
+.L238:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L239:
+	.byte	5,33,7,0,5,2
+	.word	.L41
+	.byte	3,196,0,1,5,44,9
+	.half	.L150-.L41
+	.byte	3,8,1,9
+	.half	.L78-.L150
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L41
+	.byte	3,196,0,1,5,44,9
+	.half	.L150-.L41
+	.byte	3,8,1,9
+	.half	.L78-.L150
+	.byte	0,1,1
+.L237:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_6')
+	.sect	'.debug_ranges'
+.L77:
+	.word	-1,.L41,0,.L78-.L41,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_7')
+	.sect	'.debug_info'
+.L79:
+	.word	227
+	.half	3
+	.word	.L80
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L82,.L81
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'.cocofun_7',0,1,148,1,9,1
+	.word	.L49,.L83,.L48
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_7')
+	.sect	'.debug_abbrev'
+.L80:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_7')
+	.sect	'.debug_line'
+.L81:
+	.word	.L241-.L240
+.L240:
+	.half	3
+	.word	.L243-.L242
+.L242:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L243:
+	.byte	5,46,7,0,5,2
+	.word	.L49
+	.byte	3,210,0,1,5,36,9
+	.half	.L244-.L49
+	.byte	1,5,35,9
+	.half	.L245-.L244
+	.byte	1,9
+	.half	.L83-.L245
+	.byte	0,1,1,5,46,0,5,2
+	.word	.L49
+	.byte	3,210,0,1,5,36,9
+	.half	.L244-.L49
+	.byte	1,5,35,9
+	.half	.L245-.L244
+	.byte	1,9
+	.half	.L83-.L245
+	.byte	0,1,1,5,46,0,5,2
+	.word	.L49
+	.byte	3,210,0,1,5,36,9
+	.half	.L244-.L49
+	.byte	1,5,35,9
+	.half	.L245-.L244
+	.byte	1,9
+	.half	.L83-.L245
+	.byte	0,1,1
+.L241:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_7')
+	.sect	'.debug_ranges'
+.L82:
+	.word	-1,.L49,0,.L83-.L49,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_8')
+	.sect	'.debug_info'
+.L84:
+	.word	227
+	.half	3
+	.word	.L85
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L87,.L86
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'.cocofun_8',0,1,148,1,9,1
+	.word	.L47,.L88,.L46
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_8')
+	.sect	'.debug_abbrev'
+.L85:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_8')
+	.sect	'.debug_line'
+.L86:
+	.word	.L247-.L246
+.L246:
+	.half	3
+	.word	.L249-.L248
+.L248:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L249:
+	.byte	5,48,7,0,5,2
+	.word	.L47
+	.byte	3,210,0,1,5,12,1,9
+	.half	.L88-.L47
+	.byte	0,1,1,5,48,0,5,2
+	.word	.L47
+	.byte	3,210,0,1,5,12,1,9
+	.half	.L88-.L47
+	.byte	0,1,1
+.L247:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_8')
+	.sect	'.debug_ranges'
+.L87:
+	.word	-1,.L47,0,.L88-.L47,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_9')
+	.sect	'.debug_info'
+.L89:
+	.word	226
+	.half	3
+	.word	.L90
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L92,.L91
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'.cocofun_9',0,1,87,18,1
+	.word	.L37,.L93,.L36
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_9')
+	.sect	'.debug_abbrev'
+.L90:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_9')
+	.sect	'.debug_line'
+.L91:
+	.word	.L251-.L250
+.L250:
+	.half	3
+	.word	.L253-.L252
+.L252:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L253:
+	.byte	5,33,7,0,5,2
+	.word	.L37
+	.byte	3,196,0,1,5,32,9
+	.half	.L149-.L37
+	.byte	3,3,1,5,13,9
+	.half	.L254-.L149
+	.byte	3,2,1,5,44,9
+	.half	.L255-.L254
+	.byte	3,3,1,9
+	.half	.L93-.L255
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L37
+	.byte	3,196,0,1,5,32,9
+	.half	.L149-.L37
+	.byte	3,3,1,5,13,9
+	.half	.L254-.L149
+	.byte	3,2,1,5,44,9
+	.half	.L255-.L254
+	.byte	3,3,1,9
+	.half	.L93-.L255
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L37
+	.byte	3,196,0,1,5,32,9
+	.half	.L149-.L37
+	.byte	3,3,1,5,13,9
+	.half	.L254-.L149
+	.byte	3,2,1,5,44,9
+	.half	.L255-.L254
+	.byte	3,3,1,9
+	.half	.L93-.L255
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L37
+	.byte	3,196,0,1,5,32,9
+	.half	.L149-.L37
+	.byte	3,3,1,5,13,9
+	.half	.L254-.L149
+	.byte	3,2,1,5,44,9
+	.half	.L255-.L254
+	.byte	3,3,1,9
+	.half	.L93-.L255
+	.byte	0,1,1
+.L251:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_9')
+	.sect	'.debug_ranges'
+.L92:
+	.word	-1,.L37,0,.L93-.L37,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_10')
+	.sect	'.debug_info'
+.L94:
+	.word	227
+	.half	3
+	.word	.L95
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L97,.L96
+	.byte	2
+	.word	.L50
+	.byte	3
+	.byte	'.cocofun_10',0,1,87,18,1
+	.word	.L39,.L98,.L38
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_10')
+	.sect	'.debug_abbrev'
+.L95:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_10')
+	.sect	'.debug_line'
+.L96:
+	.word	.L257-.L256
+.L256:
+	.half	3
+	.word	.L259-.L258
+.L258:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math\\Ifx_LutAtan2F32.c',0,0,0,0,0
+.L259:
+	.byte	5,33,7,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1,5,33,0,5,2
+	.word	.L39
+	.byte	3,196,0,1,5,12,9
+	.half	.L260-.L39
+	.byte	3,1,1,5,17,9
+	.half	.L144-.L260
+	.byte	3,2,1,5,15,9
+	.half	.L261-.L144
+	.byte	1,9
+	.half	.L98-.L261
+	.byte	0,1,1
+.L257:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_10')
+	.sect	'.debug_ranges'
+.L97:
+	.word	-1,.L39,0,.L98-.L39,0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_10')
+	.sect	'.debug_loc'
+.L38:
+	.word	-1,.L39,0,.L98-.L39
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_5')
+	.sect	'.debug_loc'
+.L42:
+	.word	-1,.L43,0,.L73-.L43
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_6')
+	.sect	'.debug_loc'
+.L40:
+	.word	-1,.L41,0,.L78-.L41
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_7')
+	.sect	'.debug_loc'
+.L48:
+	.word	-1,.L49,0,.L83-.L49
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_8')
+	.sect	'.debug_loc'
+.L46:
+	.word	-1,.L47,0,.L88-.L47
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_9')
+	.sect	'.debug_loc'
+.L36:
+	.word	-1,.L37,0,.L93-.L37
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.debug_loc'
+.L44:
+	.word	-1,.L45,0,.L139-.L45
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L143:
+	.word	-1,.L45,.L155-.L45,.L139-.L45
+	.half	1
+	.byte	82
+	.word	0,0
+.L141:
+	.word	-1,.L45,.L47-.L45,.L88-.L45
+	.half	1
+	.byte	85
+	.word	0,.L152-.L45
+	.half	1
+	.byte	85
+	.word	.L49-.L45,.L83-.L45
+	.half	1
+	.byte	85
+	.word	.L153-.L45,.L27-.L45
+	.half	1
+	.byte	85
+	.word	.L154-.L45,.L139-.L45
+	.half	1
+	.byte	85
+	.word	0,0
+.L140:
+	.word	-1,.L45,.L47-.L45,.L88-.L45
+	.half	1
+	.byte	84
+	.word	0,.L152-.L45
+	.half	1
+	.byte	84
+	.word	.L49-.L45,.L83-.L45
+	.half	1
+	.byte	84
+	.word	.L153-.L45,.L27-.L45
+	.half	1
+	.byte	84
+	.word	.L154-.L45,.L139-.L45
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.debug_loc'
+.L34:
+	.word	-1,.L35,0,.L101-.L35
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L105:
+	.word	-1,.L35,.L147-.L35,.L73-.L35
+	.half	1
+	.byte	95
+	.word	.L122-.L35,.L7-.L35
+	.half	1
+	.byte	95
+	.word	.L136-.L35,.L14-.L35
+	.half	1
+	.byte	95
+	.word	.L151-.L35,.L78-.L35
+	.half	1
+	.byte	95
+	.word	.L5-.L35,.L101-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L110:
+	.word	0,0
+.L137:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L149-.L35,.L93-.L35
+	.half	1
+	.byte	95
+	.word	.L134-.L35,.L12-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L118:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L145-.L35,.L73-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L125:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L145-.L35,.L73-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L120:
+	.word	-1,.L35,.L146-.L35,.L3-.L35
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L123:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L145-.L35,.L73-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L138:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L149-.L35,.L93-.L35
+	.half	1
+	.byte	95
+	.word	.L150-.L35,.L78-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L132:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L149-.L35,.L93-.L35
+	.half	1
+	.byte	95
+	.word	.L150-.L35,.L78-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L129:
+	.word	-1,.L35,.L144-.L35,.L98-.L35
+	.half	1
+	.byte	95
+	.word	.L148-.L35,.L93-.L35
+	.half	1
+	.byte	95
+	.word	.L127-.L35,.L11-.L35
+	.half	1
+	.byte	95
+	.word	0,0
+.L103:
+	.word	-1,.L35,.L39-.L35,.L98-.L35
+	.half	1
+	.byte	84
+	.word	.L145-.L35,.L73-.L35
+	.half	1
+	.byte	84
+	.word	.L148-.L35,.L93-.L35
+	.half	1
+	.byte	84
+	.word	.L150-.L35,.L78-.L35
+	.half	1
+	.byte	84
+	.word	0,.L101-.L35
+	.half	1
+	.byte	84
+	.word	0,0
+.L104:
+	.word	-1,.L35,.L39-.L35,.L98-.L35
+	.half	1
+	.byte	85
+	.word	.L145-.L35,.L73-.L35
+	.half	1
+	.byte	85
+	.word	.L148-.L35,.L93-.L35
+	.half	1
+	.byte	85
+	.word	.L150-.L35,.L78-.L35
+	.half	1
+	.byte	85
+	.word	0,.L101-.L35
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.debug_loc'
+.L32:
+	.word	-1,.L33,0,.L99-.L33
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L262:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,27,8,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('Ifx_LutAtan2F32_init')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L262,.L33,.L99-.L33
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('Ifx_LutAtan2F32_fxpAngle')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L262,.L35,.L101-.L35
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('Ifx_LutAtan2F32_float32')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L262,.L45,.L139-.L45
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L263:
+	.word	52
+	.word	-1
+	.byte	3,0,2,1,40,12,26,0,9,40,27,155,0,7,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36
+	.byte	8,37,8,38,8,39,0
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_9')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L263,.L37,.L93-.L37
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_10')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L263,.L39,.L98-.L39
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_6')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L263,.L41,.L78-.L41
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_5')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L263,.L43,.L73-.L43
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_8')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L263,.L47,.L88-.L47
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_7')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L263,.L49,.L83-.L49
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+
+
+	; Module end

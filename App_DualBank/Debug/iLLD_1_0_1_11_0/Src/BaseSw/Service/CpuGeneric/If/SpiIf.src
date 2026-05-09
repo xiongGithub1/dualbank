@@ -1,0 +1,1670 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for TriCore: C compiler v6.2r2 Build 18041957 SN 53216552"
+	.compiler_invocation	"ctc -f cc21104a --dep-file=iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\.SpiIf.o.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc23x -D__CPU_TC23X__ --core=tc1.6.x --fp-model=+float -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config\\Common -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader\\CANTP -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS\\Flah_app -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Cfg_Illd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Communication -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Main -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\brd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\CAN -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\custom_delay -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\ScuClock -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\STM -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Tmr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Build -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\CStart -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A\\_Reg -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\_Utilities -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -g2 --make-target=iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.o -t4 --language=-gcc,-volatile,+strings,-kanji --default-near-size=8 -O2 --default-a1-size=0 --default-a0-size=0 --source --align=0 --compact-max-size=200 --switch=auto --error-limit=42 -o iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.src ..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c"
+	.compiler_name		"ctc"
+	;source	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.SpiIf.SpiIf_initConfig',code,cluster('SpiIf_initConfig')
+	.sect	'.text.SpiIf.SpiIf_initConfig'
+	.align	2
+	
+	.global	SpiIf_initConfig
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     1  /**
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     2   * \file SpiIf.c
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     3   * \brief SPI interface
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     4   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     5   * \copyright Copyright (c) 2013 Infineon Technologies AG. All rights reserved.
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     6   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     7   * $Date: 2014-02-27 20:08:21 GMT$
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     8   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	     9   *                                 IMPORTANT NOTICE
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    10   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    11   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    12   * Use of this file is subject to the terms of use agreed between (i) you or 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    13   * the company in which ordinary course of business you are acting and (ii) 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    14   * Infineon Technologies AG or its licensees. If and as long as no such 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    15   * terms of use are agreed, use of this file is subject to following:
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    16  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    17  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    18   * Boost Software License - Version 1.0 - August 17th, 2003
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    19  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    20   * Permission is hereby granted, free of charge, to any person or 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    21   * organization obtaining a copy of the software and accompanying 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    22   * documentation covered by this license (the "Software") to use, reproduce,
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    23   * display, distribute, execute, and transmit the Software, and to prepare
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    24   * derivative works of the Software, and to permit third-parties to whom the 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    25   * Software is furnished to do so, all subject to the following:
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    26  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    27   * The copyright notices in the Software and this entire statement, including
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    28   * the above license grant, this restriction and the following disclaimer, must
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    29   * be included in all copies of the Software, in whole or in part, and all
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    30   * derivative works of the Software, unless such copies or derivative works are
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    31   * solely in the form of machine-executable object code generated by a source
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    32   * language processor.
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    33  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    34   * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    35   * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    36   * FITNESS FOR A PARTICULAR PURPOSE, TITLE AND NON-INFRINGEMENT. IN NO EVENT
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    37   * SHALL THE COPYRIGHT HOLDERS OR ANYONE DISTRIBUTING THE SOFTWARE BE LIABLE 
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    38   * FOR ANY DAMAGES OR OTHER LIABILITY, WHETHER IN CONTRACT, TORT OR OTHERWISE,
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    39   * ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    40   * DEALINGS IN THE SOFTWARE.
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    41  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    42   *
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    43   */
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    44  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    45  #include "SpiIf.h"
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    46  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    47  void SpiIf_initConfig(SpiIf_Config *config)
+; Function SpiIf_initConfig
+.L3:
+SpiIf_initConfig:	.type	func
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    48  {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    49      config->mode            = SpiIf_Mode_master;
+	mov	d15,#0
+	st.b	[a4],d15
+.L38:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    50      config->rxPriority      = 0;
+	st.h	[a4]2,d15
+.L39:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    51      config->txPriority      = 0;
+	st.h	[a4]4,d15
+.L40:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    52      config->erPriority      = 0;
+	st.h	[a4]6,d15
+.L41:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    53      config->isrProvider     = IfxSrc_Tos_cpu0;
+	st.b	[a4]8,d15
+.L42:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    54      config->bufferSize      = 0;
+	st.h	[a4]10,d15
+.L43:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    55      config->buffer          = NULL_PTR;
+	mov.a	a15,#0
+.L44:
+	st.a	[a4]12,a15
+.L45:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    56      config->maximumBaudrate = 0;
+	st.w	[a4]16,d15
+.L46:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    57  }
+	ret
+.L20:
+	
+__SpiIf_initConfig_function_end:
+	.size	SpiIf_initConfig,__SpiIf_initConfig_function_end-SpiIf_initConfig
+.L14:
+	; End of function
+	
+	.sdecl	'.text.SpiIf.SpiIf_initChannelConfig',code,cluster('SpiIf_initChannelConfig')
+	.sect	'.text.SpiIf.SpiIf_initChannelConfig'
+	.align	2
+	
+	.global	SpiIf_initChannelConfig
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    58  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    59  
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    60  void SpiIf_initChannelConfig(SpiIf_ChConfig *config, SpiIf *driver)
+; Function SpiIf_initChannelConfig
+.L5:
+SpiIf_initChannelConfig:	.type	func
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    61  {
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    62      config->driver               = driver;
+	st.a	[a4],a5
+.L51:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    63      config->baudrate             = 0;
+	mov	d0,#0
+	st.w	[a4]4,d0
+.L52:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    64      config->mode.enabled         = 1;
+	ld.hu	d15,[a4]8
+.L53:
+	mov	d1,#547
+.L54:
+	insert	d15,d15,d1,#0,#13
+	st.h	[a4]8,d15
+.L55:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    65      config->mode.autoCS          = 1;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    66      config->mode.loopback        = 0;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    67      config->mode.clockPolarity   = SpiIf_ClockPolarity_idleLow;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    68      config->mode.shiftClock      = SpiIf_ShiftClock_shiftTransmitDataOnLeadingEdge;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    69      config->mode.dataHeading     = SpiIf_DataHeading_msbFirst;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    70      config->mode.dataWidth       = 8;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    71      config->mode.csActiveLevel   = Ifx_ActiveState_low;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    72      config->mode.csLeadDelay     = SpiIf_SlsoTiming_0;
+	st.w	[a4]14,d0
+.L56:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    73      config->mode.csTrailDelay    = SpiIf_SlsoTiming_0;
+	st.w	[a4]18,d0
+.L57:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    74      config->mode.csInactiveDelay = SpiIf_SlsoTiming_0;
+	st.w	[a4]10,d0
+.L58:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    75      config->mode.parityCheck     = 0;
+	ld.bu	d15,[a4]9
+.L59:
+	insert	d15,d15,#0,#5,#2
+	st.b	[a4]9,d15
+.L60:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    76      config->mode.parityMode      = Ifx_ParityMode_even;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    77      config->errorChecks.baudrate = 0;
+	ld.bu	d15,[a4]24
+.L61:
+	insert	d15,d15,#0,#0,#4
+	st.b	[a4]24,d15
+.L62:
+
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    78      config->errorChecks.phase    = 0;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    79      config->errorChecks.receive  = 0;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    80      config->errorChecks.transmit = 0;
+; ..\iLLD_1_0_1_11_0\Src\BaseSw\Service\CpuGeneric\If\SpiIf.c	    81  }
+	ret
+.L23:
+	
+__SpiIf_initChannelConfig_function_end:
+	.size	SpiIf_initChannelConfig,__SpiIf_initChannelConfig_function_end-SpiIf_initChannelConfig
+.L19:
+	; End of function
+	
+	.calls	'SpiIf_initConfig','',0
+	.calls	'SpiIf_initChannelConfig','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L7:
+	.word	7683
+	.half	3
+	.word	.L8
+	.byte	4
+.L6:
+	.byte	1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L9
+	.byte	2,1,1,3
+	.word	174
+	.byte	4
+	.byte	'Ifx__jump_and_link',0,3,1,61,17,1,1,5
+	.byte	'fun',0,1,61,43
+	.word	177
+	.byte	6,0,7
+	.byte	'__fract',0,4,128,1,7
+	.byte	'float',0,4,4,8
+	.byte	'Ifx__float_to_fract',0,3,1,152,2,18
+	.word	222
+	.byte	1,1,5
+	.byte	'a',0,1,152,2,44
+	.word	234
+	.byte	6,0,7
+	.byte	'unsigned long long int',0,8,7,9
+	.byte	'void',0,3
+	.word	314
+	.byte	8
+	.byte	'__ld64',0,3,2,135,1,19
+	.word	288
+	.byte	1,1,5
+	.byte	'addr',0,2,135,1,32
+	.word	320
+	.byte	6,0,4
+	.byte	'__st64',0,3,2,143,1,17,1,1,5
+	.byte	'addr',0,2,143,1,30
+	.word	320
+	.byte	5
+	.byte	'value',0,2,143,1,43
+	.word	288
+	.byte	6,0,7
+	.byte	'unsigned int',0,4,7,7
+	.byte	'int',0,4,5,7
+	.byte	'unsigned char',0,1,8,10
+	.byte	'_Ifx_SRC_SRCR_Bits',0,4,45,16,4,11
+	.byte	'SRPN',0,1
+	.word	429
+	.byte	8,0,2,35,0,11
+	.byte	'reserved_8',0,1
+	.word	429
+	.byte	2,6,2,35,1,11
+	.byte	'SRE',0,1
+	.word	429
+	.byte	1,5,2,35,1,11
+	.byte	'TOS',0,1
+	.word	429
+	.byte	1,4,2,35,1,11
+	.byte	'reserved_12',0,1
+	.word	429
+	.byte	4,0,2,35,1,11
+	.byte	'ECC',0,1
+	.word	429
+	.byte	5,3,2,35,2,11
+	.byte	'reserved_21',0,1
+	.word	429
+	.byte	3,0,2,35,2,11
+	.byte	'SRR',0,1
+	.word	429
+	.byte	1,7,2,35,3,11
+	.byte	'CLRR',0,1
+	.word	429
+	.byte	1,6,2,35,3,11
+	.byte	'SETR',0,1
+	.word	429
+	.byte	1,5,2,35,3,11
+	.byte	'IOV',0,1
+	.word	429
+	.byte	1,4,2,35,3,11
+	.byte	'IOVCLR',0,1
+	.word	429
+	.byte	1,3,2,35,3,11
+	.byte	'SWS',0,1
+	.word	429
+	.byte	1,2,2,35,3,11
+	.byte	'SWSCLR',0,1
+	.word	429
+	.byte	1,1,2,35,3,11
+	.byte	'reserved_31',0,1
+	.word	429
+	.byte	1,0,2,35,3,0,12,4,70,9,4,13
+	.byte	'U',0
+	.word	406
+	.byte	4,2,35,0,13
+	.byte	'I',0
+	.word	422
+	.byte	4,2,35,0,13
+	.byte	'B',0
+	.word	446
+	.byte	4,2,35,0,0,14
+	.word	736
+	.byte	3
+	.word	775
+	.byte	4
+	.byte	'IfxSrc_clearRequest',0,3,3,250,1,17,1,1,5
+	.byte	'src',0,3,250,1,60
+	.word	780
+	.byte	6,0,15
+	.word	182
+	.byte	16
+	.word	208
+	.byte	6,0,15
+	.word	243
+	.byte	16
+	.word	275
+	.byte	6,0,15
+	.word	325
+	.byte	16
+	.word	344
+	.byte	6,0,15
+	.word	360
+	.byte	16
+	.word	375
+	.byte	16
+	.word	389
+	.byte	6,0,15
+	.word	785
+	.byte	16
+	.word	813
+	.byte	6,0,17,5,131,1,9,1,18
+	.byte	'SpiIf_Mode_master',0,0,18
+	.byte	'SpiIf_Mode_slave',0,1,18
+	.byte	'SpiIf_Mode_undefined',0,2,0,7
+	.byte	'unsigned short int',0,2,7,17,6,69,9,1,18
+	.byte	'IfxSrc_Tos_cpu0',0,0,18
+	.byte	'IfxSrc_Tos_dma',0,1,0,7
+	.byte	'short int',0,2,5,19,5,163,1,9,20,13
+	.byte	'mode',0
+	.word	893
+	.byte	1,2,35,0,13
+	.byte	'rxPriority',0
+	.word	962
+	.byte	2,2,35,2,13
+	.byte	'txPriority',0
+	.word	962
+	.byte	2,2,35,4,13
+	.byte	'erPriority',0
+	.word	962
+	.byte	2,2,35,6,13
+	.byte	'isrProvider',0
+	.word	984
+	.byte	1,2,35,8,13
+	.byte	'bufferSize',0
+	.word	1025
+	.byte	2,2,35,10,13
+	.byte	'buffer',0
+	.word	320
+	.byte	4,2,35,12,13
+	.byte	'maximumBaudrate',0
+	.word	234
+	.byte	4,2,35,16,0
+.L21:
+	.byte	3
+	.word	1038
+	.byte	20
+	.byte	'pvoid',0,7,57,28
+	.word	320
+	.byte	7
+	.byte	'unsigned long int',0,4,7,19,5,118,18,1,11
+	.byte	'onTransfer',0,1
+	.word	429
+	.byte	1,7,2,35,0,11
+	.byte	'byteAccess',0,1
+	.word	429
+	.byte	1,6,2,35,0,0,14
+	.word	1241
+	.byte	19,5,179,1,9,4,11
+	.byte	'baudrate',0,1
+	.word	429
+	.byte	1,7,2,35,0,11
+	.byte	'phase',0,1
+	.word	429
+	.byte	1,6,2,35,0,11
+	.byte	'receive',0,1
+	.word	429
+	.byte	1,5,2,35,0,11
+	.byte	'transmit',0,1
+	.word	429
+	.byte	1,4,2,35,0,11
+	.byte	'reserved',0,4
+	.word	1220
+	.byte	28,0,2,35,0,0,7
+	.byte	'long int',0,4,5,19,5,124,9,8,13
+	.byte	'data',0
+	.word	320
+	.byte	4,2,35,0,13
+	.byte	'remaining',0
+	.word	1025
+	.byte	2,2,35,4,0,21,1,1,22
+	.word	320
+	.byte	0,3
+	.word	1450
+	.byte	20
+	.byte	'SpiIf_Cbk',0,5,211,1,16
+	.word	1459
+	.byte	3
+	.word	.L28-.L7
+	.byte	21,1,1,22
+	.word	1483
+	.byte	0,3
+	.word	1488
+	.byte	20
+	.byte	'TxRxHandler',0,5,212,1,16
+	.word	1497
+.L28:
+	.byte	10
+	.byte	'SpiIf_Ch_',0,5,214,1,8,48,13
+	.byte	'driver',0
+	.word	.L26-.L7
+	.byte	4,2,35,0,13
+	.byte	'flags',0
+	.word	1291
+	.byte	1,2,35,4,13
+	.byte	'errorChecks',0
+	.word	1296
+	.byte	4,2,35,6,13
+	.byte	'baudrate',0
+	.word	1399
+	.byte	4,2,35,10,13
+	.byte	'tx',0
+	.word	1411
+	.byte	8,2,35,16,13
+	.byte	'rx',0
+	.word	1411
+	.byte	8,2,35,24,13
+	.byte	'onExchangeEnd',0
+	.word	1464
+	.byte	4,2,35,32,13
+	.byte	'callbackData',0
+	.word	320
+	.byte	4,2,35,36,13
+	.byte	'txHandler',0
+	.word	1502
+	.byte	4,2,35,40,13
+	.byte	'rxHandler',0
+	.word	1502
+	.byte	4,2,35,44,0,3
+	.word	1523
+	.byte	17,5,69,9,1,18
+	.byte	'SpiIf_Status_ok',0,0,18
+	.byte	'SpiIf_Status_busy',0,1,18
+	.byte	'SpiIf_Status_unknown',0,2,0,23
+	.word	314
+	.byte	3
+	.word	1789
+	.byte	24
+	.word	1722
+	.byte	1,1,22
+	.word	1483
+	.byte	22
+	.word	1794
+	.byte	22
+	.word	320
+	.byte	22
+	.word	1025
+	.byte	0,3
+	.word	1799
+	.byte	20
+	.byte	'SpiIf_Exchange',0,5,138,1,24
+	.word	1827
+	.byte	24
+	.word	1722
+	.byte	1,1,22
+	.word	1483
+	.byte	0,3
+	.word	1856
+	.byte	20
+	.byte	'SpiIf_GetStatus',0,5,139,1,24
+	.word	1869
+	.byte	3
+	.word	.L29-.L7
+	.byte	21,1,1,22
+	.word	1899
+	.byte	0,3
+	.word	1904
+	.byte	20
+	.byte	'SpiIf_OnEvent',0,5,140,1,24
+	.word	1913
+	.byte	19,5,144,1,9,20,13
+	.byte	'exchange',0
+	.word	1832
+	.byte	4,2,35,0,13
+	.byte	'getStatus',0
+	.word	1874
+	.byte	4,2,35,4,13
+	.byte	'onTx',0
+	.word	1918
+	.byte	4,2,35,8,13
+	.byte	'onRx',0
+	.word	1918
+	.byte	4,2,35,12,13
+	.byte	'onError',0
+	.word	1918
+	.byte	4,2,35,16,0
+.L29:
+	.byte	10
+	.byte	'SpiIf_',0,5,153,1,8,40,13
+	.byte	'driver',0
+	.word	1206
+	.byte	4,2,35,0,13
+	.byte	'sending',0
+	.word	1220
+	.byte	4,2,35,4,13
+	.byte	'activeChannel',0
+	.word	1717
+	.byte	4,2,35,8,13
+	.byte	'txCount',0
+	.word	1220
+	.byte	4,2,35,12,13
+	.byte	'rxCount',0
+	.word	1220
+	.byte	4,2,35,16,13
+	.byte	'functions',0
+	.word	1941
+	.byte	20,2,35,20,0
+.L26:
+	.byte	3
+	.word	2030
+	.byte	19,5,189,1,9,16,11
+	.byte	'enabled',0,1
+	.word	429
+	.byte	1,7,2,35,0,11
+	.byte	'autoCS',0,1
+	.word	429
+	.byte	1,6,2,35,0,11
+	.byte	'loopback',0,1
+	.word	429
+	.byte	1,5,2,35,0,11
+	.byte	'clockPolarity',0,1
+	.word	429
+	.byte	1,4,2,35,0,11
+	.byte	'shiftClock',0,1
+	.word	429
+	.byte	1,3,2,35,0,11
+	.byte	'dataHeading',0,1
+	.word	429
+	.byte	1,2,2,35,0,11
+	.byte	'dataWidth',0,2
+	.word	962
+	.byte	6,4,2,35,0,11
+	.byte	'csActiveLevel',0,1
+	.word	429
+	.byte	1,3,2,35,1,11
+	.byte	'parityCheck',0,1
+	.word	429
+	.byte	1,2,2,35,1,11
+	.byte	'parityMode',0,1
+	.word	429
+	.byte	1,1,2,35,1,13
+	.byte	'csInactiveDelay',0
+	.word	1220
+	.byte	4,2,35,2,13
+	.byte	'csLeadDelay',0
+	.word	1220
+	.byte	4,2,35,6,13
+	.byte	'csTrailDelay',0
+	.word	1220
+	.byte	4,2,35,10,0,10
+	.byte	'SpiIf_ChConfig_',0,5,228,1,8,28,13
+	.byte	'driver',0
+	.word	2153
+	.byte	4,2,35,0,13
+	.byte	'baudrate',0
+	.word	234
+	.byte	4,2,35,4,13
+	.byte	'mode',0
+	.word	2158
+	.byte	16,2,35,8,13
+	.byte	'errorChecks',0
+	.word	1296
+	.byte	4,2,35,24,0
+.L24:
+	.byte	3
+	.word	2451
+	.byte	3
+	.word	314
+	.byte	3
+	.word	1450
+	.byte	3
+	.word	1488
+	.byte	3
+	.word	1799
+	.byte	3
+	.word	1856
+	.byte	3
+	.word	1904
+	.byte	20
+	.byte	'__wchar_t',0,8,1,1
+	.word	1025
+	.byte	20
+	.byte	'__size_t',0,8,1,1
+	.word	406
+	.byte	20
+	.byte	'__ptrdiff_t',0,8,1,1
+	.word	422
+	.byte	25,1,3
+	.word	2633
+	.byte	20
+	.byte	'__codeptr',0,8,1,1
+	.word	2635
+	.byte	20
+	.byte	'IfxSrc_Tos',0,6,73,3
+	.word	984
+	.byte	20
+	.byte	'boolean',0,9,101,29
+	.word	429
+	.byte	20
+	.byte	'uint8',0,9,105,29
+	.word	429
+	.byte	20
+	.byte	'uint16',0,9,109,29
+	.word	962
+	.byte	20
+	.byte	'uint32',0,9,113,29
+	.word	1220
+	.byte	20
+	.byte	'uint64',0,9,118,29
+	.word	288
+	.byte	20
+	.byte	'sint16',0,9,126,29
+	.word	1025
+	.byte	20
+	.byte	'sint32',0,9,131,1,29
+	.word	1399
+	.byte	7
+	.byte	'long long int',0,8,5,20
+	.byte	'sint64',0,9,138,1,29
+	.word	2783
+	.byte	20
+	.byte	'float32',0,9,167,1,29
+	.word	234
+	.byte	20
+	.byte	'Ifx_TickTime',0,7,79,28
+	.word	2783
+	.byte	20
+	.byte	'Ifx_SizeT',0,7,92,16
+	.word	1025
+	.byte	20
+	.byte	'Ifx_Priority',0,7,103,16
+	.word	962
+	.byte	20
+	.byte	'Ifx_SRC_SRCR_Bits',0,4,62,3
+	.word	446
+	.byte	20
+	.byte	'Ifx_SRC_SRCR',0,4,75,3
+	.word	736
+	.byte	10
+	.byte	'_Ifx_SRC_ASCLIN',0,4,86,25,12,13
+	.byte	'TX',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'RX',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'ERR',0
+	.word	736
+	.byte	4,2,35,8,0,14
+	.word	2940
+	.byte	20
+	.byte	'Ifx_SRC_ASCLIN',0,4,91,3
+	.word	2999
+	.byte	10
+	.byte	'_Ifx_SRC_BCUSPB',0,4,94,25,4,13
+	.byte	'SBSRC',0
+	.word	736
+	.byte	4,2,35,0,0,14
+	.word	3027
+	.byte	20
+	.byte	'Ifx_SRC_BCUSPB',0,4,97,3
+	.word	3064
+	.byte	26,64
+	.word	736
+	.byte	27,15,0,10
+	.byte	'_Ifx_SRC_CAN',0,4,100,25,64,13
+	.byte	'INT',0
+	.word	3092
+	.byte	64,2,35,0,0,14
+	.word	3101
+	.byte	20
+	.byte	'Ifx_SRC_CAN',0,4,103,3
+	.word	3133
+	.byte	26,32
+	.word	736
+	.byte	27,7,0,10
+	.byte	'_Ifx_SRC_CAN1',0,4,106,25,32,13
+	.byte	'INT',0
+	.word	3158
+	.byte	32,2,35,0,0,14
+	.word	3167
+	.byte	20
+	.byte	'Ifx_SRC_CAN1',0,4,109,3
+	.word	3200
+	.byte	10
+	.byte	'_Ifx_SRC_CCU6',0,4,112,25,16,13
+	.byte	'SR0',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'SR1',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'SR2',0
+	.word	736
+	.byte	4,2,35,8,13
+	.byte	'SR3',0
+	.word	736
+	.byte	4,2,35,12,0,14
+	.word	3226
+	.byte	20
+	.byte	'Ifx_SRC_CCU6',0,4,118,3
+	.word	3298
+	.byte	26,8
+	.word	736
+	.byte	27,1,0,10
+	.byte	'_Ifx_SRC_CERBERUS',0,4,121,25,8,13
+	.byte	'SR',0
+	.word	3324
+	.byte	8,2,35,0,0,14
+	.word	3333
+	.byte	20
+	.byte	'Ifx_SRC_CERBERUS',0,4,124,3
+	.word	3369
+	.byte	26,28
+	.word	429
+	.byte	27,27,0,10
+	.byte	'_Ifx_SRC_CPU',0,4,127,25,32,13
+	.byte	'SBSRC',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'reserved_4',0
+	.word	3399
+	.byte	28,2,35,4,0,14
+	.word	3408
+	.byte	20
+	.byte	'Ifx_SRC_CPU',0,4,131,1,3
+	.word	3462
+	.byte	26,12
+	.word	429
+	.byte	27,11,0,10
+	.byte	'_Ifx_SRC_DMA',0,4,134,1,25,80,13
+	.byte	'ERR',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'reserved_4',0
+	.word	3488
+	.byte	12,2,35,4,13
+	.byte	'CH',0
+	.word	3092
+	.byte	64,2,35,16,0,14
+	.word	3497
+	.byte	20
+	.byte	'Ifx_SRC_DMA',0,4,139,1,3
+	.word	3562
+	.byte	10
+	.byte	'_Ifx_SRC_EMEM',0,4,142,1,25,4,13
+	.byte	'SR',0
+	.word	736
+	.byte	4,2,35,0,0,14
+	.word	3588
+	.byte	20
+	.byte	'Ifx_SRC_EMEM',0,4,145,1,3
+	.word	3621
+	.byte	26,40
+	.word	429
+	.byte	27,39,0,10
+	.byte	'_Ifx_SRC_ERAY',0,4,148,1,25,80,13
+	.byte	'INT',0
+	.word	3324
+	.byte	8,2,35,0,13
+	.byte	'TINT',0
+	.word	3324
+	.byte	8,2,35,8,13
+	.byte	'NDAT',0
+	.word	3324
+	.byte	8,2,35,16,13
+	.byte	'MBSC',0
+	.word	3324
+	.byte	8,2,35,24,13
+	.byte	'OBUSY',0
+	.word	736
+	.byte	4,2,35,32,13
+	.byte	'IBUSY',0
+	.word	736
+	.byte	4,2,35,36,13
+	.byte	'reserved_28',0
+	.word	3648
+	.byte	40,2,35,40,0,14
+	.word	3657
+	.byte	20
+	.byte	'Ifx_SRC_ERAY',0,4,157,1,3
+	.word	3784
+	.byte	10
+	.byte	'_Ifx_SRC_ETH',0,4,160,1,25,4,13
+	.byte	'SR',0
+	.word	736
+	.byte	4,2,35,0,0,14
+	.word	3811
+	.byte	20
+	.byte	'Ifx_SRC_ETH',0,4,163,1,3
+	.word	3843
+	.byte	10
+	.byte	'_Ifx_SRC_EVR',0,4,166,1,25,8,13
+	.byte	'WUT',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'SCDC',0
+	.word	736
+	.byte	4,2,35,4,0,14
+	.word	3869
+	.byte	20
+	.byte	'Ifx_SRC_EVR',0,4,170,1,3
+	.word	3916
+	.byte	10
+	.byte	'_Ifx_SRC_FFT',0,4,173,1,25,12,13
+	.byte	'DONE',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'ERR',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'RFS',0
+	.word	736
+	.byte	4,2,35,8,0,14
+	.word	3942
+	.byte	20
+	.byte	'Ifx_SRC_FFT',0,4,178,1,3
+	.word	4002
+	.byte	26,240,11
+	.word	429
+	.byte	27,239,11,0,10
+	.byte	'_Ifx_SRC_GPSR',0,4,181,1,25,128,12,13
+	.byte	'SR0',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'SR1',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'SR2',0
+	.word	736
+	.byte	4,2,35,8,13
+	.byte	'SR3',0
+	.word	736
+	.byte	4,2,35,12,13
+	.byte	'reserved_10',0
+	.word	4028
+	.byte	240,11,2,35,16,0,14
+	.word	4039
+	.byte	20
+	.byte	'Ifx_SRC_GPSR',0,4,188,1,3
+	.word	4135
+	.byte	26,24
+	.word	429
+	.byte	27,23,0,10
+	.byte	'_Ifx_SRC_GPT12',0,4,191,1,25,48,13
+	.byte	'CIRQ',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'T2',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'T3',0
+	.word	736
+	.byte	4,2,35,8,13
+	.byte	'T4',0
+	.word	736
+	.byte	4,2,35,12,13
+	.byte	'T5',0
+	.word	736
+	.byte	4,2,35,16,13
+	.byte	'T6',0
+	.word	736
+	.byte	4,2,35,20,13
+	.byte	'reserved_18',0
+	.word	4162
+	.byte	24,2,35,24,0,14
+	.word	4171
+	.byte	20
+	.byte	'Ifx_SRC_GPT12',0,4,200,1,3
+	.word	4288
+	.byte	26,236,2
+	.word	429
+	.byte	27,235,2,0,26,32
+	.word	3158
+	.byte	27,0,0,26,224,7
+	.word	429
+	.byte	27,223,7,0,26,64
+	.word	3158
+	.byte	27,1,0,10
+	.byte	'_Ifx_SRC_GTM',0,4,203,1,25,192,11,13
+	.byte	'AEIIRQ',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'reserved_4',0
+	.word	4316
+	.byte	236,2,2,35,4,13
+	.byte	'ERR',0
+	.word	736
+	.byte	4,3,35,240,2,13
+	.byte	'reserved_174',0
+	.word	3488
+	.byte	12,3,35,244,2,13
+	.byte	'TIM',0
+	.word	4327
+	.byte	32,3,35,128,3,13
+	.byte	'reserved_1A0',0
+	.word	4336
+	.byte	224,7,3,35,160,3,13
+	.byte	'TOM',0
+	.word	4347
+	.byte	64,3,35,128,11,0,14
+	.word	4356
+	.byte	20
+	.byte	'Ifx_SRC_GTM',0,4,212,1,3
+	.word	4503
+	.byte	10
+	.byte	'_Ifx_SRC_HSM',0,4,215,1,25,8,13
+	.byte	'HSM',0
+	.word	3324
+	.byte	8,2,35,0,0,14
+	.word	4529
+	.byte	20
+	.byte	'Ifx_SRC_HSM',0,4,218,1,3
+	.word	4562
+	.byte	10
+	.byte	'_Ifx_SRC_LMU',0,4,221,1,25,4,13
+	.byte	'SR',0
+	.word	736
+	.byte	4,2,35,0,0,14
+	.word	4588
+	.byte	20
+	.byte	'Ifx_SRC_LMU',0,4,224,1,3
+	.word	4620
+	.byte	10
+	.byte	'_Ifx_SRC_PMU',0,4,227,1,25,4,13
+	.byte	'SR',0
+	.word	736
+	.byte	4,2,35,0,0,14
+	.word	4646
+	.byte	20
+	.byte	'Ifx_SRC_PMU',0,4,230,1,3
+	.word	4678
+	.byte	10
+	.byte	'_Ifx_SRC_QSPI',0,4,233,1,25,24,13
+	.byte	'TX',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'RX',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'ERR',0
+	.word	736
+	.byte	4,2,35,8,13
+	.byte	'PT',0
+	.word	736
+	.byte	4,2,35,12,13
+	.byte	'HC',0
+	.word	736
+	.byte	4,2,35,16,13
+	.byte	'U',0
+	.word	736
+	.byte	4,2,35,20,0,14
+	.word	4704
+	.byte	20
+	.byte	'Ifx_SRC_QSPI',0,4,241,1,3
+	.word	4797
+	.byte	26,16
+	.word	736
+	.byte	27,3,0,10
+	.byte	'_Ifx_SRC_SCU',0,4,244,1,25,20,13
+	.byte	'DTS',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'ERU',0
+	.word	4824
+	.byte	16,2,35,4,0,14
+	.word	4833
+	.byte	20
+	.byte	'Ifx_SRC_SCU',0,4,248,1,3
+	.word	4879
+	.byte	10
+	.byte	'_Ifx_SRC_SENT',0,4,251,1,25,16,13
+	.byte	'SR',0
+	.word	4824
+	.byte	16,2,35,0,0,14
+	.word	4905
+	.byte	20
+	.byte	'Ifx_SRC_SENT',0,4,254,1,3
+	.word	4938
+	.byte	26,12
+	.word	736
+	.byte	27,2,0,10
+	.byte	'_Ifx_SRC_SMU',0,4,129,2,25,12,13
+	.byte	'SR',0
+	.word	4965
+	.byte	12,2,35,0,0,14
+	.word	4974
+	.byte	20
+	.byte	'Ifx_SRC_SMU',0,4,132,2,3
+	.word	5006
+	.byte	26,88
+	.word	429
+	.byte	27,87,0,10
+	.byte	'_Ifx_SRC_STM',0,4,135,2,25,96,13
+	.byte	'SR0',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'SR1',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'reserved_8',0
+	.word	5032
+	.byte	88,2,35,8,0,14
+	.word	5041
+	.byte	20
+	.byte	'Ifx_SRC_STM',0,4,140,2,3
+	.word	5107
+	.byte	26,176,2
+	.word	429
+	.byte	27,175,2,0,10
+	.byte	'_Ifx_SRC_VADCCG',0,4,143,2,25,192,2,13
+	.byte	'SR0',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'SR1',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'SR2',0
+	.word	736
+	.byte	4,2,35,8,13
+	.byte	'SR3',0
+	.word	736
+	.byte	4,2,35,12,13
+	.byte	'reserved_10',0
+	.word	5133
+	.byte	176,2,2,35,16,0,14
+	.word	5144
+	.byte	20
+	.byte	'Ifx_SRC_VADCCG',0,4,150,2,3
+	.word	5242
+	.byte	10
+	.byte	'_Ifx_SRC_VADCG',0,4,153,2,25,16,13
+	.byte	'SR0',0
+	.word	736
+	.byte	4,2,35,0,13
+	.byte	'SR1',0
+	.word	736
+	.byte	4,2,35,4,13
+	.byte	'SR2',0
+	.word	736
+	.byte	4,2,35,8,13
+	.byte	'SR3',0
+	.word	736
+	.byte	4,2,35,12,0,14
+	.word	5271
+	.byte	20
+	.byte	'Ifx_SRC_VADCG',0,4,159,2,3
+	.word	5345
+	.byte	10
+	.byte	'_Ifx_SRC_XBAR',0,4,162,2,25,4,13
+	.byte	'SRC',0
+	.word	736
+	.byte	4,2,35,0,0,14
+	.word	5373
+	.byte	20
+	.byte	'Ifx_SRC_XBAR',0,4,165,2,3
+	.word	5407
+	.byte	26,24
+	.word	2940
+	.byte	27,1,0,14
+	.word	5434
+	.byte	10
+	.byte	'_Ifx_SRC_GASCLIN',0,4,178,2,25,24,13
+	.byte	'ASCLIN',0
+	.word	5443
+	.byte	24,2,35,0,0,14
+	.word	5448
+	.byte	20
+	.byte	'Ifx_SRC_GASCLIN',0,4,181,2,3
+	.word	5488
+	.byte	14
+	.word	3027
+	.byte	10
+	.byte	'_Ifx_SRC_GBCU',0,4,184,2,25,4,13
+	.byte	'SPB',0
+	.word	5518
+	.byte	4,2,35,0,0,14
+	.word	5523
+	.byte	20
+	.byte	'Ifx_SRC_GBCU',0,4,187,2,3
+	.word	5557
+	.byte	26,64
+	.word	3101
+	.byte	27,0,0,14
+	.word	5584
+	.byte	26,32
+	.word	3167
+	.byte	27,0,0,14
+	.word	5598
+	.byte	10
+	.byte	'_Ifx_SRC_GCAN',0,4,190,2,25,96,13
+	.byte	'CAN',0
+	.word	5593
+	.byte	64,2,35,0,13
+	.byte	'CAN1',0
+	.word	5607
+	.byte	32,2,35,64,0,14
+	.word	5612
+	.byte	20
+	.byte	'Ifx_SRC_GCAN',0,4,194,2,3
+	.word	5660
+	.byte	26,32
+	.word	3226
+	.byte	27,1,0,14
+	.word	5687
+	.byte	10
+	.byte	'_Ifx_SRC_GCCU6',0,4,197,2,25,32,13
+	.byte	'CCU6',0
+	.word	5696
+	.byte	32,2,35,0,0,14
+	.word	5701
+	.byte	20
+	.byte	'Ifx_SRC_GCCU6',0,4,200,2,3
+	.word	5737
+	.byte	14
+	.word	3333
+	.byte	10
+	.byte	'_Ifx_SRC_GCERBERUS',0,4,203,2,25,8,13
+	.byte	'CERBERUS',0
+	.word	5765
+	.byte	8,2,35,0,0,14
+	.word	5770
+	.byte	20
+	.byte	'Ifx_SRC_GCERBERUS',0,4,206,2,3
+	.word	5814
+	.byte	26,32
+	.word	3408
+	.byte	27,0,0,14
+	.word	5846
+	.byte	10
+	.byte	'_Ifx_SRC_GCPU',0,4,209,2,25,32,13
+	.byte	'CPU',0
+	.word	5855
+	.byte	32,2,35,0,0,14
+	.word	5860
+	.byte	20
+	.byte	'Ifx_SRC_GCPU',0,4,212,2,3
+	.word	5894
+	.byte	26,80
+	.word	3497
+	.byte	27,0,0,14
+	.word	5921
+	.byte	10
+	.byte	'_Ifx_SRC_GDMA',0,4,215,2,25,80,13
+	.byte	'DMA',0
+	.word	5930
+	.byte	80,2,35,0,0,14
+	.word	5935
+	.byte	20
+	.byte	'Ifx_SRC_GDMA',0,4,218,2,3
+	.word	5969
+	.byte	26,4
+	.word	3588
+	.byte	27,0,0,14
+	.word	5996
+	.byte	10
+	.byte	'_Ifx_SRC_GEMEM',0,4,221,2,25,4,13
+	.byte	'EMEM',0
+	.word	6005
+	.byte	4,2,35,0,0,14
+	.word	6010
+	.byte	20
+	.byte	'Ifx_SRC_GEMEM',0,4,224,2,3
+	.word	6046
+	.byte	26,80
+	.word	3657
+	.byte	27,0,0,14
+	.word	6074
+	.byte	10
+	.byte	'_Ifx_SRC_GERAY',0,4,227,2,25,80,13
+	.byte	'ERAY',0
+	.word	6083
+	.byte	80,2,35,0,0,14
+	.word	6088
+	.byte	20
+	.byte	'Ifx_SRC_GERAY',0,4,230,2,3
+	.word	6124
+	.byte	26,4
+	.word	3811
+	.byte	27,0,0,14
+	.word	6152
+	.byte	10
+	.byte	'_Ifx_SRC_GETH',0,4,233,2,25,4,13
+	.byte	'ETH',0
+	.word	6161
+	.byte	4,2,35,0,0,14
+	.word	6166
+	.byte	20
+	.byte	'Ifx_SRC_GETH',0,4,236,2,3
+	.word	6200
+	.byte	26,8
+	.word	3869
+	.byte	27,0,0,14
+	.word	6227
+	.byte	10
+	.byte	'_Ifx_SRC_GEVR',0,4,239,2,25,8,13
+	.byte	'EVR',0
+	.word	6236
+	.byte	8,2,35,0,0,14
+	.word	6241
+	.byte	20
+	.byte	'Ifx_SRC_GEVR',0,4,242,2,3
+	.word	6275
+	.byte	26,12
+	.word	3942
+	.byte	27,0,0,14
+	.word	6302
+	.byte	10
+	.byte	'_Ifx_SRC_GFFT',0,4,245,2,25,12,13
+	.byte	'FFT',0
+	.word	6311
+	.byte	12,2,35,0,0,14
+	.word	6316
+	.byte	20
+	.byte	'Ifx_SRC_GFFT',0,4,248,2,3
+	.word	6350
+	.byte	26,128,12
+	.word	4039
+	.byte	27,0,0,14
+	.word	6377
+	.byte	10
+	.byte	'_Ifx_SRC_GGPSR',0,4,251,2,25,128,12,13
+	.byte	'GPSR',0
+	.word	6387
+	.byte	128,12,2,35,0,0,14
+	.word	6392
+	.byte	20
+	.byte	'Ifx_SRC_GGPSR',0,4,254,2,3
+	.word	6430
+	.byte	26,48
+	.word	4171
+	.byte	27,0,0,14
+	.word	6458
+	.byte	10
+	.byte	'_Ifx_SRC_GGPT12',0,4,129,3,25,48,13
+	.byte	'GPT12',0
+	.word	6467
+	.byte	48,2,35,0,0,14
+	.word	6472
+	.byte	20
+	.byte	'Ifx_SRC_GGPT12',0,4,132,3,3
+	.word	6510
+	.byte	26,192,11
+	.word	4356
+	.byte	27,0,0,14
+	.word	6539
+	.byte	10
+	.byte	'_Ifx_SRC_GGTM',0,4,135,3,25,192,11,13
+	.byte	'GTM',0
+	.word	6549
+	.byte	192,11,2,35,0,0,14
+	.word	6554
+	.byte	20
+	.byte	'Ifx_SRC_GGTM',0,4,138,3,3
+	.word	6590
+	.byte	26,8
+	.word	4529
+	.byte	27,0,0,14
+	.word	6617
+	.byte	10
+	.byte	'_Ifx_SRC_GHSM',0,4,141,3,25,8,13
+	.byte	'HSM',0
+	.word	6626
+	.byte	8,2,35,0,0,14
+	.word	6631
+	.byte	20
+	.byte	'Ifx_SRC_GHSM',0,4,144,3,3
+	.word	6665
+	.byte	26,4
+	.word	4588
+	.byte	27,0,0,14
+	.word	6692
+	.byte	10
+	.byte	'_Ifx_SRC_GLMU',0,4,147,3,25,4,13
+	.byte	'LMU',0
+	.word	6701
+	.byte	4,2,35,0,0,14
+	.word	6706
+	.byte	20
+	.byte	'Ifx_SRC_GLMU',0,4,150,3,3
+	.word	6740
+	.byte	26,8
+	.word	4646
+	.byte	27,1,0,14
+	.word	6767
+	.byte	10
+	.byte	'_Ifx_SRC_GPMU',0,4,153,3,25,8,13
+	.byte	'PMU',0
+	.word	6776
+	.byte	8,2,35,0,0,14
+	.word	6781
+	.byte	20
+	.byte	'Ifx_SRC_GPMU',0,4,156,3,3
+	.word	6815
+	.byte	26,96
+	.word	4704
+	.byte	27,3,0,14
+	.word	6842
+	.byte	10
+	.byte	'_Ifx_SRC_GQSPI',0,4,159,3,25,96,13
+	.byte	'QSPI',0
+	.word	6851
+	.byte	96,2,35,0,0,14
+	.word	6856
+	.byte	20
+	.byte	'Ifx_SRC_GQSPI',0,4,162,3,3
+	.word	6892
+	.byte	14
+	.word	4833
+	.byte	10
+	.byte	'_Ifx_SRC_GSCU',0,4,165,3,25,20,13
+	.byte	'SCU',0
+	.word	6920
+	.byte	20,2,35,0,0,14
+	.word	6925
+	.byte	20
+	.byte	'Ifx_SRC_GSCU',0,4,168,3,3
+	.word	6959
+	.byte	26,16
+	.word	4905
+	.byte	27,0,0,14
+	.word	6986
+	.byte	10
+	.byte	'_Ifx_SRC_GSENT',0,4,171,3,25,16,13
+	.byte	'SENT',0
+	.word	6995
+	.byte	16,2,35,0,0,14
+	.word	7000
+	.byte	20
+	.byte	'Ifx_SRC_GSENT',0,4,174,3,3
+	.word	7036
+	.byte	26,12
+	.word	4974
+	.byte	27,0,0,14
+	.word	7064
+	.byte	10
+	.byte	'_Ifx_SRC_GSMU',0,4,177,3,25,12,13
+	.byte	'SMU',0
+	.word	7073
+	.byte	12,2,35,0,0,14
+	.word	7078
+	.byte	20
+	.byte	'Ifx_SRC_GSMU',0,4,180,3,3
+	.word	7112
+	.byte	26,96
+	.word	5041
+	.byte	27,0,0,14
+	.word	7139
+	.byte	10
+	.byte	'_Ifx_SRC_GSTM',0,4,183,3,25,96,13
+	.byte	'STM',0
+	.word	7148
+	.byte	96,2,35,0,0,14
+	.word	7153
+	.byte	20
+	.byte	'Ifx_SRC_GSTM',0,4,186,3,3
+	.word	7187
+	.byte	26,64
+	.word	5271
+	.byte	27,3,0,14
+	.word	7214
+	.byte	26,224,1
+	.word	429
+	.byte	27,223,1,0,26,192,2
+	.word	5144
+	.byte	27,0,0,14
+	.word	7239
+	.byte	10
+	.byte	'_Ifx_SRC_GVADC',0,4,189,3,25,224,4,13
+	.byte	'G',0
+	.word	7223
+	.byte	64,2,35,0,13
+	.byte	'reserved_40',0
+	.word	7228
+	.byte	224,1,2,35,64,13
+	.byte	'CG',0
+	.word	7249
+	.byte	192,2,3,35,160,2,0,14
+	.word	7254
+	.byte	20
+	.byte	'Ifx_SRC_GVADC',0,4,194,3,3
+	.word	7324
+	.byte	14
+	.word	5373
+	.byte	10
+	.byte	'_Ifx_SRC_GXBAR',0,4,197,3,25,4,13
+	.byte	'XBAR',0
+	.word	7352
+	.byte	4,2,35,0,0,14
+	.word	7357
+	.byte	20
+	.byte	'Ifx_SRC_GXBAR',0,4,200,3,3
+	.word	7393
+	.byte	20
+	.byte	'SpiIf_Status',0,5,74,3
+	.word	1722
+	.byte	20
+	.byte	'SpiIf_Ch',0,5,114,32
+	.word	1523
+	.byte	20
+	.byte	'SpiIf_ChConfig',0,5,115,32
+	.word	2451
+	.byte	20
+	.byte	'SpiIf',0,5,116,32
+	.word	2030
+	.byte	14
+	.word	1241
+	.byte	20
+	.byte	'SpiIf_Flags',0,5,122,3
+	.word	7496
+	.byte	20
+	.byte	'SpiIf_Job',0,5,128,1,3
+	.word	1411
+	.byte	20
+	.byte	'SpiIf_Mode',0,5,136,1,3
+	.word	893
+	.byte	20
+	.byte	'SpiIf_SlsoTiming_HalfTsclk',0,5,141,1,16
+	.word	1220
+	.byte	20
+	.byte	'SpiIf_funcs',0,5,151,1,3
+	.word	1941
+	.byte	20
+	.byte	'SpiIf_Config',0,5,177,1,3
+	.word	1038
+	.byte	20
+	.byte	'Spi_ErrorChecks',0,5,186,1,3
+	.word	1296
+	.byte	20
+	.byte	'SpiIf_ChMode',0,5,208,1,3
+	.word	2158
+	.byte	0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L8:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,21,0,54,15,39,12,0,0,3,15,0,73,19,0,0,4,46,1,3,8,32,13
+	.byte	58,15,59,15,57,15,54,15,39,12,0,0,5,5,0,3,8,58,15,59,15,57,15,73,19,0,0,6,11,0,0,0,7,36,0,3,8,11,15,62
+	.byte	15,0,0,8,46,1,3,8,32,13,58,15,59,15,57,15,73,19,54,15,39,12,0,0,9,59,0,3,8,0,0,10,19,1,3,8,58,15,59,15
+	.byte	57,15,11,15,0,0,11,13,0,3,8,11,15,73,19,13,15,12,15,56,9,0,0,12,23,1,58,15,59,15,57,15,11,15,0,0,13,13
+	.byte	0,3,8,73,19,11,15,56,9,0,0,14,53,0,73,19,0,0,15,46,1,49,19,0,0,16,5,0,49,19,0,0,17,4,1,58,15,59,15,57
+	.byte	15,11,15,0,0,18,40,0,3,8,28,13,0,0,19,19,1,58,15,59,15,57,15,11,15,0,0,20,22,0,3,8,58,15,59,15,57,15,73
+	.byte	19,0,0,21,21,1,54,15,39,12,0,0,22,5,0,73,19,0,0,23,38,0,73,19,0,0,24,21,1,73,19,54,15,39,12,0,0,25,21
+	.byte	0,54,15,0,0,26,1,1,11,15,73,19,0,0,27,33,0,47,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L9:
+	.word	.L31-.L30
+.L30:
+	.half	3
+	.word	.L33-.L32
+.L32:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A\\_Reg',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl',0
+	.byte	0
+	.byte	'IfxCpu_IntrinsicsTasking.h',0,1,0,0
+	.byte	'IfxCpu_Intrinsics.h',0,1,0,0
+	.byte	'IfxSrc.h',0,2,0,0
+	.byte	'IfxSrc_regdef.h',0,3,0,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.h',0,0,0,0
+	.byte	'IfxSrc_cfg.h',0,4,0,0
+	.byte	'Ifx_Types.h',0,1,0,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c',0,0,0,0
+	.byte	'Platform_Types.h',0,1,0,0,0
+.L33:
+.L31:
+	.sdecl	'.debug_info',debug,cluster('SpiIf_initConfig')
+	.sect	'.debug_info'
+.L10:
+	.word	245
+	.half	3
+	.word	.L11
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L13,.L12
+	.byte	2
+	.word	.L6
+	.byte	3
+	.byte	'SpiIf_initConfig',0,1,47,6,1,1,1
+	.word	.L3,.L20,.L2
+	.byte	4
+	.byte	'config',0,1,47,37
+	.word	.L21,.L22
+	.byte	5
+	.word	.L3,.L20
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('SpiIf_initConfig')
+	.sect	'.debug_abbrev'
+.L11:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('SpiIf_initConfig')
+	.sect	'.debug_line'
+.L12:
+	.word	.L35-.L34
+.L34:
+	.half	3
+	.word	.L37-.L36
+.L36:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c',0,0,0,0,0
+.L37:
+	.byte	5,31,7,0,5,2
+	.word	.L3
+	.byte	3,48,1,5,29,1,9
+	.half	.L38-.L3
+	.byte	3,1,1,9
+	.half	.L39-.L38
+	.byte	3,1,1,9
+	.half	.L40-.L39
+	.byte	3,1,1,9
+	.half	.L41-.L40
+	.byte	3,1,1,9
+	.half	.L42-.L41
+	.byte	3,1,1,5,31,9
+	.half	.L43-.L42
+	.byte	3,1,1,5,29,9
+	.half	.L44-.L43
+	.byte	1,9
+	.half	.L45-.L44
+	.byte	3,1,1,5,1,9
+	.half	.L46-.L45
+	.byte	3,1,1,7,9
+	.half	.L14-.L46
+	.byte	0,1,1
+.L35:
+	.sdecl	'.debug_ranges',debug,cluster('SpiIf_initConfig')
+	.sect	'.debug_ranges'
+.L13:
+	.word	-1,.L3,0,.L14-.L3,0,0
+	.sdecl	'.debug_info',debug,cluster('SpiIf_initChannelConfig')
+	.sect	'.debug_info'
+.L15:
+	.word	271
+	.half	3
+	.word	.L16
+	.byte	4,1
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L18,.L17
+	.byte	2
+	.word	.L6
+	.byte	3
+	.byte	'SpiIf_initChannelConfig',0,1,60,6,1,1,1
+	.word	.L5,.L23,.L4
+	.byte	4
+	.byte	'config',0,1,60,46
+	.word	.L24,.L25
+	.byte	4
+	.byte	'driver',0,1,60,61
+	.word	.L26,.L27
+	.byte	5
+	.word	.L5,.L23
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('SpiIf_initChannelConfig')
+	.sect	'.debug_abbrev'
+.L16:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('SpiIf_initChannelConfig')
+	.sect	'.debug_line'
+.L17:
+	.word	.L48-.L47
+.L47:
+	.half	3
+	.word	.L50-.L49
+.L49:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\SpiIf.c',0,0,0,0,0
+.L50:
+	.byte	5,34,7,0,5,2
+	.word	.L5
+	.byte	3,61,1,5,36,9
+	.half	.L51-.L5
+	.byte	3,1,1,5,34,1,5,11,9
+	.half	.L52-.L51
+	.byte	3,1,1,5,36,9
+	.half	.L53-.L52
+	.byte	1,5,34,9
+	.half	.L54-.L53
+	.byte	1,9
+	.half	.L55-.L54
+	.byte	3,8,1,9
+	.half	.L56-.L55
+	.byte	3,1,1,9
+	.half	.L57-.L56
+	.byte	3,1,1,5,11,9
+	.half	.L58-.L57
+	.byte	3,1,1,5,34,9
+	.half	.L59-.L58
+	.byte	1,5,11,9
+	.half	.L60-.L59
+	.byte	3,2,1,5,34,9
+	.half	.L61-.L60
+	.byte	1,5,1,9
+	.half	.L62-.L61
+	.byte	3,4,1,7,9
+	.half	.L19-.L62
+	.byte	0,1,1
+.L48:
+	.sdecl	'.debug_ranges',debug,cluster('SpiIf_initChannelConfig')
+	.sect	'.debug_ranges'
+.L18:
+	.word	-1,.L5,0,.L19-.L5,0,0
+	.sdecl	'.debug_loc',debug,cluster('SpiIf_initChannelConfig')
+	.sect	'.debug_loc'
+.L4:
+	.word	-1,.L5,0,.L23-.L5
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L25:
+	.word	-1,.L5,0,.L23-.L5
+	.half	1
+	.byte	100
+	.word	0,0
+.L27:
+	.word	-1,.L5,0,.L23-.L5
+	.half	1
+	.byte	101
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('SpiIf_initConfig')
+	.sect	'.debug_loc'
+.L2:
+	.word	-1,.L3,0,.L20-.L3
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L22:
+	.word	-1,.L3,0,.L20-.L3
+	.half	1
+	.byte	100
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L63:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,27,8,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('SpiIf_initConfig')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L63,.L3,.L20-.L3
+	.byte	8,18,8,19,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('SpiIf_initChannelConfig')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L63,.L5,.L23-.L5
+	.byte	8,18,8,19,8,22,8,23
+
+
+	; Module end

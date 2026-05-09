@@ -1,0 +1,3013 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for TriCore: C compiler v6.2r2 Build 18041957 SN 53216552"
+	.compiler_invocation	"ctc -f cc14540a --dep-file=AppSw\\Tricore\\App_UDS\\.uds_fifo.o.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc23x -D__CPU_TC23X__ --core=tc1.6.x --fp-model=+float -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config\\Common -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader\\CANTP -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS\\Flah_app -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Cfg_Illd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Communication -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Main -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\brd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\CAN -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\custom_delay -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\ScuClock -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\STM -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Tmr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Build -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\CStart -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A\\_Reg -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\_Utilities -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -g2 --make-target=AppSw\\Tricore\\App_UDS\\uds_fifo.o -t4 --language=-gcc,-volatile,+strings,-kanji --default-near-size=8 -O2 --default-a1-size=0 --default-a0-size=0 --source --align=0 --compact-max-size=200 --switch=auto --error-limit=42 -o AppSw\\Tricore\\App_UDS\\uds_fifo.src ..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c"
+	.compiler_name		"ctc"
+	;source	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.uds_fifo.DisableAllInterrupts',code,cluster('DisableAllInterrupts')
+	.sect	'.text.uds_fifo.DisableAllInterrupts'
+	.align	2
+	
+	.global	DisableAllInterrupts
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     1  /*
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     2   * @ 名称: multi_cyc_fifo.c
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     3   * @ 描述:
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     4   * @ 作者:
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     5   * @ 日期: 2021年2月5日
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     6   * @ 版本: V1.0
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     7   * @ 历史: V1.0 2021年2月5日 Summary
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     8   *
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	     9   * MIT License. Copyright (c) 2021 SummerFalls.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    10   */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    11  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    12  #include "uds_fifo.h"
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    13  #include <stdio.h>
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    14  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    15  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    16  typedef enum
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    17  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    18      FIFO_EMPTY, /* FIFO empty */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    19      FIFO_USING, /* FIFO using */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    20      FIFO_FULL   /* FIFO full */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    21  } tFifoStatus;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    22  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    23  typedef struct
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    24  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    25      tId xOwnerId;                  /* Owner FIFO ID 2个字节 */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    26      tLen xFifoLen;                 /* FIFO len 2个字节*/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    27      tLen xReadAddr;                /* Read FIFO addr 2个字节*/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    28      tLen xWriteAddr;               /* Write FIFO addr 2个字节*/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    29      tFifoStatus eFifoStatus;       /* FIFO status 4个字节*/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    30      unsigned char *pStartFifoAddr; /* Start FIFO addr 指针类型，在32位系统上占用 4 字节*/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    31      void *pvNextFifoList;          /* Next FIFO list 4个字节*/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    32  } tFifoInfo;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    33  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    34  #define STRUCT_LEN (20u) /* Every FIFO struct used space */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    35  #define TOTAL_BYTES ((STRUCT_LEN) * (FIFO_NUM) + TOTAL_FIFO_BYTES) /* config total bytes 20*8+1024=1184 */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    36  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    37  static unsigned char gs_ucFifo[TOTAL_BYTES] = {0};    /* Total FIFO len  1184 */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    38  static tFifoInfo *gs_pstListHeader = (tFifoInfo *)0u; /* Manage list FIFO header */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    39  static tLen gs_xCleanFifoLen = TOTAL_BYTES;           /* Can used FIFO len  1184 */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    40  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    41  void DisableAllInterrupts()
+; Function DisableAllInterrupts
+.L62:
+DisableAllInterrupts:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    42  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    43  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    44  }
+	ret
+.L184:
+	
+__DisableAllInterrupts_function_end:
+	.size	DisableAllInterrupts,__DisableAllInterrupts_function_end-DisableAllInterrupts
+.L119:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.EnableAllInterrupts',code,cluster('EnableAllInterrupts')
+	.sect	'.text.uds_fifo.EnableAllInterrupts'
+	.align	2
+	
+	.global	EnableAllInterrupts
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    45  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    46  void EnableAllInterrupts()
+; Function EnableAllInterrupts
+.L64:
+EnableAllInterrupts:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    47  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    48  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    49  }
+	ret
+.L185:
+	
+__EnableAllInterrupts_function_end:
+	.size	EnableAllInterrupts,__EnableAllInterrupts_function_end-EnableAllInterrupts
+.L124:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.ApplyFifo',code,cluster('ApplyFifo')
+	.sect	'.text.uds_fifo.ApplyFifo'
+	.align	2
+	
+	.global	ApplyFifo
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    50  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    51  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    52  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    53  ** Description      :   Add counter
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    54  ** Input Parameter  :   i_xFifoLen total FIFO len
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    55  ** Modify Parameter :   m_pxCounter need modify counter  Read/Write counter
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    56  ***********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    57  #define AddCounter(i_xFifoLen, m_pxCounter)\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    58      do{\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    59          (*(m_pxCounter))++;\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    60          if(*(m_pxCounter) >= (i_xFifoLen))\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    61          {\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    62              *(m_pxCounter) -= (i_xFifoLen);\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    63          }\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    64      }while(0)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    65  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    66  /* Add write counter used in write FIFO */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    67  #define AddWriteCounter(m_pstNode)\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    68      do{\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    69          AddCounter(m_pstNode->xFifoLen, &(m_pstNode->xWriteAddr));\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    70      }while(0)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    71  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    72  /* Check and change current  write FIFO status */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    73  #define CheckAndChangeWriteFIFOStatus(m_pstNode) \ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    74      do{\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    75          if((m_pstNode)->xWriteAddr == (m_pstNode)->xReadAddr)\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    76          {\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    77              (m_pstNode)->eFifoStatus = FIFO_FULL;\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    78          }\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    79          else\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    80          {\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    81              (m_pstNode)->eFifoStatus = FIFO_USING;\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    82          }\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    83      }while(0u)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    84  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    85  /* Add read counter used in read FIFO */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    86  #define AddReadCounter(m_pstNode)\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    87      do{\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    88          AddCounter(m_pstNode->xFifoLen, &(m_pstNode->xReadAddr));\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    89      }while(0)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    90  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    91  /* Check and change current read FIFO status */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    92  #define CheckAndChangeReadFIFOStatus(m_pstNode) \ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    93      do{\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    94          if((m_pstNode)->xWriteAddr == (m_pstNode)->xReadAddr)\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    95          {\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    96              (m_pstNode)->eFifoStatus = FIFO_EMPTY;\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    97          }\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    98          else\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	    99          {\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   100              (m_pstNode)->eFifoStatus = FIFO_USING;\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   101          }\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   102      }while(0u)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   103  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   104  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   105  /* Get FIFO list header */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   106  #define GetListHeader(o_psListHeader)\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   107      do{\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   108          (o_psListHeader) = gs_pstListHeader;\ 
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   109      }while(0)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   110  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   111  static void AddInList(tFifoInfo *i_pstFifoNode, tFifoInfo **m_ppstHeader, tErroCode *o_peAddStatus);
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   112  static void FindFifo(tId i_xFifoId, tFifoInfo **o_ppstNode, tErroCode *o_peFindStatus);
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   113  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   114  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   115  **  Function Name       :   ApplyFifo
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   116  **  Description         :   Apply a FIFO
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   117  **  Input Parameter     :   i_xApplyFifoLen need apply FIFO len
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   118                              i_xFifoId FIFO ID. Use find this FIFO.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   119  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   120  **  Output Parameter    :   o_peApplyStatus apply status. If apply success ERRO_NONE, else ERRO_XXX
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   121  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   122  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   123  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   124  **  Created Date        :   2013-3-27
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   125  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   126  void ApplyFifo(tLen i_xApplyFifoLen, tLen i_xFifoId, tErroCode *o_peApplyStatus)
+; Function ApplyFifo
+.L66:
+ApplyFifo:	.type	func
+	mov	d9,d4
+	mov.aa	a12,a4
+.L201:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   127  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   128      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   129      tLen xNodeNeedSpace = 0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   130      int CleanFIFOLenTmp = 0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   131  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   132  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   133      if ((tErroCode *)0u == o_peApplyStatus)
+	mov	d10,d5
+	mov.a	a15,#0
+.L202:
+	sub.a	a10,#8
+.L198:
+	jeq.a	a15,a12,.L2
+.L260:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   134      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   135          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   136      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   137  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   138      /* Confirm apply FIFO header start align as 4Bytes */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   139      CleanFIFOLenTmp = (uint32)(&gs_ucFifo[TOTAL_BYTES - gs_xCleanFifoLen]) & 0x03u;
+	ld.hu	d1,gs_xCleanFifoLen
+.L261:
+	movh.a	a15,#@his(gs_ucFifo+1184)
+	lea	a15,[a15]@los(gs_ucFifo+1184)
+	mov.d	d0,a15
+	sub	d0,d1
+.L262:
+	and	d8,d0,#3
+.L203:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   140  //    CleanFIFOLenTmp = (uint32)(&gs_ucFifo[1184 - 1184]) & 0x03u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   141  //    &gs_ucFifo[TOTAL_BYTES - gs_xCleanFifoLen]计算指向gs_ucFifo数组中有效数据部分的起始地址。
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   142  //    (uint32)：将指针转换为无符号32位整数类型，以便进行位操作。
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   143  //    & 0x03u：这个操作用于检查该地址是否对齐到4字节边界。0x03的二进制形式是00000011，通过与这个掩码进行
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   144  //	   按位与操作，可以得到地址的最低两位。如果结果不为0，则说明地址不是4字节对齐的。
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   145  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   146      if ((i_xApplyFifoLen + STRUCT_LEN + CleanFIFOLenTmp) > gs_xCleanFifoLen)
+	add	d15,d9,d8
+.L263:
+	add	d0,d15,#20
+.L264:
+	jge.u	d1,d0,.L3
+.L265:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   147      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   148          *o_peApplyStatus = ERRO_OVER_MAX;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   149          return;
+	mov	d15,#3
+	j	.L4
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   150      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   151  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   152  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   153      FindFifo(i_xFifoId, &pstNode, o_peApplyStatus);
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   154  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   155      if (ERRO_NONE == *o_peApplyStatus)   /* Note if ERRO_NONE that means ID have registered. */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   156      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   157          *o_peApplyStatus = ERRO_REGISTERED_SECOND;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   158          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   159      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   160  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   161      if (CleanFIFOLenTmp)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   162      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   163          gs_xCleanFifoLen -= CleanFIFOLenTmp;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   164      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   165  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   166      pstNode = (tFifoInfo *)(&gs_ucFifo[TOTAL_BYTES - gs_xCleanFifoLen]);
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   167      pstNode->xOwnerId = i_xFifoId;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   168      pstNode->pvNextFifoList = (void *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   169      pstNode->xFifoLen = i_xApplyFifoLen;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   170      pstNode->xReadAddr = 0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   171      pstNode->xWriteAddr = 0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   172      pstNode->pStartFifoAddr = (unsigned char *)((tFifoInfo *)(&gs_ucFifo[TOTAL_BYTES - gs_xCleanFifoLen]) + 1u);
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   173      pstNode->eFifoStatus = FIFO_EMPTY;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   174      xNodeNeedSpace = (tLen)((unsigned char *)((tFifoInfo *)(&gs_ucFifo[TOTAL_BYTES - gs_xCleanFifoLen]) + 1u) -
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   175                              (unsigned char *)(&gs_ucFifo[TOTAL_BYTES - gs_xCleanFifoLen]));
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   176      xNodeNeedSpace += i_xApplyFifoLen;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   177      gs_xCleanFifoLen -= xNodeNeedSpace;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   178      AddInList(pstNode, &gs_pstListHeader, o_peApplyStatus);
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   179  }
+.L2:
+	ret
+.L3:
+	mov.a	a2,#0
+.L266:
+	st.a	[a10],a2
+	mov.aa	a4,a10
+.L200:
+	mov	d4,d10
+	mov.aa	a5,a12
+.L199:
+	call	FindFifo
+.L204:
+	ld.bu	d15,[a12]
+.L267:
+	jne	d15,#0,.L5
+.L268:
+	mov	d15,#5
+.L4:
+	st.b	[a12],d15
+.L269:
+	ret
+.L5:
+	ld.hu	d0,gs_xCleanFifoLen
+.L270:
+	jeq	d8,#0,.L7
+.L271:
+	sub	d0,d8
+	extr.u	d0,d0,#0,#16
+.L7:
+	mov.d	d15,a15
+.L272:
+	sub	d15,d0
+	mov.a	a15,#0
+.L273:
+	mov.a	a4,d15
+.L274:
+	mov	d15,#0
+	mov.aa	a6,a12
+.L205:
+	st.h	[a4],d10
+.L275:
+	st.a	[a4]16,a15
+.L276:
+	st.h	[a4]2,d9
+.L277:
+	st.h	[a4]4,d15
+.L278:
+	st.h	[a4]6,d15
+.L279:
+	lea	a15,[a4]20
+.L280:
+	st.a	[a4]12,a15
+.L281:
+	addsc.a	a15,a15,d9,#0
+.L282:
+	st.b	[a4]8,d15
+.L283:
+	sub.a	a15,a15,a4
+	mov.d	d15,a15
+.L284:
+	sub	d0,d15
+	lea	a5,gs_pstListHeader
+.L285:
+	st.h	gs_xCleanFifoLen,d0
+.L286:
+	j	AddInList
+.L141:
+	
+__ApplyFifo_function_end:
+	.size	ApplyFifo,__ApplyFifo_function_end-ApplyFifo
+.L89:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.WriteDataInFifo',code,cluster('WriteDataInFifo')
+	.sect	'.text.uds_fifo.WriteDataInFifo'
+	.align	2
+	
+	.global	WriteDataInFifo
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   180  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   181  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   182  **  Function Name       :   WriteDataInFifo
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   183  **  Description         :   write data in FIFO.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   184  **  Input Parameter     :   i_xFifoId   FIFO ID
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   185                              i_pucWriteDataBuf Need write data buffer
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   186                              i_xWriteDatalen  write data len
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   187  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   188  **  Output Parameter    :   o_peWriteStatus write data status. If successful ERRO_NONE, else ERRO_XX
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   189  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   190  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   191  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   192  **  Created Date        :   2013-3-27
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   193  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   194  void WriteDataInFifo(tId i_xFifoId,
+; Function WriteDataInFifo
+.L68:
+WriteDataInFifo:	.type	func
+	sub.a	a10,#8
+.L206:
+	mov	d8,d4
+	mov.aa	a12,a4
+.L209:
+	mov	d9,d5
+	mov.aa	a13,a5
+.L210:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   195                       unsigned char *i_pucWriteDataBuf,
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   196                       tLen i_xWriteDatalen,
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   197                       tErroCode *o_peWriteStatus)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   198  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   199      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   200      tLen xIndex = 0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   201      tLen xCanWriteTotal = 0u;
+	mov	d15,#0
+	st.h	[a10],d15
+.L291:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   202  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   203  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   204      if ((tErroCode *)0u == o_peWriteStatus)
+	mov.a	a15,#0
+.L292:
+	jeq.a	a15,a13,.L8
+.L293:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   205      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   206          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   207      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   208  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   209      if ((unsigned char *)0u == i_pucWriteDataBuf)
+	jne.a	a15,a12,.L9
+.L294:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   210      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   211          *o_peWriteStatus = ERRO_POINTER_NULL;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   212          return;
+	mov	d15,#4
+	j	.L10
+.L9:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   213      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   214  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   215  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   216      GetCanWriteLen(i_xFifoId, &xCanWriteTotal, o_peWriteStatus);
+	mov.aa	a4,a10
+.L207:
+	call	GetCanWriteLen
+.L208:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   217  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   218      if (ERRO_NONE != *o_peWriteStatus)
+	ld.bu	d15,[a13]
+.L295:
+	jne	d15,#0,.L11
+.L296:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   219      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   220          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   221      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   222  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   223      if (i_xWriteDatalen > xCanWriteTotal)
+	ld.hu	d15,[a10]0
+.L297:
+	jge.u	d15,d9,.L12
+.L298:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   224      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   225          *o_peWriteStatus = ERRO_OVER_MAX;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   226          return;
+	mov	d15,#3
+	j	.L13
+.L12:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   227      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   228  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   229      FindFifo(i_xFifoId, &pstNode, o_peWriteStatus);
+	st.a	[a10]4,a15
+	lea	a4,[a10]4
+.L299:
+	mov	d4,d8
+	mov.aa	a5,a13
+.L211:
+	call	FindFifo
+.L212:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   230  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   231      if (ERRO_NONE != *o_peWriteStatus)
+	ld.bu	d15,[a13]
+.L300:
+	ld.a	a15,[a10]4
+.L213:
+	jne	d15,#0,.L14
+.L301:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   232      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   233          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   234      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   235  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   236      for (xIndex = 0u; xIndex < i_xWriteDatalen; xIndex++)
+	mov	d0,#0
+	j	.L15
+.L16:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   237      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   238          (pstNode->pStartFifoAddr)[pstNode->xWriteAddr] = i_pucWriteDataBuf[xIndex];
+	ld.a	a2,[a15]12
+.L302:
+	ld.hu	d15,[a15]6
+.L303:
+	addsc.a	a2,a2,d15,#0
+.L304:
+	ld.bu	d15,[a12+]
+.L305:
+	st.b	[a2],d15
+.L306:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   239          AddWriteCounter(pstNode);
+	ld.hu	d15,[a15]6
+	add	d15,#1
+	st.h	[a15]6,d15
+	ld.hu	d1,[a15]2
+	ld.hu	d15,[a15]6
+	jlt.u	d15,d1,.L17
+	sub	d15,d1
+	st.h	[a15]6,d15
+.L17:
+	add	d0,#1
+.L214:
+	extr.u	d0,d0,#0,#16
+.L15:
+	jlt.u	d0,d9,.L16
+.L307:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   240      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   241  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   242      /* Check and change write FIFO status */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   243      CheckAndChangeWriteFIFOStatus(pstNode);
+	ld.hu	d15,[a15]6
+	ld.hu	d0,[a15]4
+.L215:
+	eq	d15,d15,d0
+	add	d15,#1
+	st.b	[a15]8,d15
+.L308:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   244      *o_peWriteStatus = ERRO_NONE;
+	mov	d15,#0
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   245  }
+.L10:
+.L13:
+	st.b	[a13],d15
+.L14:
+.L11:
+.L8:
+	ret
+.L151:
+	
+__WriteDataInFifo_function_end:
+	.size	WriteDataInFifo,__WriteDataInFifo_function_end-WriteDataInFifo
+.L94:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.ReadDataFromFifo',code,cluster('ReadDataFromFifo')
+	.sect	'.text.uds_fifo.ReadDataFromFifo'
+	.align	2
+	
+	.global	ReadDataFromFifo
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   246  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   247  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   248  **  Function Name       :   ReadDataFromFifo
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   249  **  Description         :   Read data from FIFO.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   250  **  Input Parameter     :   i_xFifoId need read FIFO
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   251                              i_xNeedReadDataLen read data len
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   252  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   253  **  Output Parameter    :   o_pucReadDataBuf need read data buffer.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   254                              o_pxReadLen need read data len
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   255                              o_peReadStatus read status. If read successful ERRO_NONE, else ERRO_XXX
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   256  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   257  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   258  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   259  **  Created Date        :   2013-3-27
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   260  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   261  void ReadDataFromFifo(tId i_xFifoId, tLen i_xNeedReadDataLen,
+; Function ReadDataFromFifo
+.L70:
+ReadDataFromFifo:	.type	func
+	sub.a	a10,#8
+.L216:
+	mov	e8,d5,d4
+	mov.aa	a12,a4
+.L220:
+	mov.aa	a13,a5
+.L221:
+	mov.aa	a14,a6
+.L222:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   262                        unsigned char *o_pucReadDataBuf,
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   263                        tLen *o_pxReadLen,
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   264                        tErroCode *o_peReadStatus)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   265  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   266      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   267      tLen xIndex = 0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   268      tLen xCanReadTotal = 0u;
+	mov	d15,#0
+	st.h	[a10],d15
+.L313:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   269  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   270  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   271      if ((tErroCode *)0u == o_peReadStatus)
+	mov.a	a15,#0
+.L314:
+	jeq.a	a15,a14,.L18
+.L315:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   272      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   273          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   274      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   275  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   276      if ((unsigned char *)0u == o_pucReadDataBuf ||
+	jeq.a	a15,a12,.L19
+.L316:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   277              (tLen *)0u == o_pxReadLen ||
+	jeq.a	a15,a13,.L20
+.L223:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   278              (tLen)0u == i_xNeedReadDataLen )
+	jne	d9,#0,.L21
+.L20:
+.L19:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   279      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   280          *o_peReadStatus = ERRO_POINTER_NULL;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   281          return;
+	mov	d15,#4
+	j	.L22
+.L21:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   282      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   283  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   284  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   285      GetCanReadLen(i_xFifoId, &xCanReadTotal, o_peReadStatus);
+	mov.aa	a4,a10
+.L219:
+	mov.aa	a5,a14
+.L218:
+	call	GetCanReadLen
+.L217:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   286  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   287      if (ERRO_NONE != *o_peReadStatus)
+	ld.bu	d15,[a14]
+.L317:
+	jne	d15,#0,.L23
+.L318:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   288      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   289          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   290      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   291  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   292      FindFifo(i_xFifoId, &pstNode, o_peReadStatus);
+	st.a	[a10]4,a15
+	lea	a4,[a10]4
+.L224:
+	mov	d4,d8
+	mov.aa	a5,a14
+.L225:
+	call	FindFifo
+.L226:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   293  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   294      if (ERRO_NONE != *o_peReadStatus)
+	ld.bu	d15,[a14]
+.L319:
+	ld.a	a15,[a10]4
+.L227:
+	jne	d15,#0,.L24
+.L320:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   295      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   296          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   297      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   298  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   299      xCanReadTotal = xCanReadTotal > i_xNeedReadDataLen ? i_xNeedReadDataLen : xCanReadTotal;
+	ld.hu	d15,[a10]0
+.L321:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   300      *o_pxReadLen = xCanReadTotal;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   301  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   302      for (xIndex = 0u; xIndex < xCanReadTotal; xIndex++)
+	mov	d0,#0
+.L228:
+	min.u	d15,d15,d9
+	st.h	[a10],d15
+.L229:
+	st.h	[a13],d15
+.L322:
+	j	.L25
+.L26:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   303      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   304          o_pucReadDataBuf[xIndex] = (pstNode->pStartFifoAddr)[pstNode->xReadAddr] ;
+	addsc.a	a2,a12,d0,#0
+.L323:
+	ld.a	a4,[a15]12
+.L324:
+	ld.hu	d15,[a15]4
+.L325:
+	addsc.a	a4,a4,d15,#0
+	ld.bu	d15,[a4]
+.L326:
+	st.b	[a2],d15
+.L327:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   305          AddReadCounter(pstNode);
+	ld.hu	d15,[a15]4
+	add	d15,#1
+	st.h	[a15]4,d15
+	ld.hu	d1,[a15]2
+	ld.hu	d15,[a15]4
+	jlt.u	d15,d1,.L27
+	sub	d15,d1
+	st.h	[a15]4,d15
+.L27:
+	add	d0,#1
+.L230:
+	extr.u	d0,d0,#0,#16
+.L25:
+	ld.hu	d15,[a10]0
+.L328:
+	jlt.u	d0,d15,.L26
+.L329:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   306      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   307  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   308      /* Check and change read FIFO status */
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   309      CheckAndChangeReadFIFOStatus(pstNode);
+	ld.hu	d15,[a15]6
+	ld.hu	d0,[a15]4
+.L231:
+	ne	d15,d15,d0
+	st.b	[a15]8,d15
+.L330:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   310      *o_peReadStatus = ERRO_NONE;
+	mov	d15,#0
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   311  }
+.L22:
+	st.b	[a14],d15
+.L24:
+.L23:
+.L18:
+	ret
+.L160:
+	
+__ReadDataFromFifo_function_end:
+	.size	ReadDataFromFifo,__ReadDataFromFifo_function_end-ReadDataFromFifo
+.L99:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.GetCanReadLen',code,cluster('GetCanReadLen')
+	.sect	'.text.uds_fifo.GetCanReadLen'
+	.align	2
+	
+	.global	GetCanReadLen
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   312  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   313  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   314  **  Function Name       :   GetCanReadLen
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   315  **  Description         :   Get FIFO have data.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   316  **  Input Parameter     :   i_xFifoId FIFO ID
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   317  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   318  **  Output Parameter    :   o_pxCanReadLen how much data can read.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   319                              o_peGetStatus get status. If get successful ERRO_NONE, else ERRO_XXX
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   320  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   321  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   322  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   323  **  Created Date        :   2013-3-27
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   324  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   325  void GetCanReadLen(tId i_xFifoId, tLen *o_pxCanReadLen, tErroCode *o_peGetStatus)
+; Function GetCanReadLen
+.L72:
+GetCanReadLen:	.type	func
+	sub.a	a10,#8
+.L232:
+	mov.aa	a12,a4
+.L235:
+	mov.aa	a13,a5
+.L236:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   326  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   327      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   328  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   329  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   330      if ((tErroCode *)0u == o_peGetStatus)
+	mov.a	a15,#0
+.L335:
+	jeq.a	a15,a13,.L28
+.L336:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   331      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   332          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   333      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   334  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   335      if ((tLen *)0u == o_pxCanReadLen)
+	jne.a	a15,a12,.L29
+.L337:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   336      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   337          *o_peGetStatus = ERRO_POINTER_NULL;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   338          return;
+	mov	d15,#4
+	j	.L30
+.L29:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   339      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   340  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   341  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   342      FindFifo(i_xFifoId, &pstNode, o_peGetStatus);
+	st.a	[a10],a15
+	mov.aa	a4,a10
+.L234:
+	call	FindFifo
+.L233:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   343  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   344      if (ERRO_NONE != *o_peGetStatus)
+	ld.bu	d15,[a13]
+.L338:
+	ld.a	a15,[a10]
+.L237:
+	jne	d15,#0,.L31
+.L339:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   345      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   346          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   347      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   348  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   349      if (FIFO_USING == pstNode->eFifoStatus)
+	ld.bu	d15,[a15]8
+.L340:
+	jne	d15,#1,.L32
+.L341:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   350      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   351          *o_pxCanReadLen = (pstNode->xReadAddr > pstNode->xWriteAddr) ?
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   352                            (pstNode->xFifoLen - pstNode->xReadAddr + pstNode->xWriteAddr) :
+	ld.hu	d15,[a15]6
+.L342:
+	ld.hu	d1,[a15]4
+.L343:
+	jge.u	d15,d1,.L33
+.L344:
+	ld.hu	d0,[a15]2
+.L345:
+	sub	d0,d1
+.L346:
+	add	d0,d15
+	j	.L34
+.L33:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   353                            (pstNode->xWriteAddr - pstNode->xReadAddr);
+	sub	d0,d15,d1
+.L34:
+	st.h	[a12],d0
+.L347:
+	j	.L35
+.L32:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   354      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   355      else if (FIFO_FULL == pstNode->eFifoStatus)
+	jne	d15,#2,.L36
+.L348:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   356      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   357          *o_pxCanReadLen = pstNode->xFifoLen;
+	ld.hu	d15,[a15]2
+.L349:
+	j	.L37
+.L36:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   358      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   359      else
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   360      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   361          *o_pxCanReadLen = (tLen)0u;
+	mov	d15,#0
+.L37:
+	st.h	[a12],d15
+.L35:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   362      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   363  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   364      *o_peGetStatus = ERRO_NONE;
+	mov	d15,#0
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   365  }
+.L30:
+	st.b	[a13],d15
+.L31:
+.L28:
+	ret
+.L170:
+	
+__GetCanReadLen_function_end:
+	.size	GetCanReadLen,__GetCanReadLen_function_end-GetCanReadLen
+.L104:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.GetCanWriteLen',code,cluster('GetCanWriteLen')
+	.sect	'.text.uds_fifo.GetCanWriteLen'
+	.align	2
+	
+	.global	GetCanWriteLen
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   366  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   367  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   368  **  Function Name       :   GetCanWriteLen
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   369  **  Description         :   Get can write data.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   370  **  Input Parameter     :   i_xFifoId FIFO ID
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   371  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   372  **  Output Parameter    :   o_pxCanWriteLen how much data can write.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   373                              o_peGetStatus get data status. If get successful ERRO_NONE, else ERRO_XX
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   374  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   375  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   376  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   377  **  Created Date        :   2013-3-27
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   378  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   379  void GetCanWriteLen(tId i_xFifoId, tLen *o_pxCanWriteLen, tErroCode *o_peGetStatus)
+; Function GetCanWriteLen
+.L74:
+GetCanWriteLen:	.type	func
+	sub.a	a10,#8
+.L238:
+	mov.aa	a12,a4
+.L241:
+	mov.aa	a13,a5
+.L242:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   380  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   381      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   382  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   383  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   384      if ((tErroCode *)0u == o_peGetStatus)
+	mov.a	a15,#0
+.L354:
+	jeq.a	a15,a13,.L38
+.L355:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   385      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   386          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   387      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   388  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   389      if ((tLen *)0u == o_pxCanWriteLen)
+	jne.a	a15,a12,.L39
+.L356:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   390      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   391          *o_peGetStatus = ERRO_POINTER_NULL;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   392          return;
+	mov	d15,#4
+	j	.L40
+.L39:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   393      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   394  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   395  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   396      FindFifo(i_xFifoId, &pstNode, o_peGetStatus);
+	st.a	[a10],a15
+	mov.aa	a4,a10
+.L240:
+	call	FindFifo
+.L239:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   397  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   398      if (ERRO_NONE != *o_peGetStatus)
+	ld.bu	d15,[a13]
+.L357:
+	ld.a	a15,[a10]
+.L243:
+	jne	d15,#0,.L41
+.L358:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   399      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   400          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   401      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   402  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   403      if (FIFO_USING == pstNode->eFifoStatus)
+	ld.bu	d15,[a15]8
+.L359:
+	jne	d15,#1,.L42
+.L360:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   404      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   405          *o_pxCanWriteLen = (pstNode->xReadAddr > pstNode->xWriteAddr) ?
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   406                             (pstNode->xReadAddr - pstNode->xWriteAddr) :
+	ld.hu	d1,[a15]6
+.L361:
+	ld.hu	d15,[a15]4
+.L362:
+	jge.u	d1,d15,.L43
+.L363:
+	sub	d15,d1
+	j	.L44
+.L43:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   407                             (pstNode->xFifoLen + pstNode->xReadAddr - pstNode->xWriteAddr);
+	ld.hu	d0,[a15]2
+.L364:
+	add	d0,d15
+.L365:
+	sub	d15,d0,d1
+.L44:
+	st.h	[a12],d15
+.L366:
+	j	.L45
+.L42:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   408      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   409      else if (FIFO_EMPTY == pstNode->eFifoStatus)
+	jne	d15,#0,.L46
+.L367:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   410      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   411          *o_pxCanWriteLen = pstNode->xFifoLen;
+	ld.hu	d15,[a15]2
+.L368:
+	j	.L47
+.L46:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   412      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   413      else
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   414      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   415          *o_pxCanWriteLen = (tLen)0u;
+	mov	d15,#0
+.L47:
+	st.h	[a12],d15
+.L45:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   416      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   417  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   418      *o_peGetStatus = ERRO_NONE;
+	mov	d15,#0
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   419  }
+.L40:
+	st.b	[a13],d15
+.L41:
+.L38:
+	ret
+.L175:
+	
+__GetCanWriteLen_function_end:
+	.size	GetCanWriteLen,__GetCanWriteLen_function_end-GetCanWriteLen
+.L109:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.AddInList',code,cluster('AddInList')
+	.sect	'.text.uds_fifo.AddInList'
+	.align	2
+	
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   420  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   421  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   422  **  Function Name       :   AddInList
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   423  **  Description         :   Add node in list
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   424  **  Input Parameter     :   i_pstFifoNode need add in list node.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   425  **  Modify Parameter    :   m_ppstHeader header list
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   426  **  Output Parameter    :   o_peAddStatus add status
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   427  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   428  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   429  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   430  **  Created Date        :   2013-3-26
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   431  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   432  static void AddInList(tFifoInfo *i_pstFifoNode, tFifoInfo **m_ppstHeader, tErroCode *o_peAddStatus)
+; Function AddInList
+.L76:
+AddInList:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   433  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   434      tFifoInfo *pstTemp = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   435  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   436  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   437      if ((tErroCode *)0u == o_peAddStatus)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   438      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   439          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   440      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   441  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   442      if ((tFifoInfo **)0u == m_ppstHeader || (tFifoInfo *)0u == i_pstFifoNode)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   443      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   444          *o_peAddStatus = ERRO_POINTER_NULL;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   445          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   446      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   447  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   448  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   449  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   450      if ((tFifoInfo *)0u == *m_ppstHeader)
+	ld.a	a15,[a5]
+.L244:
+	mov.a	a2,#0
+.L392:
+	jne.a	a2,a15,.L50
+.L393:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   451      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   452          *m_ppstHeader = i_pstFifoNode;
+	st.a	[a5],a4
+.L394:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   453          *o_peAddStatus = ERRO_NONE;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   454          return;
+	j	.L49
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   455      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   456  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   457      pstTemp = *m_ppstHeader;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   458  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   459      while ((void *)0u != pstTemp->pvNextFifoList)
+.L51:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   460      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   461          if (i_pstFifoNode == pstTemp)
+	jne.a	a4,a15,.L52
+.L395:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   462          {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   463              *o_peAddStatus = ERRO_REGISTERED_SECOND;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   464              return;
+	mov	d15,#5
+	j	.L53
+.L52:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   465          }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   466  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   467          pstTemp = (tFifoInfo *)(pstTemp->pvNextFifoList);
+	ld.a	a15,[a15]16
+.L50:
+	ld.a	a5,[a15]16
+.L396:
+	jne.a	a2,a5,.L51
+.L397:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   468      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   469  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   470      pstTemp->pvNextFifoList = (void *)i_pstFifoNode;
+	st.a	[a15]16,a4
+.L398:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   471      i_pstFifoNode->pvNextFifoList = (tErroCode *)0u;
+	st.a	[a4]16,a2
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   472      *o_peAddStatus = ERRO_NONE;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   473  }
+.L49:
+	mov	d15,#0
+.L53:
+	st.b	[a6],d15
+.L399:
+	ret
+.L186:
+	
+__AddInList_function_end:
+	.size	AddInList,__AddInList_function_end-AddInList
+.L129:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.FindFifo',code,cluster('FindFifo')
+	.sect	'.text.uds_fifo.FindFifo'
+	.align	2
+	
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   474  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   475  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   476  **  Function Name       :   FindFifo
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   477  **  Description         :   Find FIFO in FIFO list.
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   478  **  Input Parameter     :   FindFifo
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   479  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   480  **  Output Parameter    :   o_ppstNode
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   481                              o_peFindStatus
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   482  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   483  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   484  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   485  **  Created Date        :   2013-3-26
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   486  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   487  static void FindFifo(tId i_xFifoId, tFifoInfo **o_ppstNode, tErroCode *o_peFindStatus)
+; Function FindFifo
+.L78:
+FindFifo:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   488  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   489      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   490  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   491  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   492      if ((tErroCode *)0u == o_peFindStatus)
+	mov.a	a15,#0
+.L404:
+	jeq.a	a15,a5,.L54
+.L405:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   493      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   494          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   495      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   496  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   497      if ((tFifoInfo **)0u == o_ppstNode)
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   498      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   499          *o_peFindStatus = ERRO_POINTER_NULL;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   500          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   501      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   502  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   503  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   504      GetListHeader(pstNode);
+	ld.a	a15,gs_pstListHeader
+.L245:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   505  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   506      while ((tFifoInfo *)0u != pstNode)
+	mov.a	a2,#0
+.L406:
+	j	.L55
+.L56:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   507      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   508          if (i_xFifoId == pstNode->xOwnerId)
+	ld.hu	d15,[a15]0
+.L407:
+	jne	d15,d4,.L57
+.L408:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   509          {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   510              *o_peFindStatus = ERRO_NONE;
+	mov	d15,#0
+	st.b	[a5],d15
+.L409:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   511              *o_ppstNode = pstNode;
+	st.a	[a4],a15
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   512              return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   513          }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   514  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   515          pstNode = (tFifoInfo *)pstNode->pvNextFifoList;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   516      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   517  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   518      *o_peFindStatus = ERRO_NO_NODE;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   519  }
+.L54:
+	ret
+.L57:
+	ld.a	a15,[a15]16
+.L55:
+	jne.a	a2,a15,.L56
+.L410:
+	mov	d15,#2
+	st.b	[a5],d15
+.L411:
+	ret
+.L192:
+	
+__FindFifo_function_end:
+	.size	FindFifo,__FindFifo_function_end-FindFifo
+.L134:
+	; End of function
+	
+	.sdecl	'.text.uds_fifo.ClearFIFO',code,cluster('ClearFIFO')
+	.sect	'.text.uds_fifo.ClearFIFO'
+	.align	2
+	
+	.global	ClearFIFO
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   520  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   521  /**********************************************************
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   522  **  Function Name       :   ClearFIFO
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   523  **  Description         :   Clear FIFO, set read pointer equal write pointer
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   524  **  Input Parameter     :   i_xFifoId FIFO ID
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   525  **  Modify Parameter    :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   526  **  Output Parameter    :   o_peGetStatus get data status. If get successful ERRO_NONE, else ERRO_XX
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   527  **  Return Value        :   none
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   528  **  Version             :   v00.00.01
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   529  **  Author              :   Tomlin
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   530  **  Created Date        :   2019-6-18
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   531  **********************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   532  void ClearFIFO(tId i_xFifoId, tErroCode *o_peGetStatus)
+; Function ClearFIFO
+.L80:
+ClearFIFO:	.type	func
+	sub.a	a10,#8
+.L246:
+	mov.aa	a12,a4
+.L249:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   533  {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   534      tFifoInfo *pstNode = (tFifoInfo *)0u;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   535  #ifdef SAFE_LEVEL_O3
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   536  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   537      if ((tErroCode *)0u == o_peGetStatus)
+	mov.a	a15,#0
+.L373:
+	jeq.a	a15,a12,.L59
+.L374:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   538      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   539          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   540      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   541  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   542  #endif
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   543      FindFifo(i_xFifoId, &pstNode, o_peGetStatus);
+	st.a	[a10],a15
+	mov.aa	a4,a10
+.L248:
+	mov.aa	a5,a12
+.L250:
+	call	FindFifo
+.L247:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   544  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   545      if (ERRO_NONE != *o_peGetStatus)
+	ld.bu	d15,[a12]
+.L375:
+	ld.a	a15,[a10]
+.L251:
+	jne	d15,#0,.L60
+.L376:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   546      {
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   547          return;
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   548      }
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   549  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   550      //DisableAllInterrupts();
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   551      pstNode->eFifoStatus = FIFO_EMPTY;
+	st.b	[a15]8,d15
+.L377:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   552      pstNode->xReadAddr = pstNode->xWriteAddr;
+	ld.hu	d0,[a15]6
+.L378:
+	st.h	[a15]4,d0
+.L379:
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   553      //EnableAllInterrupts();
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   554      *o_peGetStatus = ERRO_NONE;
+	st.b	[a12],d15
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   555  }
+.L60:
+.L59:
+	ret
+.L180:
+	
+__ClearFIFO_function_end:
+	.size	ClearFIFO,__ClearFIFO_function_end-ClearFIFO
+.L114:
+	; End of function
+	
+	.sdecl	'.data.uds_fifo.gs_ucFifo',data,cluster('gs_ucFifo')
+	.sect	'.data.uds_fifo.gs_ucFifo'
+gs_ucFifo:	.type	object
+	.size	gs_ucFifo,1184
+	.space	1184
+	.sdecl	'.zdata.uds_fifo.gs_pstListHeader',data,cluster('gs_pstListHeader')
+	.sect	'.zdata.uds_fifo.gs_pstListHeader'
+	.align	4
+gs_pstListHeader:	.type	object
+	.size	gs_pstListHeader,4
+	.space	4
+	.sdecl	'.zdata.uds_fifo.gs_xCleanFifoLen',data,cluster('gs_xCleanFifoLen')
+	.sect	'.zdata.uds_fifo.gs_xCleanFifoLen'
+	.align	2
+gs_xCleanFifoLen:	.type	object
+	.size	gs_xCleanFifoLen,2
+	.half	1184
+	.calls	'ApplyFifo','FindFifo'
+	.calls	'ApplyFifo','AddInList'
+	.calls	'WriteDataInFifo','GetCanWriteLen'
+	.calls	'WriteDataInFifo','FindFifo'
+	.calls	'ReadDataFromFifo','GetCanReadLen'
+	.calls	'ReadDataFromFifo','FindFifo'
+	.calls	'GetCanReadLen','FindFifo'
+	.calls	'GetCanWriteLen','FindFifo'
+	.calls	'ClearFIFO','FindFifo'
+	.calls	'DisableAllInterrupts','',0
+	.calls	'EnableAllInterrupts','',0
+	.calls	'ApplyFifo','',8
+	.calls	'WriteDataInFifo','',8
+	.calls	'ReadDataFromFifo','',8
+	.calls	'GetCanReadLen','',8
+	.calls	'GetCanWriteLen','',8
+	.calls	'AddInList','',0
+	.calls	'FindFifo','',0
+	.calls	'ClearFIFO','',8
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L82:
+	.word	794
+	.half	3
+	.word	.L83
+	.byte	4
+.L81:
+	.byte	1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L84
+.L142:
+	.byte	2
+	.byte	'unsigned short int',0,2,7,3,1,22,9,1,4
+	.byte	'ERRO_NONE',0,0,4
+	.byte	'ERRO_LEES_MIN',0,1,4
+	.byte	'ERRO_NO_NODE',0,2,4
+	.byte	'ERRO_OVER_MAX',0,3,4
+	.byte	'ERRO_POINTER_NULL',0,4,4
+	.byte	'ERRO_REGISTERED_SECOND',0,5,4
+	.byte	'ERRO_TIME_TYPE_ERRO',0,6,4
+	.byte	'ERRO_TIME_USEING',0,7,4
+	.byte	'ERRO_TIMEOUT',0,8,4
+	.byte	'ERRO_WRITE_ERRO',0,9,4
+	.byte	'ERRO_READ_ERRO',0,10,0
+.L145:
+	.byte	5
+	.word	172
+	.byte	3,2,16,9,1,4
+	.byte	'FIFO_EMPTY',0,0,4
+	.byte	'FIFO_USING',0,1,4
+	.byte	'FIFO_FULL',0,2,0,2
+	.byte	'unsigned char',0,1,8
+.L153:
+	.byte	5
+	.word	422
+	.byte	6
+	.byte	'void',0,5
+	.word	444
+	.byte	7,2,23,9,20,8
+	.byte	'xOwnerId',0
+	.word	150
+	.byte	2,2,35,0,8
+	.byte	'xFifoLen',0
+	.word	150
+	.byte	2,2,35,2,8
+	.byte	'xReadAddr',0
+	.word	150
+	.byte	2,2,35,4,8
+	.byte	'xWriteAddr',0
+	.word	150
+	.byte	2,2,35,6,8
+	.byte	'eFifoStatus',0
+	.word	378
+	.byte	1,2,35,8,8
+	.byte	'pStartFifoAddr',0
+	.word	439
+	.byte	4,2,35,12,8
+	.byte	'pvNextFifoList',0
+	.word	450
+	.byte	4,2,35,16,0
+.L147:
+	.byte	5
+	.word	455
+.L149:
+	.byte	2
+	.byte	'int',0,4,5
+.L164:
+	.byte	5
+	.word	150
+.L188:
+	.byte	5
+	.word	605
+	.byte	2
+	.byte	'unsigned int',0,4,7,9
+	.byte	'__size_t',0,2,1,1
+	.word	627
+	.byte	10,1,5
+	.word	660
+	.byte	9
+	.byte	'__codeptr',0,2,1,1
+	.word	662
+	.byte	9
+	.byte	'tErroCode',0,1,35,3
+	.word	172
+	.byte	9
+	.byte	'tId',0,1,37,24
+	.word	150
+	.byte	9
+	.byte	'tLen',0,1,38,24
+	.word	150
+	.byte	9
+	.byte	'_iob_flag_t',0,3,82,25
+	.word	150
+	.byte	9
+	.byte	'tFifoStatus',0,2,21,3
+	.word	378
+	.byte	9
+	.byte	'tFifoInfo',0,2,32,3
+	.word	455
+.L197:
+	.byte	11,160,9
+	.word	422
+	.byte	12,159,9,0,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L83:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,4,1,58,15,59,15,57,15,11,15
+	.byte	0,0,4,40,0,3,8,28,13,0,0,5,15,0,73,19,0,0,6,59,0,3,8,0,0,7,19,1,58,15,59,15,57,15,11,15,0,0,8,13,0,3,8
+	.byte	73,19,11,15,56,9,0,0,9,22,0,3,8,58,15,59,15,57,15,73,19,0,0,10,21,0,54,15,0,0,11,1,1,11,15,73,19,0,0,12
+	.byte	33,0,47,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L84:
+	.word	.L253-.L252
+.L252:
+	.half	3
+	.word	.L255-.L254
+.L254:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'D:\\Program Files (x86)\\TASKING\\TriCore v6.2r2\\ctc\\include\\',0,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.h',0,0,0,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0
+	.byte	'stdio.h',0,1,0,0,0
+.L255:
+.L253:
+	.sdecl	'.debug_info',debug,cluster('ApplyFifo')
+	.sect	'.debug_info'
+.L85:
+	.word	324
+	.half	3
+	.word	.L86
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L88,.L87
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'ApplyFifo',0,1,126,6,1,1,1
+	.word	.L66,.L141,.L65
+	.byte	4
+	.byte	'i_xApplyFifoLen',0,1,126,21
+	.word	.L142,.L143
+	.byte	4
+	.byte	'i_xFifoId',0,1,126,43
+	.word	.L142,.L144
+	.byte	4
+	.byte	'o_peApplyStatus',0,1,126,65
+	.word	.L145,.L146
+	.byte	5
+	.word	.L66,.L141
+	.byte	6
+	.byte	'pstNode',0,1,128,1,16
+	.word	.L147,.L148
+	.byte	6
+	.byte	'CleanFIFOLenTmp',0,1,130,1,9
+	.word	.L149,.L150
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('ApplyFifo')
+	.sect	'.debug_abbrev'
+.L86:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('ApplyFifo')
+	.sect	'.debug_line'
+.L87:
+	.word	.L257-.L256
+.L256:
+	.half	3
+	.word	.L259-.L258
+.L258:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L259:
+	.byte	5,6,7,0,5,2
+	.word	.L66
+	.byte	3,253,0,1,5,9,9
+	.half	.L201-.L66
+	.byte	3,7,1,5,6,9
+	.half	.L202-.L201
+	.byte	3,121,1,5,5,9
+	.half	.L198-.L202
+	.byte	3,7,1,5,57,7,9
+	.half	.L260-.L198
+	.byte	3,6,1,5,33,9
+	.half	.L261-.L260
+	.byte	1,5,76,9
+	.half	.L262-.L261
+	.byte	1,5,39,9
+	.half	.L203-.L262
+	.byte	3,7,1,5,26,9
+	.half	.L263-.L203
+	.byte	1,5,5,9
+	.half	.L264-.L263
+	.byte	1,5,28,7,9
+	.half	.L265-.L264
+	.byte	3,2,1,5,9,3,1,1,5,1,9
+	.half	.L2-.L265
+	.byte	3,30,1,5,26,7,9
+	.half	.L3-.L2
+	.byte	3,77,1,9
+	.half	.L266-.L3
+	.byte	3,25,1,5,35,9
+	.half	.L200-.L266
+	.byte	1,5,22,9
+	.half	.L204-.L200
+	.byte	3,2,1,5,5,9
+	.half	.L267-.L204
+	.byte	1,5,28,7,9
+	.half	.L268-.L267
+	.byte	3,2,1,5,26,9
+	.half	.L4-.L268
+	.byte	1,5,1,9
+	.half	.L269-.L4
+	.byte	3,22,1,5,57,7,9
+	.half	.L5-.L269
+	.byte	3,88,1,5,5,9
+	.half	.L270-.L5
+	.byte	3,22,1,5,26,7,9
+	.half	.L271-.L270
+	.byte	3,2,1,5,30,9
+	.half	.L7-.L271
+	.byte	3,3,1,5,31,9
+	.half	.L272-.L7
+	.byte	3,2,1,5,30,9
+	.half	.L273-.L272
+	.byte	3,126,1,5,26,9
+	.half	.L274-.L273
+	.byte	3,4,1,5,43,3,8,1,5,23,9
+	.half	.L205-.L274
+	.byte	3,117,1,5,29,9
+	.half	.L275-.L205
+	.byte	3,1,1,5,23,9
+	.half	.L276-.L275
+	.byte	3,1,1,5,24,9
+	.half	.L277-.L276
+	.byte	3,1,1,5,25,9
+	.half	.L278-.L277
+	.byte	3,1,1,5,107,9
+	.half	.L279-.L278
+	.byte	3,1,1,5,29,9
+	.half	.L280-.L279
+	.byte	1,9
+	.half	.L281-.L280
+	.byte	3,2,1,5,26,9
+	.half	.L282-.L281
+	.byte	3,127,1,5,29,9
+	.half	.L283-.L282
+	.byte	3,1,1,5,22,9
+	.half	.L284-.L283
+	.byte	3,3,1,5,25,3,1,1,5,59,9
+	.half	.L285-.L284
+	.byte	1,5,43,9
+	.half	.L286-.L285
+	.byte	1,5,1,7,9
+	.half	.L89-.L286
+	.byte	3,1,0,1,1
+.L257:
+	.sdecl	'.debug_ranges',debug,cluster('ApplyFifo')
+	.sect	'.debug_ranges'
+.L88:
+	.word	-1,.L66,0,.L89-.L66,0,0
+	.sdecl	'.debug_info',debug,cluster('WriteDataInFifo')
+	.sect	'.debug_info'
+.L90:
+	.word	384
+	.half	3
+	.word	.L91
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L93,.L92
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'WriteDataInFifo',0,1,194,1,6,1,1,1
+	.word	.L68,.L151,.L67
+	.byte	4
+	.byte	'i_xFifoId',0,1,194,1,26
+	.word	.L142,.L152
+	.byte	4
+	.byte	'i_pucWriteDataBuf',0,1,195,1,37
+	.word	.L153,.L154
+	.byte	4
+	.byte	'i_xWriteDatalen',0,1,196,1,27
+	.word	.L142,.L155
+	.byte	4
+	.byte	'o_peWriteStatus',0,1,197,1,33
+	.word	.L145,.L156
+	.byte	5
+	.word	.L68,.L151
+	.byte	6
+	.byte	'pstNode',0,1,199,1,16
+	.word	.L147,.L157
+	.byte	6
+	.byte	'xIndex',0,1,200,1,10
+	.word	.L142,.L158
+	.byte	6
+	.byte	'xCanWriteTotal',0,1,201,1,10
+	.word	.L142,.L159
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('WriteDataInFifo')
+	.sect	'.debug_abbrev'
+.L91:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('WriteDataInFifo')
+	.sect	'.debug_line'
+.L92:
+	.word	.L288-.L287
+.L287:
+	.half	3
+	.word	.L290-.L289
+.L289:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L290:
+	.byte	5,6,7,0,5,2
+	.word	.L68
+	.byte	3,193,1,1,5,27,9
+	.half	.L210-.L68
+	.byte	3,7,1,5,25,1,5,9,9
+	.half	.L291-.L210
+	.byte	3,3,1,5,5,9
+	.half	.L292-.L291
+	.byte	1,7,9
+	.half	.L293-.L292
+	.byte	3,5,1,5,28,7,9
+	.half	.L294-.L293
+	.byte	3,2,1,5,9,3,1,1,5,32,9
+	.half	.L9-.L294
+	.byte	3,4,1,5,48,9
+	.half	.L207-.L9
+	.byte	1,5,22,9
+	.half	.L208-.L207
+	.byte	3,2,1,5,5,9
+	.half	.L295-.L208
+	.byte	1,5,27,7,9
+	.half	.L296-.L295
+	.byte	3,5,1,5,5,9
+	.half	.L297-.L296
+	.byte	1,5,28,7,9
+	.half	.L298-.L297
+	.byte	3,2,1,5,9,3,1,1,5,26,9
+	.half	.L12-.L298
+	.byte	3,3,1,5,35,9
+	.half	.L299-.L12
+	.byte	1,5,22,9
+	.half	.L212-.L299
+	.byte	3,2,1,5,26,9
+	.half	.L300-.L212
+	.byte	3,126,1,5,5,9
+	.half	.L213-.L300
+	.byte	3,2,1,5,17,7,9
+	.half	.L301-.L213
+	.byte	3,5,1,5,47,1,5,17,9
+	.half	.L16-.L301
+	.byte	3,2,1,5,42,9
+	.half	.L302-.L16
+	.byte	1,5,34,9
+	.half	.L303-.L302
+	.byte	1,5,75,9
+	.half	.L304-.L303
+	.byte	1,5,56,9
+	.half	.L305-.L304
+	.byte	1,5,9,9
+	.half	.L306-.L305
+	.byte	3,1,1,5,55,9
+	.half	.L17-.L306
+	.byte	3,125,1,5,47,9
+	.half	.L15-.L17
+	.byte	1,5,5,7,9
+	.half	.L307-.L15
+	.byte	3,7,1,5,24,9
+	.half	.L308-.L307
+	.byte	3,1,1,5,22,9
+	.half	.L13-.L308
+	.byte	1,5,1,9
+	.half	.L8-.L13
+	.byte	3,1,1,7,9
+	.half	.L94-.L8
+	.byte	0,1,1
+.L288:
+	.sdecl	'.debug_ranges',debug,cluster('WriteDataInFifo')
+	.sect	'.debug_ranges'
+.L93:
+	.word	-1,.L68,0,.L94-.L68,0,0
+	.sdecl	'.debug_info',debug,cluster('ReadDataFromFifo')
+	.sect	'.debug_info'
+.L95:
+	.word	410
+	.half	3
+	.word	.L96
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L98,.L97
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'ReadDataFromFifo',0,1,133,2,6,1,1,1
+	.word	.L70,.L160,.L69
+	.byte	4
+	.byte	'i_xFifoId',0,1,133,2,27
+	.word	.L142,.L161
+	.byte	4
+	.byte	'i_xNeedReadDataLen',0,1,133,2,43
+	.word	.L142,.L162
+	.byte	4
+	.byte	'o_pucReadDataBuf',0,1,134,2,38
+	.word	.L153,.L163
+	.byte	4
+	.byte	'o_pxReadLen',0,1,135,2,29
+	.word	.L164,.L165
+	.byte	4
+	.byte	'o_peReadStatus',0,1,136,2,34
+	.word	.L145,.L166
+	.byte	5
+	.word	.L70,.L160
+	.byte	6
+	.byte	'pstNode',0,1,138,2,16
+	.word	.L147,.L167
+	.byte	6
+	.byte	'xIndex',0,1,139,2,10
+	.word	.L142,.L168
+	.byte	6
+	.byte	'xCanReadTotal',0,1,140,2,10
+	.word	.L142,.L169
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('ReadDataFromFifo')
+	.sect	'.debug_abbrev'
+.L96:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('ReadDataFromFifo')
+	.sect	'.debug_line'
+.L97:
+	.word	.L310-.L309
+.L309:
+	.half	3
+	.word	.L312-.L311
+.L311:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L312:
+	.byte	5,6,7,0,5,2
+	.word	.L70
+	.byte	3,132,2,1,5,26,9
+	.half	.L222-.L70
+	.byte	3,7,1,5,24,1,5,9,9
+	.half	.L313-.L222
+	.byte	3,3,1,5,5,9
+	.half	.L314-.L313
+	.byte	1,5,9,7,9
+	.half	.L315-.L314
+	.byte	3,5,1,5,24,7,9
+	.half	.L316-.L315
+	.byte	3,1,1,5,22,7,9
+	.half	.L223-.L316
+	.byte	3,1,1,5,27,7,9
+	.half	.L19-.L223
+	.byte	3,2,1,5,9,3,1,1,5,31,9
+	.half	.L21-.L19
+	.byte	3,4,1,5,46,9
+	.half	.L219-.L21
+	.byte	1,5,22,9
+	.half	.L217-.L219
+	.byte	3,2,1,5,5,9
+	.half	.L317-.L217
+	.byte	1,5,26,7,9
+	.half	.L318-.L317
+	.byte	3,5,1,5,35,9
+	.half	.L224-.L318
+	.byte	1,5,22,9
+	.half	.L226-.L224
+	.byte	3,2,1,5,26,9
+	.half	.L319-.L226
+	.byte	3,126,1,5,5,9
+	.half	.L227-.L319
+	.byte	3,2,1,5,21,7,9
+	.half	.L320-.L227
+	.byte	3,5,1,5,17,9
+	.half	.L321-.L320
+	.byte	3,3,1,5,35,9
+	.half	.L228-.L321
+	.byte	3,125,1,5,19,1,5,18,9
+	.half	.L229-.L228
+	.byte	3,1,1,5,45,9
+	.half	.L322-.L229
+	.byte	3,2,1,5,25,9
+	.half	.L26-.L322
+	.byte	3,2,1,5,44,9
+	.half	.L323-.L26
+	.byte	1,5,69,9
+	.half	.L324-.L323
+	.byte	1,5,61,9
+	.half	.L325-.L324
+	.byte	1,5,34,9
+	.half	.L326-.L325
+	.byte	1,5,9,9
+	.half	.L327-.L326
+	.byte	3,1,1,5,53,9
+	.half	.L27-.L327
+	.byte	3,125,1,5,32,9
+	.half	.L25-.L27
+	.byte	1,5,45,9
+	.half	.L328-.L25
+	.byte	1,5,5,7,9
+	.half	.L329-.L328
+	.byte	3,7,1,5,23,9
+	.half	.L330-.L329
+	.byte	3,1,1,5,21,9
+	.half	.L22-.L330
+	.byte	1,5,1,9
+	.half	.L18-.L22
+	.byte	3,1,1,7,9
+	.half	.L99-.L18
+	.byte	0,1,1
+.L310:
+	.sdecl	'.debug_ranges',debug,cluster('ReadDataFromFifo')
+	.sect	'.debug_ranges'
+.L98:
+	.word	-1,.L70,0,.L99-.L70,0,0
+	.sdecl	'.debug_info',debug,cluster('GetCanReadLen')
+	.sect	'.debug_info'
+.L100:
+	.word	300
+	.half	3
+	.word	.L101
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L103,.L102
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'GetCanReadLen',0,1,197,2,6,1,1,1
+	.word	.L72,.L170,.L71
+	.byte	4
+	.byte	'i_xFifoId',0,1,197,2,24
+	.word	.L142,.L171
+	.byte	4
+	.byte	'o_pxCanReadLen',0,1,197,2,41
+	.word	.L164,.L172
+	.byte	4
+	.byte	'o_peGetStatus',0,1,197,2,68
+	.word	.L145,.L173
+	.byte	5
+	.word	.L72,.L170
+	.byte	6
+	.byte	'pstNode',0,1,199,2,16
+	.word	.L147,.L174
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('GetCanReadLen')
+	.sect	'.debug_abbrev'
+.L101:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('GetCanReadLen')
+	.sect	'.debug_line'
+.L102:
+	.word	.L332-.L331
+.L331:
+	.half	3
+	.word	.L334-.L333
+.L333:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L334:
+	.byte	5,6,7,0,5,2
+	.word	.L72
+	.byte	3,196,2,1,5,9,9
+	.half	.L236-.L72
+	.byte	3,5,1,5,5,9
+	.half	.L335-.L236
+	.byte	1,7,9
+	.half	.L336-.L335
+	.byte	3,5,1,5,26,7,9
+	.half	.L337-.L336
+	.byte	3,2,1,5,9,3,1,1,5,26,9
+	.half	.L29-.L337
+	.byte	3,4,1,5,35,9
+	.half	.L234-.L29
+	.byte	1,5,22,9
+	.half	.L233-.L234
+	.byte	3,2,1,5,26,9
+	.half	.L338-.L233
+	.byte	3,126,1,5,5,9
+	.half	.L237-.L338
+	.byte	3,2,1,5,30,7,9
+	.half	.L339-.L237
+	.byte	3,5,1,5,5,9
+	.half	.L340-.L339
+	.byte	1,5,76,7,9
+	.half	.L341-.L340
+	.byte	3,3,1,5,55,9
+	.half	.L342-.L341
+	.byte	1,5,27,9
+	.half	.L343-.L342
+	.byte	3,127,1,5,35,7,9
+	.half	.L344-.L343
+	.byte	3,1,1,5,46,9
+	.half	.L345-.L344
+	.byte	1,5,67,9
+	.half	.L346-.L345
+	.byte	1,5,90,1,5,48,9
+	.half	.L33-.L346
+	.byte	3,1,1,5,25,9
+	.half	.L34-.L33
+	.byte	3,126,1,5,69,9
+	.half	.L347-.L34
+	.byte	3,2,1,5,10,9
+	.half	.L32-.L347
+	.byte	3,2,1,5,34,7,9
+	.half	.L348-.L32
+	.byte	3,2,1,5,44,9
+	.half	.L349-.L348
+	.byte	1,5,27,9
+	.half	.L36-.L349
+	.byte	3,4,1,5,25,9
+	.half	.L37-.L36
+	.byte	1,5,22,9
+	.half	.L35-.L37
+	.byte	3,3,1,5,20,9
+	.half	.L30-.L35
+	.byte	1,5,1,9
+	.half	.L28-.L30
+	.byte	3,1,1,7,9
+	.half	.L104-.L28
+	.byte	0,1,1
+.L332:
+	.sdecl	'.debug_ranges',debug,cluster('GetCanReadLen')
+	.sect	'.debug_ranges'
+.L103:
+	.word	-1,.L72,0,.L104-.L72,0,0
+	.sdecl	'.debug_info',debug,cluster('GetCanWriteLen')
+	.sect	'.debug_info'
+.L105:
+	.word	302
+	.half	3
+	.word	.L106
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L108,.L107
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'GetCanWriteLen',0,1,251,2,6,1,1,1
+	.word	.L74,.L175,.L73
+	.byte	4
+	.byte	'i_xFifoId',0,1,251,2,25
+	.word	.L142,.L176
+	.byte	4
+	.byte	'o_pxCanWriteLen',0,1,251,2,42
+	.word	.L164,.L177
+	.byte	4
+	.byte	'o_peGetStatus',0,1,251,2,70
+	.word	.L145,.L178
+	.byte	5
+	.word	.L74,.L175
+	.byte	6
+	.byte	'pstNode',0,1,253,2,16
+	.word	.L147,.L179
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('GetCanWriteLen')
+	.sect	'.debug_abbrev'
+.L106:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('GetCanWriteLen')
+	.sect	'.debug_line'
+.L107:
+	.word	.L351-.L350
+.L350:
+	.half	3
+	.word	.L353-.L352
+.L352:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L353:
+	.byte	5,6,7,0,5,2
+	.word	.L74
+	.byte	3,250,2,1,5,9,9
+	.half	.L242-.L74
+	.byte	3,5,1,5,5,9
+	.half	.L354-.L242
+	.byte	1,7,9
+	.half	.L355-.L354
+	.byte	3,5,1,5,26,7,9
+	.half	.L356-.L355
+	.byte	3,2,1,5,9,3,1,1,5,26,9
+	.half	.L39-.L356
+	.byte	3,4,1,5,35,9
+	.half	.L240-.L39
+	.byte	1,5,22,9
+	.half	.L239-.L240
+	.byte	3,2,1,5,26,9
+	.half	.L357-.L239
+	.byte	3,126,1,5,5,9
+	.half	.L243-.L357
+	.byte	3,2,1,5,30,7,9
+	.half	.L358-.L243
+	.byte	3,5,1,5,5,9
+	.half	.L359-.L358
+	.byte	1,5,57,7,9
+	.half	.L360-.L359
+	.byte	3,3,1,5,36,9
+	.half	.L361-.L360
+	.byte	1,5,28,9
+	.half	.L362-.L361
+	.byte	3,127,1,5,48,7,9
+	.half	.L363-.L362
+	.byte	3,1,1,5,71,1,5,36,9
+	.half	.L43-.L363
+	.byte	3,1,1,5,47,9
+	.half	.L364-.L43
+	.byte	1,5,68,9
+	.half	.L365-.L364
+	.byte	1,5,26,9
+	.half	.L44-.L365
+	.byte	3,126,1,5,90,9
+	.half	.L366-.L44
+	.byte	3,2,1,5,10,9
+	.half	.L42-.L366
+	.byte	3,2,1,5,35,7,9
+	.half	.L367-.L42
+	.byte	3,2,1,5,45,9
+	.half	.L368-.L367
+	.byte	1,5,28,9
+	.half	.L46-.L368
+	.byte	3,4,1,5,26,9
+	.half	.L47-.L46
+	.byte	1,5,22,9
+	.half	.L45-.L47
+	.byte	3,3,1,5,20,9
+	.half	.L40-.L45
+	.byte	1,5,1,9
+	.half	.L38-.L40
+	.byte	3,1,1,7,9
+	.half	.L109-.L38
+	.byte	0,1,1
+.L351:
+	.sdecl	'.debug_ranges',debug,cluster('GetCanWriteLen')
+	.sect	'.debug_ranges'
+.L108:
+	.word	-1,.L74,0,.L109-.L74,0,0
+	.sdecl	'.debug_info',debug,cluster('ClearFIFO')
+	.sect	'.debug_info'
+.L110:
+	.word	268
+	.half	3
+	.word	.L111
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L113,.L112
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'ClearFIFO',0,1,148,4,6,1,1,1
+	.word	.L80,.L180,.L79
+	.byte	4
+	.byte	'i_xFifoId',0,1,148,4,20
+	.word	.L142,.L181
+	.byte	4
+	.byte	'o_peGetStatus',0,1,148,4,42
+	.word	.L145,.L182
+	.byte	5
+	.word	.L80,.L180
+	.byte	6
+	.byte	'pstNode',0,1,150,4,16
+	.word	.L147,.L183
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('ClearFIFO')
+	.sect	'.debug_abbrev'
+.L111:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('ClearFIFO')
+	.sect	'.debug_line'
+.L112:
+	.word	.L370-.L369
+.L369:
+	.half	3
+	.word	.L372-.L371
+.L371:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L372:
+	.byte	5,6,7,0,5,2
+	.word	.L80
+	.byte	3,147,4,1,5,9,9
+	.half	.L249-.L80
+	.byte	3,5,1,5,5,9
+	.half	.L373-.L249
+	.byte	1,5,26,7,9
+	.half	.L374-.L373
+	.byte	3,6,1,5,35,9
+	.half	.L248-.L374
+	.byte	1,5,22,9
+	.half	.L247-.L248
+	.byte	3,2,1,5,26,9
+	.half	.L375-.L247
+	.byte	3,126,1,5,5,9
+	.half	.L251-.L375
+	.byte	3,2,1,5,26,7,9
+	.half	.L376-.L251
+	.byte	3,6,1,5,33,9
+	.half	.L377-.L376
+	.byte	3,1,1,5,24,9
+	.half	.L378-.L377
+	.byte	1,5,20,9
+	.half	.L379-.L378
+	.byte	3,2,1,5,1,9
+	.half	.L59-.L379
+	.byte	3,1,1,7,9
+	.half	.L114-.L59
+	.byte	0,1,1
+.L370:
+	.sdecl	'.debug_ranges',debug,cluster('ClearFIFO')
+	.sect	'.debug_ranges'
+.L113:
+	.word	-1,.L80,0,.L114-.L80,0,0
+	.sdecl	'.debug_info',debug,cluster('DisableAllInterrupts')
+	.sect	'.debug_info'
+.L115:
+	.word	205
+	.half	3
+	.word	.L116
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L118,.L117
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'DisableAllInterrupts',0,1,41,6,1,1
+	.word	.L62,.L184,.L61
+	.byte	4
+	.word	.L62,.L184
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('DisableAllInterrupts')
+	.sect	'.debug_abbrev'
+.L116:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('DisableAllInterrupts')
+	.sect	'.debug_line'
+.L117:
+	.word	.L381-.L380
+.L380:
+	.half	3
+	.word	.L383-.L382
+.L382:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L383:
+	.byte	5,1,7,0,5,2
+	.word	.L62
+	.byte	3,43,1,7,9
+	.half	.L119-.L62
+	.byte	0,1,1
+.L381:
+	.sdecl	'.debug_ranges',debug,cluster('DisableAllInterrupts')
+	.sect	'.debug_ranges'
+.L118:
+	.word	-1,.L62,0,.L119-.L62,0,0
+	.sdecl	'.debug_info',debug,cluster('EnableAllInterrupts')
+	.sect	'.debug_info'
+.L120:
+	.word	204
+	.half	3
+	.word	.L121
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L123,.L122
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'EnableAllInterrupts',0,1,46,6,1,1
+	.word	.L64,.L185,.L63
+	.byte	4
+	.word	.L64,.L185
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('EnableAllInterrupts')
+	.sect	'.debug_abbrev'
+.L121:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('EnableAllInterrupts')
+	.sect	'.debug_line'
+.L122:
+	.word	.L385-.L384
+.L384:
+	.half	3
+	.word	.L387-.L386
+.L386:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L387:
+	.byte	5,1,7,0,5,2
+	.word	.L64
+	.byte	3,48,1,7,9
+	.half	.L124-.L64
+	.byte	0,1,1
+.L385:
+	.sdecl	'.debug_ranges',debug,cluster('EnableAllInterrupts')
+	.sect	'.debug_ranges'
+.L123:
+	.word	-1,.L64,0,.L124-.L64,0,0
+	.sdecl	'.debug_info',debug,cluster('AddInList')
+	.sect	'.debug_info'
+.L125:
+	.word	297
+	.half	3
+	.word	.L126
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L128,.L127
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'AddInList',0,1,176,3,13,1,1
+	.word	.L76,.L186,.L75
+	.byte	4
+	.byte	'i_pstFifoNode',0,1,176,3,34
+	.word	.L147,.L187
+	.byte	4
+	.byte	'm_ppstHeader',0,1,176,3,61
+	.word	.L188,.L189
+	.byte	4
+	.byte	'o_peAddStatus',0,1,176,3,86
+	.word	.L145,.L190
+	.byte	5
+	.word	.L76,.L186
+	.byte	6
+	.byte	'pstTemp',0,1,178,3,16
+	.word	.L147,.L191
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('AddInList')
+	.sect	'.debug_abbrev'
+.L126:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3,8,58
+	.byte	15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('AddInList')
+	.sect	'.debug_line'
+.L127:
+	.word	.L389-.L388
+.L388:
+	.half	3
+	.word	.L391-.L390
+.L390:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L391:
+	.byte	5,28,7,0,5,2
+	.word	.L76
+	.byte	3,193,3,1,5,9,9
+	.half	.L244-.L76
+	.byte	1,5,5,9
+	.half	.L392-.L244
+	.byte	1,5,23,7,9
+	.half	.L393-.L392
+	.byte	3,2,1,5,9,9
+	.half	.L394-.L393
+	.byte	3,2,1,9
+	.half	.L51-.L394
+	.byte	3,7,1,5,30,7,9
+	.half	.L395-.L51
+	.byte	3,2,1,5,13,3,1,1,5,40,9
+	.half	.L52-.L395
+	.byte	3,3,1,5,33,9
+	.half	.L50-.L52
+	.byte	3,120,1,5,49,9
+	.half	.L396-.L50
+	.byte	1,5,29,7,9
+	.half	.L397-.L396
+	.byte	3,11,1,5,35,9
+	.half	.L398-.L397
+	.byte	3,1,1,5,22,9
+	.half	.L49-.L398
+	.byte	3,1,1,5,20,9
+	.half	.L53-.L49
+	.byte	1,5,1,9
+	.half	.L399-.L53
+	.byte	3,1,1,7,9
+	.half	.L129-.L399
+	.byte	0,1,1
+.L389:
+	.sdecl	'.debug_ranges',debug,cluster('AddInList')
+	.sect	'.debug_ranges'
+.L128:
+	.word	-1,.L76,0,.L129-.L76,0,0
+	.sdecl	'.debug_info',debug,cluster('FindFifo')
+	.sect	'.debug_info'
+.L130:
+	.word	291
+	.half	3
+	.word	.L131
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L133,.L132
+	.byte	2
+	.word	.L81
+	.byte	3
+	.byte	'FindFifo',0,1,231,3,13,1,1
+	.word	.L78,.L192,.L77
+	.byte	4
+	.byte	'i_xFifoId',0,1,231,3,26
+	.word	.L142,.L193
+	.byte	4
+	.byte	'o_ppstNode',0,1,231,3,49
+	.word	.L188,.L194
+	.byte	4
+	.byte	'o_peFindStatus',0,1,231,3,72
+	.word	.L145,.L195
+	.byte	5
+	.word	.L78,.L192
+	.byte	6
+	.byte	'pstNode',0,1,233,3,16
+	.word	.L147,.L196
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('FindFifo')
+	.sect	'.debug_abbrev'
+.L131:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3,8,58
+	.byte	15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('FindFifo')
+	.sect	'.debug_line'
+.L132:
+	.word	.L401-.L400
+.L400:
+	.half	3
+	.word	.L403-.L402
+.L402:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0,0,0,0,0
+.L403:
+	.byte	5,9,7,0,5,2
+	.word	.L78
+	.byte	3,235,3,1,5,5,9
+	.half	.L404-.L78
+	.byte	1,7,9
+	.half	.L405-.L404
+	.byte	3,12,1,5,12,9
+	.half	.L245-.L405
+	.byte	3,2,1,5,38,9
+	.half	.L406-.L245
+	.byte	1,5,33,9
+	.half	.L56-.L406
+	.byte	3,2,1,5,9,9
+	.half	.L407-.L56
+	.byte	1,5,31,7,9
+	.half	.L408-.L407
+	.byte	3,2,1,5,29,1,5,25,9
+	.half	.L409-.L408
+	.byte	3,1,1,5,1,9
+	.half	.L54-.L409
+	.byte	3,8,1,5,39,7,9
+	.half	.L57-.L54
+	.byte	3,124,1,5,38,9
+	.half	.L55-.L57
+	.byte	3,119,1,5,23,7,9
+	.half	.L410-.L55
+	.byte	3,12,1,5,21,1,5,1,9
+	.half	.L411-.L410
+	.byte	3,1,1,7,9
+	.half	.L134-.L411
+	.byte	0,1,1
+.L401:
+	.sdecl	'.debug_ranges',debug,cluster('FindFifo')
+	.sect	'.debug_ranges'
+.L133:
+	.word	-1,.L78,0,.L134-.L78,0,0
+	.sdecl	'.debug_info',debug,cluster('gs_ucFifo')
+	.sect	'.debug_info'
+.L135:
+	.word	172
+	.half	3
+	.word	.L136
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1,2
+	.word	.L81
+	.byte	3
+	.byte	'gs_ucFifo',0,2,37,22
+	.word	.L197
+	.byte	5,3
+	.word	gs_ucFifo
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('gs_ucFifo')
+	.sect	'.debug_abbrev'
+.L136:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('gs_pstListHeader')
+	.sect	'.debug_info'
+.L137:
+	.word	179
+	.half	3
+	.word	.L138
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1,2
+	.word	.L81
+	.byte	3
+	.byte	'gs_pstListHeader',0,2,38,19
+	.word	.L147
+	.byte	5,3
+	.word	gs_pstListHeader
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('gs_pstListHeader')
+	.sect	'.debug_abbrev'
+.L138:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_info',debug,cluster('gs_xCleanFifoLen')
+	.sect	'.debug_info'
+.L139:
+	.word	179
+	.half	3
+	.word	.L140
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_fifo.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1,2
+	.word	.L81
+	.byte	3
+	.byte	'gs_xCleanFifoLen',0,2,39,13
+	.word	.L142
+	.byte	5,3
+	.word	gs_xCleanFifoLen
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('gs_xCleanFifoLen')
+	.sect	'.debug_abbrev'
+.L140:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_loc',debug,cluster('AddInList')
+	.sect	'.debug_loc'
+.L75:
+	.word	-1,.L76,0,.L186-.L76
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L187:
+	.word	-1,.L76,0,.L186-.L76
+	.half	1
+	.byte	100
+	.word	0,0
+.L189:
+	.word	-1,.L76,0,.L51-.L76
+	.half	1
+	.byte	101
+	.word	0,0
+.L190:
+	.word	-1,.L76,0,.L186-.L76
+	.half	1
+	.byte	102
+	.word	0,0
+.L191:
+	.word	-1,.L76,.L244-.L76,.L186-.L76
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('ApplyFifo')
+	.sect	'.debug_loc'
+.L65:
+	.word	-1,.L66,0,.L198-.L66
+	.half	2
+	.byte	138,0
+	.word	.L198-.L66,.L3-.L66
+	.half	2
+	.byte	138,8
+	.word	.L3-.L66,.L3-.L66
+	.half	2
+	.byte	138,0
+	.word	.L3-.L66,.L5-.L66
+	.half	2
+	.byte	138,8
+	.word	.L5-.L66,.L5-.L66
+	.half	2
+	.byte	138,0
+	.word	.L5-.L66,.L141-.L66
+	.half	2
+	.byte	138,8
+	.word	.L141-.L66,.L141-.L66
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L150:
+	.word	-1,.L66,.L203-.L66,.L2-.L66
+	.half	1
+	.byte	88
+	.word	.L3-.L66,.L141-.L66
+	.half	1
+	.byte	88
+	.word	0,0
+.L143:
+	.word	-1,.L66,0,.L199-.L66
+	.half	1
+	.byte	84
+	.word	.L201-.L66,.L141-.L66
+	.half	1
+	.byte	89
+	.word	0,0
+.L144:
+	.word	-1,.L66,0,.L199-.L66
+	.half	1
+	.byte	85
+	.word	.L202-.L66,.L141-.L66
+	.half	1
+	.byte	90
+	.word	.L199-.L66,.L204-.L66
+	.half	1
+	.byte	84
+	.word	0,0
+.L146:
+	.word	-1,.L66,0,.L200-.L66
+	.half	1
+	.byte	100
+	.word	.L201-.L66,.L141-.L66
+	.half	1
+	.byte	108
+	.word	.L199-.L66,.L204-.L66
+	.half	1
+	.byte	101
+	.word	.L205-.L66,.L141-.L66
+	.half	1
+	.byte	102
+	.word	0,0
+.L148:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('ClearFIFO')
+	.sect	'.debug_loc'
+.L79:
+	.word	-1,.L80,0,.L246-.L80
+	.half	2
+	.byte	138,0
+	.word	.L246-.L80,.L180-.L80
+	.half	2
+	.byte	138,8
+	.word	.L180-.L80,.L180-.L80
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L181:
+	.word	-1,.L80,0,.L247-.L80
+	.half	1
+	.byte	84
+	.word	0,0
+.L182:
+	.word	-1,.L80,0,.L248-.L80
+	.half	1
+	.byte	100
+	.word	.L249-.L80,.L180-.L80
+	.half	1
+	.byte	108
+	.word	.L250-.L80,.L247-.L80
+	.half	1
+	.byte	101
+	.word	0,0
+.L183:
+	.word	-1,.L80,.L251-.L80,.L59-.L80
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('DisableAllInterrupts')
+	.sect	'.debug_loc'
+.L61:
+	.word	-1,.L62,0,.L184-.L62
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('EnableAllInterrupts')
+	.sect	'.debug_loc'
+.L63:
+	.word	-1,.L64,0,.L185-.L64
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('FindFifo')
+	.sect	'.debug_loc'
+.L77:
+	.word	-1,.L78,0,.L192-.L78
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L193:
+	.word	-1,.L78,0,.L192-.L78
+	.half	1
+	.byte	84
+	.word	0,0
+.L195:
+	.word	-1,.L78,0,.L192-.L78
+	.half	1
+	.byte	101
+	.word	0,0
+.L194:
+	.word	-1,.L78,0,.L192-.L78
+	.half	1
+	.byte	100
+	.word	0,0
+.L196:
+	.word	-1,.L78,.L245-.L78,.L54-.L78
+	.half	1
+	.byte	111
+	.word	.L57-.L78,.L192-.L78
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('GetCanReadLen')
+	.sect	'.debug_loc'
+.L71:
+	.word	-1,.L72,0,.L232-.L72
+	.half	2
+	.byte	138,0
+	.word	.L232-.L72,.L170-.L72
+	.half	2
+	.byte	138,8
+	.word	.L170-.L72,.L170-.L72
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L171:
+	.word	-1,.L72,0,.L233-.L72
+	.half	1
+	.byte	84
+	.word	0,0
+.L173:
+	.word	-1,.L72,0,.L233-.L72
+	.half	1
+	.byte	101
+	.word	.L236-.L72,.L170-.L72
+	.half	1
+	.byte	109
+	.word	0,0
+.L172:
+	.word	-1,.L72,0,.L234-.L72
+	.half	1
+	.byte	100
+	.word	.L235-.L72,.L170-.L72
+	.half	1
+	.byte	108
+	.word	0,0
+.L174:
+	.word	-1,.L72,.L237-.L72,.L30-.L72
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('GetCanWriteLen')
+	.sect	'.debug_loc'
+.L73:
+	.word	-1,.L74,0,.L238-.L74
+	.half	2
+	.byte	138,0
+	.word	.L238-.L74,.L175-.L74
+	.half	2
+	.byte	138,8
+	.word	.L175-.L74,.L175-.L74
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L176:
+	.word	-1,.L74,0,.L239-.L74
+	.half	1
+	.byte	84
+	.word	0,0
+.L178:
+	.word	-1,.L74,0,.L239-.L74
+	.half	1
+	.byte	101
+	.word	.L242-.L74,.L175-.L74
+	.half	1
+	.byte	109
+	.word	0,0
+.L177:
+	.word	-1,.L74,0,.L240-.L74
+	.half	1
+	.byte	100
+	.word	.L241-.L74,.L175-.L74
+	.half	1
+	.byte	108
+	.word	0,0
+.L179:
+	.word	-1,.L74,.L243-.L74,.L40-.L74
+	.half	1
+	.byte	111
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('ReadDataFromFifo')
+	.sect	'.debug_loc'
+.L69:
+	.word	-1,.L70,0,.L216-.L70
+	.half	2
+	.byte	138,0
+	.word	.L216-.L70,.L160-.L70
+	.half	2
+	.byte	138,8
+	.word	.L160-.L70,.L160-.L70
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L161:
+	.word	-1,.L70,0,.L217-.L70
+	.half	1
+	.byte	84
+	.word	.L224-.L70,.L225-.L70
+	.half	1
+	.byte	88
+	.word	.L225-.L70,.L226-.L70
+	.half	1
+	.byte	84
+	.word	0,0
+.L162:
+	.word	-1,.L70,0,.L217-.L70
+	.half	1
+	.byte	85
+	.word	.L223-.L70,.L19-.L70
+	.half	1
+	.byte	89
+	.word	.L228-.L70,.L229-.L70
+	.half	1
+	.byte	89
+	.word	0,0
+.L166:
+	.word	-1,.L70,0,.L218-.L70
+	.half	1
+	.byte	102
+	.word	.L222-.L70,.L160-.L70
+	.half	1
+	.byte	110
+	.word	.L218-.L70,.L217-.L70
+	.half	1
+	.byte	101
+	.word	.L225-.L70,.L226-.L70
+	.half	1
+	.byte	101
+	.word	0,0
+.L163:
+	.word	-1,.L70,0,.L219-.L70
+	.half	1
+	.byte	100
+	.word	.L220-.L70,.L160-.L70
+	.half	1
+	.byte	108
+	.word	0,0
+.L165:
+	.word	-1,.L70,0,.L218-.L70
+	.half	1
+	.byte	101
+	.word	.L221-.L70,.L160-.L70
+	.half	1
+	.byte	109
+	.word	0,0
+.L167:
+	.word	-1,.L70,.L227-.L70,.L22-.L70
+	.half	1
+	.byte	111
+	.word	0,0
+.L169:
+	.word	-1,.L70,0,.L160-.L70
+	.half	2
+	.byte	145,120
+	.word	0,0
+.L168:
+	.word	-1,.L70,.L228-.L70,.L230-.L70
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L25-.L70,.L231-.L70
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('WriteDataInFifo')
+	.sect	'.debug_loc'
+.L67:
+	.word	-1,.L68,0,.L206-.L68
+	.half	2
+	.byte	138,0
+	.word	.L206-.L68,.L151-.L68
+	.half	2
+	.byte	138,8
+	.word	.L151-.L68,.L151-.L68
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L154:
+	.word	-1,.L68,0,.L207-.L68
+	.half	1
+	.byte	100
+	.word	.L209-.L68,.L151-.L68
+	.half	1
+	.byte	108
+	.word	0,0
+.L152:
+	.word	-1,.L68,0,.L208-.L68
+	.half	1
+	.byte	84
+	.word	.L209-.L68,.L151-.L68
+	.half	1
+	.byte	88
+	.word	.L211-.L68,.L212-.L68
+	.half	1
+	.byte	84
+	.word	0,0
+.L155:
+	.word	-1,.L68,0,.L208-.L68
+	.half	1
+	.byte	85
+	.word	.L210-.L68,.L151-.L68
+	.half	1
+	.byte	89
+	.word	0,0
+.L156:
+	.word	-1,.L68,0,.L208-.L68
+	.half	1
+	.byte	101
+	.word	.L210-.L68,.L151-.L68
+	.half	1
+	.byte	109
+	.word	.L211-.L68,.L212-.L68
+	.half	1
+	.byte	101
+	.word	0,0
+.L157:
+	.word	-1,.L68,.L213-.L68,.L13-.L68
+	.half	1
+	.byte	111
+	.word	0,0
+.L159:
+	.word	-1,.L68,0,.L151-.L68
+	.half	2
+	.byte	145,120
+	.word	0,0
+.L158:
+	.word	-1,.L68,.L16-.L68,.L214-.L68
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L15-.L68,.L215-.L68
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L412:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,27,8,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('DisableAllInterrupts')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L412,.L62,.L184-.L62
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('EnableAllInterrupts')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L412,.L64,.L185-.L64
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('ApplyFifo')
+	.sect	'.debug_frame'
+	.word	68
+	.word	.L412,.L66,.L141-.L66
+	.byte	4
+	.word	(.L198-.L66)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L3-.L198)/2
+	.byte	19,0,8,26,19,8,22,26,3,19,138,8,4
+	.word	(.L5-.L3)/2
+	.byte	19,0,8,26,19,8,22,26,3,19,138,8,4
+	.word	(.L141-.L5)/2
+	.byte	19,0,8,26
+	.sdecl	'.debug_frame',debug,cluster('WriteDataInFifo')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L412,.L68,.L151-.L68
+	.byte	4
+	.word	(.L206-.L68)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L151-.L206)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('ReadDataFromFifo')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L412,.L70,.L160-.L70
+	.byte	4
+	.word	(.L216-.L70)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L160-.L216)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('GetCanReadLen')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L412,.L72,.L170-.L72
+	.byte	4
+	.word	(.L232-.L72)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L170-.L232)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('GetCanWriteLen')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L412,.L74,.L175-.L74
+	.byte	4
+	.word	(.L238-.L74)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L175-.L238)/2
+	.byte	19,0,8,26,0,0
+	.sdecl	'.debug_frame',debug,cluster('AddInList')
+	.sect	'.debug_frame'
+	.word	16
+	.word	.L412,.L76,.L186-.L76
+	.byte	8,19,8,23
+	.sdecl	'.debug_frame',debug,cluster('FindFifo')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L412,.L78,.L192-.L78
+	.byte	8,19,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('ClearFIFO')
+	.sect	'.debug_frame'
+	.word	36
+	.word	.L412,.L80,.L180-.L80
+	.byte	4
+	.word	(.L246-.L80)/2
+	.byte	19,8,22,26,3,19,138,8,4
+	.word	(.L180-.L246)/2
+	.byte	19,0,8,26,0,0
+
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   556  
+; ..\AppSw\Tricore\App_UDS\uds_fifo.c	   557  /* -------------------------------------------- END OF FILE -------------------------------------------- */
+
+	; Module end

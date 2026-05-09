@@ -1,0 +1,836 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for TriCore: C compiler v6.2r2 Build 18041957 SN 53216552"
+	.compiler_invocation	"ctc -f cc17020a --dep-file=.sync_on_halt.o.d -c99 --fp-model=clfznrST -D__CPU__=tc23x -D__CPU_TC23X__ --core=tc1.6.x --fp-model=+float -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622 -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622 -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\STM -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\App_UDS -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\App_UDS\\Flah_app -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Communication -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\.settings -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Config -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Config\\Common -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\App_bootloader -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\App_bootloader\\CANTP -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Cfg_Illd -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Main -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\brd -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\CAN -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\custom_delay -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\Flash -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\ScuClock -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\AppSw\\Tricore\\Tc234_Modules\\Tmr -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Build -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\CStart -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A\\_Reg -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\_Utilities -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -IE:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622 -g2 --make-target=sync_on_halt.o -t4 --language=-gcc,-volatile,+strings,-kanji --default-near-size=0 -O0 --default-a1-size=0 --default-a0-size=0 --source --align=0 --switch=auto --error-limit=42 -o sync_on_halt.src ..\\sync_on_halt.c"
+	.compiler_name		"ctc"
+	;source	'..\\sync_on_halt.c'
+
+	
+$TC16X
+	
+
+; ..\sync_on_halt.c	     1  /**************************************************************************
+; ..\sync_on_halt.c	     2  **                                                                        *
+; ..\sync_on_halt.c	     3  **  FILE        :  sync_on_halt.c                                         *
+; ..\sync_on_halt.c	     4  **                                                                        *
+; ..\sync_on_halt.c	     5  **  DESCRIPTION :                                                         *
+; ..\sync_on_halt.c	     6  **      Derivative-specific code that is run, every time the target       *
+; ..\sync_on_halt.c	     7  **      halts, to synchronize the target and the debugger.                *
+; ..\sync_on_halt.c	     8  **                                                                        *
+; ..\sync_on_halt.c	     9  **      This code is linked in by default. At the risk of debugging       *
+; ..\sync_on_halt.c	    10  **      problems resulting from e.g. cache incoherence, it can be         *
+; ..\sync_on_halt.c	    11  **      left out by right-clicking on the file in the C/C++ Projects      *
+; ..\sync_on_halt.c	    12  **      view and selecting "Exclude from build...".                       *
+; ..\sync_on_halt.c	    13  **                                                                        *
+; ..\sync_on_halt.c	    14  **      If a user-defined TriCore processor is being used, this file      *
+; ..\sync_on_halt.c	    15  **      may have to be adapted.                                           *
+; ..\sync_on_halt.c	    16  **                                                                        *
+; ..\sync_on_halt.c	    17  **  Copyright 1996-2019 TASKING BV                                        *
+; ..\sync_on_halt.c	    18  **                                                                        *
+; ..\sync_on_halt.c	    19  **************************************************************************/
+; ..\sync_on_halt.c	    20  #if __TASKING__ == 1
+; ..\sync_on_halt.c	    21  #include <stddef.h>
+; ..\sync_on_halt.c	    22  
+; ..\sync_on_halt.c	    23  #pragma nomisrac
+; ..\sync_on_halt.c	    24  
+; ..\sync_on_halt.c	    25  /* Code compaction, for example, must be avoided because this creates
+; ..\sync_on_halt.c	    26   * function calls and the CSA chain may not be initialized yet when
+; ..\sync_on_halt.c	    27   * this is run.
+; ..\sync_on_halt.c	    28   *
+; ..\sync_on_halt.c	    29   * Inlining must be avoided because it could make the label
+; ..\sync_on_halt.c	    30   * _sync_on_halt_end disappear. */
+; ..\sync_on_halt.c	    31  #pragma optimize acefgIklmNopRsuvwy
+; ..\sync_on_halt.c	    32  
+; ..\sync_on_halt.c	    33  /* Because this code is not part of the application program as such,
+; ..\sync_on_halt.c	    34   * it makes no sense to profile it or runtime error check */
+; ..\sync_on_halt.c	    35  #pragma profiling off
+; ..\sync_on_halt.c	    36  #pragma runtime BCM
+; ..\sync_on_halt.c	    37  
+; ..\sync_on_halt.c	    38  /* This explicit inclusion is used because the file may be compiled
+; ..\sync_on_halt.c	    39   * without SFR inclusion */
+; ..\sync_on_halt.c	    40  #include __SFRFILE__(__CPU__)
+; ..\sync_on_halt.c	    41  
+; ..\sync_on_halt.c	    42  /* As above, but for the assembler. */
+; ..\sync_on_halt.c	    43  #define _SYNC_ON_HALT_STRINGIFY1(x) _SYNC_ON_HALT_STRINGIFY2(x)
+; ..\sync_on_halt.c	    44  #define _SYNC_ON_HALT_STRINGIFY2(y) #y
+; ..\sync_on_halt.c	    45  
+; ..\sync_on_halt.c	    46  __asm(".include <sfr/reg" _SYNC_ON_HALT_STRINGIFY1(__CPU__) ".def>");
+	.include <sfr/regtc23x.def>
+	.sdecl	'.text.sync_on_halt._sync_on_halt_end',code,cluster('_sync_on_halt_end')
+	.sect	'.text.sync_on_halt._sync_on_halt_end'
+	.align	2
+	
+	.global	_sync_on_halt_end
+
+; ..\sync_on_halt.c	    47  
+; ..\sync_on_halt.c	    48  #if        defined(_REGTC27X_H) || defined(_REGTC27XB_H)        \ 
+; ..\sync_on_halt.c	    49          || defined(_REGTC27XC_H) || defined(_REGTC27XD_H)       \ 
+; ..\sync_on_halt.c	    50          || defined(_REGTC26X_H) || defined(_REGTC26XB_H)        \ 
+; ..\sync_on_halt.c	    51          || defined(_REGTC29X_H) || defined(_REGTC29XB_H)        \ 
+; ..\sync_on_halt.c	    52          || defined(_REGTC21X_H) || defined(_REGTC22X_H)         \ 
+; ..\sync_on_halt.c	    53          || defined(_REGTC23X_H) || defined(_REGTC23X_ADAS_H)    \ 
+; ..\sync_on_halt.c	    54          || defined(_REGTC35X_H) || defined(_REGTC37X_H)         \ 
+; ..\sync_on_halt.c	    55          || defined(_REGTC36X_H) \ 
+; ..\sync_on_halt.c	    56          || defined(_REGTC38X_H) \ 
+; ..\sync_on_halt.c	    57          || defined(_REGTC39X_H) || defined(_REGTC39XB_H)
+; ..\sync_on_halt.c	    58  #if defined(__NO_VTC)
+; ..\sync_on_halt.c	    59  #define __CLONE
+; ..\sync_on_halt.c	    60  #else
+; ..\sync_on_halt.c	    61  #define __CLONE __clone
+; ..\sync_on_halt.c	    62  #endif
+; ..\sync_on_halt.c	    63  #define __DSPR_SYNC_ON_HALT_LCX __at(0xd0003f80)
+; ..\sync_on_halt.c	    64  #define __DSPR_SYNC_ON_HALT_UCX __at(0xd0003fc0)
+; ..\sync_on_halt.c	    65  #else
+; ..\sync_on_halt.c	    66  #define __CLONE
+; ..\sync_on_halt.c	    67  #define __DSPR_SYNC_ON_HALT_LCX
+; ..\sync_on_halt.c	    68  #define __DSPR_SYNC_ON_HALT_UCX
+; ..\sync_on_halt.c	    69  #endif
+; ..\sync_on_halt.c	    70  unsigned int __near __CLONE __align(64) _sync_on_halt_lcx[16] __DSPR_SYNC_ON_HALT_LCX;
+; ..\sync_on_halt.c	    71  unsigned int __near __CLONE __align(64) _sync_on_halt_ucx[16] __DSPR_SYNC_ON_HALT_UCX;
+; ..\sync_on_halt.c	    72  
+; ..\sync_on_halt.c	    73  /* This function should never be called by the target application itself. */
+; ..\sync_on_halt.c	    74  extern void _sync_on_halt_end(void)
+; Function _sync_on_halt_end
+.L5:
+_sync_on_halt_end:	.type	func
+
+; ..\sync_on_halt.c	    75  {
+; ..\sync_on_halt.c	    76          __nop();
+	nop
+.L37:
+
+; ..\sync_on_halt.c	    77          __debug();
+	debug
+.L38:
+
+; ..\sync_on_halt.c	    78  }
+	ret
+.L26:
+	
+___sync_on_halt_end_function_end:
+	.size	_sync_on_halt_end,___sync_on_halt_end_function_end-_sync_on_halt_end
+.L16:
+	; End of function
+	
+	.sdecl	'.text.sync_on_halt._sync_on_halt',code,cluster('_sync_on_halt'),protect
+	.sect	'.text.sync_on_halt._sync_on_halt'
+	.align	2
+	
+	.global	_sync_on_halt
+
+; ..\sync_on_halt.c	    79  
+; ..\sync_on_halt.c	    80  /* This function should never be called by the target application itself.
+; ..\sync_on_halt.c	    81   * __protect__ is needed to prevent this from being eliminated through
+; ..\sync_on_halt.c	    82   * unreferenced section removal. */
+; ..\sync_on_halt.c	    83  extern void __protect__ _sync_on_halt(void)
+; Function _sync_on_halt
+.L7:
+_sync_on_halt:	.type	func
+
+; ..\sync_on_halt.c	    84  {
+; ..\sync_on_halt.c	    85  #if        defined(_REGTC1762_H) || defined(_REGTC1764_H) || defined(_REGTC1766_H) || defined(_REGTC1766B_H)    \ 
+; ..\sync_on_halt.c	    86          || defined(_REGTC1792_H) || defined(_REGTC1796_H) || defined(_REGTC1796B_H)                             \ 
+; ..\sync_on_halt.c	    87          || defined(_REGTC1164_H) || defined(_REGTC1166_H)                                                       \ 
+; ..\sync_on_halt.c	    88  
+; ..\sync_on_halt.c	    89  /* Device has no data cache. */
+; ..\sync_on_halt.c	    90  
+; ..\sync_on_halt.c	    91  #elif      defined(_REGTC1130_H)
+; ..\sync_on_halt.c	    92  #  define _EBU 8
+; ..\sync_on_halt.c	    93  
+; ..\sync_on_halt.c	    94  #  define _DCACHE_0_ADDRESS     0xc0000000U
+; ..\sync_on_halt.c	    95  #  define _DCACHE_0_SIZE        64              /* In kBytes. */
+; ..\sync_on_halt.c	    96  
+; ..\sync_on_halt.c	    97  #elif      defined(_REGTC1167_H) || defined(_REGTC1197_H)                               \ 
+; ..\sync_on_halt.c	    98          || defined(_REGTC1724_H) || defined(_REGTC1728_H)                               \ 
+; ..\sync_on_halt.c	    99          || defined(_REGTC1184_H) || defined(_REGTC1784_H)                               \ 
+; ..\sync_on_halt.c	   100          || defined(_REGTC1767_H) || defined(_REGTC1768_H) || defined(_REGTC1797_H)      \ 
+; ..\sync_on_halt.c	   101          || defined(_REGTC1782_H) || defined(_REGTC1783_H) || defined(_REGTC1746_H)      \ 
+; ..\sync_on_halt.c	   102          || defined(_REGTC1337_H) || defined(_REGTC1367_H) || defined(_REGTC1387_H)
+; ..\sync_on_halt.c	   103  #  if !defined(__CORE_TC131__)
+; ..\sync_on_halt.c	   104  #    error Internal inconsistency.
+; ..\sync_on_halt.c	   105  #  endif
+; ..\sync_on_halt.c	   106  
+; ..\sync_on_halt.c	   107  #  define _DCACHE_LINES         256
+; ..\sync_on_halt.c	   108  #  define _DCACHE_WAYS          2
+; ..\sync_on_halt.c	   109  #  define _DCACHE_LINE_INDEX    4
+; ..\sync_on_halt.c	   110  
+; ..\sync_on_halt.c	   111  #  define _DCACHE_OFFSET        0x80000000U
+; ..\sync_on_halt.c	   112  
+; ..\sync_on_halt.c	   113  
+; ..\sync_on_halt.c	   114  #elif defined(_REGTC1736_H) || defined(_REGTC21X_H) || defined(_REGTC22X_H) || defined(_REGTC23X_H) || defined(_REGTC23X_ADAS_H)
+; ..\sync_on_halt.c	   115  
+; ..\sync_on_halt.c	   116  /* Device has no data cache, but does have a Data Line or Read Buffer (DLB or DRB). We need
+; ..\sync_on_halt.c	   117   * to execute CACHEI.WI at least once. */
+; ..\sync_on_halt.c	   118  
+; ..\sync_on_halt.c	   119  #  if !defined(__CORE_TC131__) && !defined(__CORE_TC16X__) && !defined(__CORE_TC162__)
+; ..\sync_on_halt.c	   120  #    error Internal inconsistency.
+; ..\sync_on_halt.c	   121  #  endif
+; ..\sync_on_halt.c	   122  
+; ..\sync_on_halt.c	   123  #  define _DCACHE_LINES         1
+; ..\sync_on_halt.c	   124  #  define _DCACHE_WAYS          1
+; ..\sync_on_halt.c	   125  #  ifdef _REGTC1736_H
+; ..\sync_on_halt.c	   126  #   define _DCACHE_LINE_INDEX   4
+; ..\sync_on_halt.c	   127  #  else
+; ..\sync_on_halt.c	   128  #   define _DCACHE_LINE_INDEX   5
+; ..\sync_on_halt.c	   129  #  endif
+; ..\sync_on_halt.c	   130  
+; ..\sync_on_halt.c	   131  #  define _DCACHE_OFFSET        0x80000000U
+; ..\sync_on_halt.c	   132  
+; ..\sync_on_halt.c	   133  #elif defined(_REGTC1798_H) || defined(_REGTC1748_H) || defined(_REGTC1791_H) || defined(_REGTC1793_H)
+; ..\sync_on_halt.c	   134  
+; ..\sync_on_halt.c	   135  #  ifndef __CORE_TC16__
+; ..\sync_on_halt.c	   136  #    error Internal inconsistency.
+; ..\sync_on_halt.c	   137  #  endif
+; ..\sync_on_halt.c	   138  
+; ..\sync_on_halt.c	   139  #  define _DCACHE_LINES         128
+; ..\sync_on_halt.c	   140  #  define _DCACHE_WAYS          4
+; ..\sync_on_halt.c	   141  #  define _DCACHE_LINE_INDEX    5
+; ..\sync_on_halt.c	   142  
+; ..\sync_on_halt.c	   143  #  define _DCACHE_OFFSET        0x80000000U
+; ..\sync_on_halt.c	   144  
+; ..\sync_on_halt.c	   145  #elif      defined(_REGTC27X_H) || defined(_REGTC27XB_H) || defined(_REGTC27XC_H) || defined(_REGTC27XD_H)
+; ..\sync_on_halt.c	   146  #  if !defined(__CORE_TC16X__) && !defined(__CORE_TC162__)
+; ..\sync_on_halt.c	   147  #    error Internal inconsistency.
+; ..\sync_on_halt.c	   148  #  endif
+; ..\sync_on_halt.c	   149  
+; ..\sync_on_halt.c	   150  /* Cache way number occupies bits 0 and 1, index number occupies bits 5...10. */
+; ..\sync_on_halt.c	   151  #  define _DCACHE_LINES         64
+; ..\sync_on_halt.c	   152  #  define _DCACHE_WAYS          4
+; ..\sync_on_halt.c	   153  #  define _DCACHE_LINE_INDEX    5
+; ..\sync_on_halt.c	   154  
+; ..\sync_on_halt.c	   155  #  define _DCACHE_OFFSET        0x80000000U
+; ..\sync_on_halt.c	   156  
+; ..\sync_on_halt.c	   157  #elif      defined(_REGTC26X_H) || defined(_REGTC26XB_H) || defined(_REGTC29X_H)        \ 
+; ..\sync_on_halt.c	   158          || defined(_REGTC35X_H) || defined(_REGTC37X_H)                                 \ 
+; ..\sync_on_halt.c	   159          || defined(_REGTC36X_H) \ 
+; ..\sync_on_halt.c	   160          || defined(_REGTC29XB_H) || defined(_REGTC38X_H) || defined(_REGTC39X_H) || defined(_REGTC39XB_H)
+; ..\sync_on_halt.c	   161  #  if !defined(__CORE_TC16X__) && !defined(__CORE_TC162__)
+; ..\sync_on_halt.c	   162  #    error Internal inconsistency.
+; ..\sync_on_halt.c	   163  #  endif
+; ..\sync_on_halt.c	   164  
+; ..\sync_on_halt.c	   165  /* Cache way number occupies bit 0, index number occupies bits 5...11. */
+; ..\sync_on_halt.c	   166  #  define _DCACHE_LINES         128
+; ..\sync_on_halt.c	   167  #  define _DCACHE_WAYS          2
+; ..\sync_on_halt.c	   168  #  define _DCACHE_LINE_INDEX    5
+; ..\sync_on_halt.c	   169  
+; ..\sync_on_halt.c	   170  #  define _DCACHE_OFFSET        0x80000000U
+; ..\sync_on_halt.c	   171  
+; ..\sync_on_halt.c	   172  #else
+; ..\sync_on_halt.c	   173  #  error Unknown device. For user-defined devices, this code may have to be adapted.
+; ..\sync_on_halt.c	   174  #endif
+; ..\sync_on_halt.c	   175  
+; ..\sync_on_halt.c	   176  
+; ..\sync_on_halt.c	   177  #ifdef _DCACHE_LINES
+; ..\sync_on_halt.c	   178          unsigned char *         line_addr;
+; ..\sync_on_halt.c	   179          unsigned int            line_index;
+; ..\sync_on_halt.c	   180          unsigned int            way_index;
+; ..\sync_on_halt.c	   181  #endif
+; ..\sync_on_halt.c	   182  
+; ..\sync_on_halt.c	   183  #ifdef _EBU
+; ..\sync_on_halt.c	   184          EBU_ADDRSEL0_type *     ebu_addrselx;
+; ..\sync_on_halt.c	   185          ptrdiff_t               ebu_addrsel_delta;
+; ..\sync_on_halt.c	   186          int                     region_index;
+; ..\sync_on_halt.c	   187          unsigned int            region_addr_u;
+; ..\sync_on_halt.c	   188  #endif
+; ..\sync_on_halt.c	   189  
+; ..\sync_on_halt.c	   190  #if defined(_EBU) || defined(_DCACHE_0_ADDRESS)
+; ..\sync_on_halt.c	   191          unsigned char *         line_addr;
+; ..\sync_on_halt.c	   192          unsigned int            line_count;
+; ..\sync_on_halt.c	   193          unsigned int            line_index;
+; ..\sync_on_halt.c	   194  #endif
+; ..\sync_on_halt.c	   195  
+; ..\sync_on_halt.c	   196  
+; ..\sync_on_halt.c	   197          /* Determine number of EBU regions. (Note that at the time of this writing at
+; ..\sync_on_halt.c	   198           * least it was not actually possible for there to be 5 or 6, only 4 or 7.) */
+; ..\sync_on_halt.c	   199  #ifndef _EBU
+; ..\sync_on_halt.c	   200     /* (Nothing.) */
+; ..\sync_on_halt.c	   201  #elif defined(EBU_ADDRSEL7) || !defined(EBU_ADDRSEL3)
+; ..\sync_on_halt.c	   202  #  error Unexpected number of EBU_ADDRSELx registers.
+; ..\sync_on_halt.c	   203  #elif defined(EBU_ADDRSEL6)
+; ..\sync_on_halt.c	   204  #  define _EBU_REGION_COUNT 7
+; ..\sync_on_halt.c	   205  #elif defined(EBU_ADDRSEL5)
+; ..\sync_on_halt.c	   206  #  define _EBU_REGION_COUNT 6
+; ..\sync_on_halt.c	   207  #elif defined(EBU_ADDRSEL4)
+; ..\sync_on_halt.c	   208  #  define _EBU_REGION_COUNT 5
+; ..\sync_on_halt.c	   209  #else
+; ..\sync_on_halt.c	   210  #  define _EBU_REGION_COUNT 4
+; ..\sync_on_halt.c	   211  #endif
+; ..\sync_on_halt.c	   212  
+; ..\sync_on_halt.c	   213          /* ***************************************************************************************
+; ..\sync_on_halt.c	   214           * Save PSW and (most of) the address and data registers. (Not all of these will actually
+; ..\sync_on_halt.c	   215           * be used, but that is up to the compiler and cannot be predicted reliably.)
+; ..\sync_on_halt.c	   216           *
+; ..\sync_on_halt.c	   217           * Note that PSW must be saved because of the switch to supervisor mode below, but also
+; ..\sync_on_halt.c	   218           * because the remainder of the code may change the flags.
+; ..\sync_on_halt.c	   219           *
+; ..\sync_on_halt.c	   220           * The st*cx instructions do not affect the CSA list and do not require it to be properly
+; ..\sync_on_halt.c	   221           * initialized (which it might not be at this point). */
+; ..\sync_on_halt.c	   222          __asm("stlcx _sync_on_halt_lcx");
+	stlcx _sync_on_halt_lcx
+.L43:
+
+; ..\sync_on_halt.c	   223          __asm("stucx _sync_on_halt_ucx");
+	stucx _sync_on_halt_ucx
+.L44:
+
+; ..\sync_on_halt.c	   224  
+; ..\sync_on_halt.c	   225          /* Set PSW.IO to 2 (supervisor mode). This is needed for certain operations
+; ..\sync_on_halt.c	   226           * performed below. */
+; ..\sync_on_halt.c	   227          __mtcr(PSW, (int) (((unsigned int) __mfcr(PSW) & 0xfffff3ffU) | 0x800U));
+	mfcr	d15,#65028
+.L45:
+	insert	d15,d15,#2,#10,#2
+.L46:
+	mtcr	#65028,d15
+	isync
+.L47:
+
+; ..\sync_on_halt.c	   228  
+; ..\sync_on_halt.c	   229          /* ***************************************************************
+; ..\sync_on_halt.c	   230           * Initiate flushing of instruction cache. (Waiting for it to
+; ..\sync_on_halt.c	   231           * complete is done later, i.e. in parallel with the data
+; ..\sync_on_halt.c	   232           * cache flushing.)
+; ..\sync_on_halt.c	   233           */
+; ..\sync_on_halt.c	   234  #if        defined(_REGTC1130_H)        \ 
+; ..\sync_on_halt.c	   235          || defined(_REGTC1762_H) || defined(_REGTC1764_H)                               \ 
+; ..\sync_on_halt.c	   236          || defined(_REGTC1766_H) || defined(_REGTC1766B_H)                              \ 
+; ..\sync_on_halt.c	   237          || defined(_REGTC1164_H) || defined(_REGTC1166_H)                               \ 
+; ..\sync_on_halt.c	   238          || defined(_REGTC1792_H) || defined(_REGTC1796_H) || defined(_REGTC1796B_H)
+; ..\sync_on_halt.c	   239  
+; ..\sync_on_halt.c	   240  /* Instruction cache flushing not supported for these devices. */
+; ..\sync_on_halt.c	   241  
+; ..\sync_on_halt.c	   242  #elif      defined(_REGTC1167_H) || defined(_REGTC1197_H)                               \ 
+; ..\sync_on_halt.c	   243          || defined(_REGTC1724_H) || defined(_REGTC1728_H) || defined(_REGTC1736_H)      \ 
+; ..\sync_on_halt.c	   244          || defined(_REGTC1184_H) || defined(_REGTC1784_H)                               \ 
+; ..\sync_on_halt.c	   245          || defined(_REGTC1767_H) || defined(_REGTC1768_H) || defined(_REGTC1797_H)      \ 
+; ..\sync_on_halt.c	   246          || defined(_REGTC1782_H) || defined(_REGTC1783_H) || defined(_REGTC1746_H)      \ 
+; ..\sync_on_halt.c	   247          || defined(_REGTC1337_H) || defined(_REGTC1367_H) || defined(_REGTC1387_H)
+; ..\sync_on_halt.c	   248  
+; ..\sync_on_halt.c	   249  #  define _ICACHE_BIT0  PMI_CON1.B.PCINV
+; ..\sync_on_halt.c	   250  #  define _ICACHE_BIT1  PMI_CON1.B.PBINV
+; ..\sync_on_halt.c	   251  
+; ..\sync_on_halt.c	   252  #elif      defined(_REGTC1798_H) || defined(_REGTC1748_H) || defined(_REGTC1791_H) || defined(_REGTC1793_H)     \ 
+; ..\sync_on_halt.c	   253          || defined(_REGTC21X_H)  || defined(_REGTC22X_H)  || defined(_REGTC23X_H)  || defined(_REGTC23X_ADAS_H) \ 
+; ..\sync_on_halt.c	   254          || defined(_REGTC27X_H)  || defined(_REGTC27XB_H) || defined(_REGTC27XC_H) || defined(_REGTC27XD_H) \ 
+; ..\sync_on_halt.c	   255          || defined(_REGTC26X_H)  || defined(_REGTC26XB_H) || defined(_REGTC29X_H)  || defined(_REGTC29XB_H) \ 
+; ..\sync_on_halt.c	   256          || defined(_REGTC35X_H) || defined(_REGTC37X_H) \ 
+; ..\sync_on_halt.c	   257          || defined(_REGTC36X_H) \ 
+; ..\sync_on_halt.c	   258          || defined(_REGTC38X_H)   || defined(_REGTC39X_H) || defined(_REGTC39XB_H)
+; ..\sync_on_halt.c	   259  
+; ..\sync_on_halt.c	   260  #  define _ICACHE_BIT0_W(bit_val) \ 
+; ..\sync_on_halt.c	   261          __mtcr(PCON1, (int) (((unsigned int) __mfcr(PCON1) & 0xfffffffeU) | (bit_val ? 1 : 0)))
+; ..\sync_on_halt.c	   262  #  define _ICACHE_BIT1_W(bit_val) \ 
+; ..\sync_on_halt.c	   263          __mtcr(PCON1, (int) (((unsigned int) __mfcr(PCON1) & 0xfffffffdU) | (bit_val ? 2 : 0)))
+; ..\sync_on_halt.c	   264  
+; ..\sync_on_halt.c	   265  #  define _ICACHE_BIT0_R \ 
+; ..\sync_on_halt.c	   266          (((unsigned int) __mfcr(PCON1) & 0x1U)!=0U)
+; ..\sync_on_halt.c	   267  #  define _ICACHE_BIT1_R \ 
+; ..\sync_on_halt.c	   268          (((unsigned int) __mfcr(PCON1) & 0x2U)!=0U)
+; ..\sync_on_halt.c	   269  
+; ..\sync_on_halt.c	   270  #else
+; ..\sync_on_halt.c	   271  #  error Unknown device.
+; ..\sync_on_halt.c	   272  #endif
+; ..\sync_on_halt.c	   273  
+; ..\sync_on_halt.c	   274  
+; ..\sync_on_halt.c	   275  #ifdef _ICACHE_BIT0
+; ..\sync_on_halt.c	   276          _ICACHE_BIT0 = 1;
+; ..\sync_on_halt.c	   277          _ICACHE_BIT1 = 1;
+; ..\sync_on_halt.c	   278  #endif
+; ..\sync_on_halt.c	   279  
+; ..\sync_on_halt.c	   280  #ifdef _ICACHE_BIT0_W
+; ..\sync_on_halt.c	   281          _ICACHE_BIT0_W(1);
+	mfcr	d15,#37380
+	or	d15,#1
+	mtcr	#37380,d15
+	isync
+.L48:
+
+; ..\sync_on_halt.c	   282          _ICACHE_BIT1_W(1);
+	mfcr	d15,#37380
+	or	d15,#2
+	mtcr	#37380,d15
+	isync
+.L49:
+
+; ..\sync_on_halt.c	   283  #endif
+; ..\sync_on_halt.c	   284  
+; ..\sync_on_halt.c	   285          /* **********************************************************
+; ..\sync_on_halt.c	   286           * Flush data cache. This will also flush the data line
+; ..\sync_on_halt.c	   287           * buffer, if there is one. */
+; ..\sync_on_halt.c	   288  
+; ..\sync_on_halt.c	   289  #ifdef _EBU
+; ..\sync_on_halt.c	   290          ebu_addrselx = &EBU_ADDRSEL0;
+; ..\sync_on_halt.c	   291  
+; ..\sync_on_halt.c	   292          ebu_addrsel_delta = ((EBU_ADDRSEL0_type *) &EBU_ADDRSEL1) - &EBU_ADDRSEL0;
+; ..\sync_on_halt.c	   293  
+; ..\sync_on_halt.c	   294          for (   region_index = 0; region_index < _EBU_REGION_COUNT;
+; ..\sync_on_halt.c	   295                  region_index++, ebu_addrselx += ebu_addrsel_delta       )
+; ..\sync_on_halt.c	   296          {
+; ..\sync_on_halt.c	   297                  if (!ebu_addrselx->B.REGENAB)
+; ..\sync_on_halt.c	   298                  {
+; ..\sync_on_halt.c	   299                          continue;
+; ..\sync_on_halt.c	   300                  }
+; ..\sync_on_halt.c	   301  
+; ..\sync_on_halt.c	   302                  if (       (((ebu_addrselx->B.BASE >> 16) & 0xfU) == _EBU)
+; ..\sync_on_halt.c	   303                          || (ebu_addrselx->B.ALTENAB && (ebu_addrselx->B.ALTSEG == _EBU))
+; ..\sync_on_halt.c	   304                     )
+; ..\sync_on_halt.c	   305                  {
+; ..\sync_on_halt.c	   306                          /* EBU region is accessible via segment specified by _EBU. */
+; ..\sync_on_halt.c	   307  
+; ..\sync_on_halt.c	   308                          /* Calculate start address of region. First, bits 28-31. */
+; ..\sync_on_halt.c	   309                          region_addr_u = ((unsigned int) _EBU << 28);
+; ..\sync_on_halt.c	   310  
+; ..\sync_on_halt.c	   311                          /* Add bits 12-27. */
+; ..\sync_on_halt.c	   312                          region_addr_u +=        ((unsigned int) (ebu_addrselx->B.BASE & 0xffff) << 12)
+; ..\sync_on_halt.c	   313                                                  & (0xffffffffU << (27 - ebu_addrselx->B.MASK));
+; ..\sync_on_halt.c	   314  
+; ..\sync_on_halt.c	   315                          /* Size measured in 16-byte (128-bit) cache lines.
+; ..\sync_on_halt.c	   316                           * For example, when MASK equals 15, the size is
+; ..\sync_on_halt.c	   317                           * 4 kBytes, i.e. 256 lines. */
+; ..\sync_on_halt.c	   318                          line_count = 1 << (23 - ebu_addrselx->B.MASK);
+; ..\sync_on_halt.c	   319  
+; ..\sync_on_halt.c	   320                          line_addr = (unsigned char *) region_addr_u;
+; ..\sync_on_halt.c	   321  
+; ..\sync_on_halt.c	   322                          for (line_index = 0; line_index < line_count; line_index++)
+; ..\sync_on_halt.c	   323                          {
+; ..\sync_on_halt.c	   324                                  __cacheawi(line_addr);
+; ..\sync_on_halt.c	   325  
+; ..\sync_on_halt.c	   326                                  line_addr += 16;
+; ..\sync_on_halt.c	   327                          }
+; ..\sync_on_halt.c	   328                  }
+; ..\sync_on_halt.c	   329          }
+; ..\sync_on_halt.c	   330  #endif /* #ifdef _EBU */
+; ..\sync_on_halt.c	   331  
+; ..\sync_on_halt.c	   332  #ifdef _DCACHE_0_ADDRESS
+; ..\sync_on_halt.c	   333          line_count = (_DCACHE_0_SIZE * 1024) / 16;
+; ..\sync_on_halt.c	   334          line_addr = (unsigned char *) _DCACHE_0_ADDRESS;
+; ..\sync_on_halt.c	   335  
+; ..\sync_on_halt.c	   336          for (line_index = 0; line_index < line_count; line_index++)
+; ..\sync_on_halt.c	   337          {
+; ..\sync_on_halt.c	   338                  __cacheawi(line_addr);
+; ..\sync_on_halt.c	   339  
+; ..\sync_on_halt.c	   340                  line_addr += 16;
+; ..\sync_on_halt.c	   341          }
+; ..\sync_on_halt.c	   342  #endif
+; ..\sync_on_halt.c	   343  
+; ..\sync_on_halt.c	   344  #ifdef _DCACHE_1_ADDRESS
+; ..\sync_on_halt.c	   345          line_count = (_DCACHE_1_SIZE * 1024) / 16;
+; ..\sync_on_halt.c	   346          line_addr = (unsigned char *) _DCACHE_1_ADDRESS;
+; ..\sync_on_halt.c	   347  
+; ..\sync_on_halt.c	   348          for (line_index = 0; line_index < line_count; line_index++)
+; ..\sync_on_halt.c	   349          {
+; ..\sync_on_halt.c	   350                  __cacheawi(line_addr);
+; ..\sync_on_halt.c	   351  
+; ..\sync_on_halt.c	   352                  line_addr += 16;
+; ..\sync_on_halt.c	   353          }
+; ..\sync_on_halt.c	   354  #endif
+; ..\sync_on_halt.c	   355  
+; ..\sync_on_halt.c	   356  
+; ..\sync_on_halt.c	   357  #ifdef _DCACHE_LINES
+; ..\sync_on_halt.c	   358          /* In the case of a TC1.6E core, there is only a Data Read Buffer (DRB),
+; ..\sync_on_halt.c	   359           * not a real cache, and as a result a single __cacheiwi(...) would
+; ..\sync_on_halt.c	   360           * actually suffice. However, the loop also works. */
+; ..\sync_on_halt.c	   361          line_addr = (unsigned char *) _DCACHE_OFFSET;
+	movh.a	a15,#32768
+.L50:
+
+; ..\sync_on_halt.c	   362  
+; ..\sync_on_halt.c	   363          for (line_index = 0; line_index < _DCACHE_LINES; line_index++)
+; ..\sync_on_halt.c	   364          {
+; ..\sync_on_halt.c	   365                  for (way_index = 0; way_index < _DCACHE_WAYS; way_index++)
+; ..\sync_on_halt.c	   366                  {
+; ..\sync_on_halt.c	   367                          __cacheiwi( line_addr+way_index );
+	cachei.wi	[a15]0
+
+; ..\sync_on_halt.c	   368                  }
+; ..\sync_on_halt.c	   369  
+; ..\sync_on_halt.c	   370                  line_addr += (1 << _DCACHE_LINE_INDEX);
+; ..\sync_on_halt.c	   371          }
+; ..\sync_on_halt.c	   372  #endif
+; ..\sync_on_halt.c	   373  
+; ..\sync_on_halt.c	   374          /* **********************************************************
+; ..\sync_on_halt.c	   375           * Wait for code cache flushing to complete.
+; ..\sync_on_halt.c	   376           */
+; ..\sync_on_halt.c	   377  #ifdef _ICACHE_BIT0
+; ..\sync_on_halt.c	   378          while (_ICACHE_BIT0 || _ICACHE_BIT1);
+; ..\sync_on_halt.c	   379  #endif
+; ..\sync_on_halt.c	   380  
+; ..\sync_on_halt.c	   381  #ifdef _ICACHE_BIT0_R
+; ..\sync_on_halt.c	   382          while (_ICACHE_BIT0_R || _ICACHE_BIT1_R);
+.L2:
+.L3:
+	mfcr	d15,#37380
+	jnz.t	d15:0,.L3
+.L51:
+	mfcr	d15,#37380
+	jnz.t	d15:1,.L2
+.L52:
+
+; ..\sync_on_halt.c	   383  #endif
+; ..\sync_on_halt.c	   384  
+; ..\sync_on_halt.c	   385          /* ***************************************************************************************
+; ..\sync_on_halt.c	   386           * Restore registers. */
+; ..\sync_on_halt.c	   387  
+; ..\sync_on_halt.c	   388          /* If we switched to supervisor mode above, this restores the prior mode
+; ..\sync_on_halt.c	   389           * as well. */
+; ..\sync_on_halt.c	   390          __mtcr(PSW, _sync_on_halt_ucx[1]);
+	ld.w	d15,_sync_on_halt_ucx+4
+.L53:
+	mtcr	#65028,d15
+	isync
+.L54:
+
+; ..\sync_on_halt.c	   391          __asm("lducx _sync_on_halt_ucx");
+	lducx _sync_on_halt_ucx
+.L55:
+
+; ..\sync_on_halt.c	   392          __asm("ldlcx _sync_on_halt_lcx");
+	ldlcx _sync_on_halt_lcx
+.L56:
+
+; ..\sync_on_halt.c	   393  
+; ..\sync_on_halt.c	   394          /* ***************************************************************************************
+; ..\sync_on_halt.c	   395           * Flush pipeline. */
+; ..\sync_on_halt.c	   396  
+; ..\sync_on_halt.c	   397          __dsync();              /* Synchronize data. */
+	dsync
+.L57:
+
+; ..\sync_on_halt.c	   398          __isync();              /* Synchronize instructions. */
+	isync
+.L58:
+
+; ..\sync_on_halt.c	   399          __nop();                /*  */
+	nop
+.L59:
+
+; ..\sync_on_halt.c	   400          __nop();                /* TC113_CPU9. */
+	nop
+.L60:
+
+; ..\sync_on_halt.c	   401  
+; ..\sync_on_halt.c	   402          /* No function call should be used here, because the CSA may not have
+; ..\sync_on_halt.c	   403           * been initialized yet. */
+; ..\sync_on_halt.c	   404          __asm("j _sync_on_halt_end");
+	j _sync_on_halt_end
+.L61:
+
+; ..\sync_on_halt.c	   405          return;
+; ..\sync_on_halt.c	   406  }
+	ret
+.L27:
+	
+___sync_on_halt_function_end:
+	.size	_sync_on_halt,___sync_on_halt_function_end-_sync_on_halt
+.L21:
+	; End of function
+	
+	.sdecl	'.zbss.clone.sync_on_halt._sync_on_halt_lcx',data,cluster('_sync_on_halt_lcx') at 0xd0003f80
+	.sect	'.zbss.clone.sync_on_halt._sync_on_halt_lcx'
+	.global	_sync_on_halt_lcx
+	.align	64
+_sync_on_halt_lcx:	.type	object
+	.size	_sync_on_halt_lcx,64
+	.space	64
+	.sdecl	'.zbss.clone.sync_on_halt._sync_on_halt_ucx',data,cluster('_sync_on_halt_ucx') at 0xd0003fc0
+	.sect	'.zbss.clone.sync_on_halt._sync_on_halt_ucx'
+	.global	_sync_on_halt_ucx
+	.align	64
+_sync_on_halt_ucx:	.type	object
+	.size	_sync_on_halt_ucx,64
+	.space	64
+	.calls	'_sync_on_halt_end','',0
+	.calls	'_sync_on_halt','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L9:
+	.word	436
+	.half	3
+	.word	.L10
+	.byte	4
+.L8:
+	.byte	1
+	.byte	'..\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\Debug\\',0,12
+	.byte	1
+	.word	.L11
+	.byte	2
+	.byte	'unsigned char',0,1,8,3
+	.word	168
+	.byte	4
+	.byte	'__cacheiwi',0,1,1,1,1,5
+	.byte	'p',0
+	.word	185
+	.byte	0,2
+	.byte	'int',0,4,5,4
+	.byte	'__mtcr',0,1,1,1,1,6
+	.word	214
+	.byte	6
+	.word	214
+	.byte	0,7
+	.word	214
+	.byte	8
+	.byte	'__mfcr',0
+	.word	244
+	.byte	1,1,1,1,6
+	.word	214
+	.byte	0,9
+	.byte	'__debug',0,1,1,1,1,9
+	.byte	'__nop',0,1,1,1,1,9
+	.byte	'__isync',0,1,1,1,1,9
+	.byte	'__dsync',0,1,1,1,1,2
+	.byte	'short int',0,2,5,10
+	.byte	'__wchar_t',0,1,1,1
+	.word	321
+	.byte	2
+	.byte	'unsigned int',0,4,7,10
+	.byte	'__size_t',0,1,1,1
+	.word	352
+	.byte	10
+	.byte	'__ptrdiff_t',0,1,1,1
+	.word	214
+	.byte	11,1,3
+	.word	405
+	.byte	10
+	.byte	'__codeptr',0,1,1,1
+	.word	407
+.L28:
+	.byte	12,64
+	.word	352
+	.byte	13,15,0,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L10:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,36,0,3,8,11,15,62,15,0,0,3,15,0,73,19,0,0,4,46,1,3,8,54
+	.byte	15,39,12,63,12,60,12,0,0,5,5,0,3,8,73,19,0,0,6,5,0,73,19,0,0,7,53,0,73,19,0,0,8,46,1,3,8,73,19,54,15,39
+	.byte	12,63,12,60,12,0,0,9,46,0,3,8,54,15,39,12,63,12,60,12,0,0,10,22,0,3,8,58,15,59,15,57,15,73,19,0,0,11,21
+	.byte	0,54,15,0,0,12,1,1,11,15,73,19,0,0,13,33,0,47,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L11:
+	.word	.L30-.L29
+.L29:
+	.half	3
+	.word	.L32-.L31
+.L31:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\sync_on_halt.c',0,0,0,0,0
+.L32:
+.L30:
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_info'
+.L12:
+	.word	221
+	.half	3
+	.word	.L13
+	.byte	4,1
+	.byte	'..\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\Debug\\',0,12
+	.byte	1
+	.word	.L15,.L14
+	.byte	2
+	.word	.L8
+	.byte	3
+	.byte	'_sync_on_halt_end',0,1,74,13,1,1,1
+	.word	.L5,.L26,.L4
+	.byte	4
+	.word	.L5,.L26
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_abbrev'
+.L13:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_line'
+.L14:
+	.word	.L34-.L33
+.L33:
+	.half	3
+	.word	.L36-.L35
+.L35:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\sync_on_halt.c',0,0,0,0,0
+.L36:
+	.byte	5,14,7,0,5,2
+	.word	.L5
+	.byte	3,203,0,1,5,16,9
+	.half	.L37-.L5
+	.byte	3,1,1,5,1,9
+	.half	.L38-.L37
+	.byte	3,1,1,7,9
+	.half	.L16-.L38
+	.byte	0,1,1
+.L34:
+	.sdecl	'.debug_ranges',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_ranges'
+.L15:
+	.word	-1,.L5,0,.L16-.L5,0,0
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt')
+	.sect	'.debug_info'
+.L17:
+	.word	217
+	.half	3
+	.word	.L18
+	.byte	4,1
+	.byte	'..\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\Debug\\',0,12
+	.byte	1
+	.word	.L20,.L19
+	.byte	2
+	.word	.L8
+	.byte	3
+	.byte	'_sync_on_halt',0,1,83,25,1,1,1
+	.word	.L7,.L27,.L6
+	.byte	4
+	.word	.L7,.L27
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt')
+	.sect	'.debug_abbrev'
+.L18:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('_sync_on_halt')
+	.sect	'.debug_line'
+.L19:
+	.word	.L40-.L39
+.L39:
+	.half	3
+	.word	.L42-.L41
+.L41:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\sync_on_halt.c',0,0,0,0,0
+.L42:
+	.byte	5,9,7,0,5,2
+	.word	.L7
+	.byte	3,221,1,1,9
+	.half	.L43-.L7
+	.byte	3,1,1,5,50,9
+	.half	.L44-.L43
+	.byte	3,4,1,5,71,9
+	.half	.L45-.L44
+	.byte	1,5,15,9
+	.half	.L46-.L45
+	.byte	1,5,9,9
+	.half	.L47-.L46
+	.byte	3,54,1,9
+	.half	.L48-.L47
+	.byte	3,1,1,5,21,9
+	.half	.L49-.L48
+	.byte	3,207,0,1,5,35,9
+	.half	.L50-.L49
+	.byte	3,6,1,5,16,9
+	.half	.L3-.L50
+	.byte	3,15,1,5,34,9
+	.half	.L51-.L3
+	.byte	1,5,38,9
+	.half	.L52-.L51
+	.byte	3,8,1,5,15,9
+	.half	.L53-.L52
+	.byte	1,5,9,9
+	.half	.L54-.L53
+	.byte	3,1,1,9
+	.half	.L55-.L54
+	.byte	3,1,1,5,16,9
+	.half	.L56-.L55
+	.byte	3,5,1,9
+	.half	.L57-.L56
+	.byte	3,1,1,5,14,9
+	.half	.L58-.L57
+	.byte	3,1,1,9
+	.half	.L59-.L58
+	.byte	3,1,1,5,9,9
+	.half	.L60-.L59
+	.byte	3,4,1,5,1,9
+	.half	.L61-.L60
+	.byte	3,2,1,7,9
+	.half	.L21-.L61
+	.byte	0,1,1
+.L40:
+	.sdecl	'.debug_ranges',debug,cluster('_sync_on_halt')
+	.sect	'.debug_ranges'
+.L20:
+	.word	-1,.L7,0,.L21-.L7,0,0
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_lcx')
+	.sect	'.debug_info'
+.L22:
+	.word	199
+	.half	3
+	.word	.L23
+	.byte	4,1
+	.byte	'..\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\Debug\\',0,12
+	.byte	1,2
+	.word	.L8
+	.byte	3
+	.byte	'_sync_on_halt_lcx',0,1,70,41
+	.word	.L28
+	.byte	1,5,3
+	.word	_sync_on_halt_lcx
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt_lcx')
+	.sect	'.debug_abbrev'
+.L23:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('_sync_on_halt_ucx')
+	.sect	'.debug_info'
+.L24:
+	.word	199
+	.half	3
+	.word	.L25
+	.byte	4,1
+	.byte	'..\\sync_on_halt.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\zhenChuangCode\\ZhenchuangTest\\BootLoader20250714_UDS_tasking622\\Debug\\',0,12
+	.byte	1,2
+	.word	.L8
+	.byte	3
+	.byte	'_sync_on_halt_ucx',0,1,71,41
+	.word	.L28
+	.byte	1,5,3
+	.word	_sync_on_halt_ucx
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('_sync_on_halt_ucx')
+	.sect	'.debug_abbrev'
+.L25:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_loc',debug,cluster('_sync_on_halt')
+	.sect	'.debug_loc'
+.L6:
+	.word	-1,.L7,0,.L27-.L7
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_loc'
+.L4:
+	.word	-1,.L5,0,.L26-.L5
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L62:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,27,8,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('_sync_on_halt_end')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L62,.L5,.L26-.L5
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('_sync_on_halt')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L62,.L7,.L27-.L7
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+
+; ..\sync_on_halt.c	   407  #endif
+
+	; Module end

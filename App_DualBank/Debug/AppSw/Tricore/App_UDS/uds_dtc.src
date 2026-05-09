@@ -1,0 +1,3507 @@
+	; Module start
+	.compiler_version	"TASKING VX-toolset for TriCore: C compiler v6.2r2 Build 18041957 SN 53216552"
+	.compiler_invocation	"ctc -f cc13980a --dep-file=AppSw\\Tricore\\App_UDS\\.uds_dtc.o.d -c99 --fp-model=3cflnrSTz -D__CPU__=tc23x -D__CPU_TC23X__ --core=tc1.6.x --fp-model=+float -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Config\\Common -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_bootloader\\CANTP -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS\\Flah_app -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Cfg_Illd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Communication -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Main -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\brd -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\CAN -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\custom_delay -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\ScuClock -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\STM -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\Tc234_Modules\\Tmr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\AppSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Build -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Impl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\DataHandling -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_Lib\\InternalMux -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\_PinMap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Asc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Lin -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Spi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Asclin\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Icu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmBc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TimerWithTrigger -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Ccu6\\TPwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\CStart -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Irq -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Trap -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Dma -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dma\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Dts -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Dts\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Eray -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eray\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Phy_Pef7071 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Eth\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Flash\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12 -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\IncrEnc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gpt12\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tim\\In -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Pwm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\PwmHl -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Tom\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Gtm\\Trig -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Driver -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Iom\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Mtu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Can -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Multican\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Io -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Port\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiMaster -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\SpiSlave -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Qspi\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Scu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Sent -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Sent\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Smu\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Src\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Stm\\Timer -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Adc -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Vadc\\Std -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Platform\\Tricore\\Compilers -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Infra\\Sfr\\TC23A\\_Reg -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\_Utilities -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\If\\Ccu6If -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\StdIf -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Bsp -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Comm -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\General -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Math -IE:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\Service\\CpuGeneric\\SysSe\\Time -g2 --make-target=AppSw\\Tricore\\App_UDS\\uds_dtc.o -t4 --language=-gcc,-volatile,+strings,-kanji --default-near-size=8 -O2 --default-a1-size=0 --default-a0-size=0 --source --align=0 --compact-max-size=200 --switch=auto --error-limit=42 -o AppSw\\Tricore\\App_UDS\\uds_dtc.src ..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c"
+	.compiler_name		"ctc"
+	;source	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c'
+
+	
+$TC16X
+	
+	.sdecl	'.text.uds_dtc.dtcSaveSanpData',code,cluster('dtcSaveSanpData')
+	.sect	'.text.uds_dtc.dtcSaveSanpData'
+	.align	2
+	
+	.global	dtcSaveSanpData
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     1  /**********************************************************************************************************************
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     2   * \file    obd_dtc.c
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     3   * \brief
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     4   * \version V1.0.0
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     5   * \date    2021年12月1日
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     6   * \author  Administrator
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     7   *********************************************************************************************************************/
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     8  #include <uds_dtc.h>
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	     9  #define TEST_SANP
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    10  #ifdef TEST_SANP
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    11  // 测试用故障快照数据
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    12  snap_data_t s_data[] = {{B001,0x1111},{B002,0x2222},{B003,0x3333},{B004,0x4444},{B005,0x5555},{B006,0x6666},{B007,0x7777},{B008,0x8888}};
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    13  #endif
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    14  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    15  // 故障代码定义
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    16  static dtc_data_table dtcDataTableList[DTC_DID_MAX_NUM] =
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    17  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    18  		/* 补充故障代码,诊断函数,诊断周期 */
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    19  		{P150019,{0x01u},{SANP_EEPROM_BASE_ADDR,0},0,0,0,nullptr,0},
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    20  		{P150101,{0x02u},{SANP_EEPROM_BASE_ADDR,0},0,0,0,nullptr,0},
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    21  		{P150201,{0x02u},{SANP_EEPROM_BASE_ADDR,0},0,0,0,nullptr,0},
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    22  		{P150417,{0x02u},{SANP_EEPROM_BASE_ADDR,0},0,0,0,nullptr,0},
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    23  };
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    24  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    25  uint8 isDtcStatuCanUpdate = ON;//DTC状态位是否允许在发生故障时更新
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    26  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    27  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    28  //保存快照信息到EEPROM
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    29  void dtcSaveSanpData(uint16 eepromAddr)
+; Function dtcSaveSanpData
+.L52:
+dtcSaveSanpData:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    30  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    31  	// TODO
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    32  	// 添加快照保存代码
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    33  	// 1.获取需要保存的变量信息
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    34  	// 2.写入EEPROM中
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    35  	// tl_write_to_eeprom();
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    36  }
+	ret
+.L242:
+	
+__dtcSaveSanpData_function_end:
+	.size	dtcSaveSanpData,__dtcSaveSanpData_function_end-dtcSaveSanpData
+.L131:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.getStatusByDtcCode',code,cluster('getStatusByDtcCode')
+	.sect	'.text.uds_dtc.getStatusByDtcCode'
+	.align	2
+	
+	.global	getStatusByDtcCode
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    37  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    38  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    39  dtc_status_t getStatusByDtcCode(uint32 dtc)
+; Function getStatusByDtcCode
+.L54:
+getStatusByDtcCode:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    40  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    41  	dtc_status_t status = {0};
+	ld.bu	d2,.1.ini
+.L196:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    42  	for(uint16 i = 0; i < sizeof(dtcDataTableList) / sizeof(dtc_data_table); i++)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    43  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    44  		if(dtcDataTableList[i].dtc_code == dtc)
+	fcall	.cocofun_3
+.L2:
+	ld.w	d15,[a15]
+.L321:
+	jne	d15,d4,.L3
+.L322:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    45  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    46  			return dtcDataTableList[i].dtc_st;
+	ld.bu	d2,[a15]4
+.L197:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    47  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    48  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    49  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    50  	return status;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    51  }
+	ret
+.L3:
+	lea	a15,[a15]24
+	loop	a2,.L2
+.L198:
+	ret
+.L192:
+	
+__getStatusByDtcCode_function_end:
+	.size	getStatusByDtcCode,__getStatusByDtcCode_function_end-getStatusByDtcCode
+.L106:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc..cocofun_3',code,cluster('.cocofun_3')
+	.sect	'.text.uds_dtc..cocofun_3'
+	.align	2
+; Function .cocofun_3
+.L56:
+.cocofun_3:	.type	func
+; Function body .cocofun_3, coco_iter:0
+	movh.a	a15,#@his(dtcDataTableList)
+.L248:
+	lea	a15,[a15]@los(dtcDataTableList)
+.L417:
+	mov.a	a2,#7
+.L418:
+	fret
+.L141:
+	; End of function
+	.sdecl	'.text.uds_dtc.IsFaultConfirmed',code,cluster('IsFaultConfirmed')
+	.sect	'.text.uds_dtc.IsFaultConfirmed'
+	.align	2
+	
+	.global	IsFaultConfirmed
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    52  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    53  uint8 IsFaultConfirmed(DTCStatusType status)
+; Function IsFaultConfirmed
+.L58:
+IsFaultConfirmed:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    54  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    55  	if(status.DTCbit.ConfirmedDTC)
+	extr.u	d15,d4,#3,#1
+.L327:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    56  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    57  		return TRUE;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    58  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    59  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    60  	return FALSE;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    61  }
+	ne	d2,d15,#0
+	ret
+.L200:
+	
+__IsFaultConfirmed_function_end:
+	.size	IsFaultConfirmed,__IsFaultConfirmed_function_end-IsFaultConfirmed
+.L111:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.getDTCCountByStatusMask',code,cluster('getDTCCountByStatusMask')
+	.sect	'.text.uds_dtc.getDTCCountByStatusMask'
+	.align	2
+	
+	.global	getDTCCountByStatusMask
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    62  /* 根据DTC掩码报告DTC数量 */
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    63  uint16 getDTCCountByStatusMask(uint8 status_mask)
+; Function getDTCCountByStatusMask
+.L60:
+getDTCCountByStatusMask:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    64  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    65  	uint16 dtc_count = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    66  	uint8 record_count;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    67  	for(record_count = 0; record_count < sizeof(dtcDataTableList) / sizeof(dtc_data_table); record_count++)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    68  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    69  		if(dtcDataTableList[record_count].dtc_code == 0)
+	mov	d2,#0
+	fcall	.cocofun_3
+.L7:
+	ld.w	d15,[a15]
+.L289:
+	jeq	d15,#0,.L8
+.L290:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    70  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    71  			continue;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    72  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    73  		if((dtcDataTableList[record_count].dtc_st.byteAll & status_mask))
+	ld.bu	d15,[a15]4
+.L291:
+	and	d15,d4
+.L292:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    74  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    75  			dtc_count++;
+	cadd	d2,d15,#1
+.L249:
+	extr.u	d2,d2,#0,#16
+.L8:
+	lea	a15,[a15]24
+	loop	a2,.L7
+.L293:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    76  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    77  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    78  	return dtc_count;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    79  }
+	ret
+.L174:
+	
+__getDTCCountByStatusMask_function_end:
+	.size	getDTCCountByStatusMask,__getDTCCountByStatusMask_function_end-getDTCCountByStatusMask
+.L91:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.getDTCByStatusMask',code,cluster('getDTCByStatusMask')
+	.sect	'.text.uds_dtc.getDTCByStatusMask'
+	.align	2
+	
+	.global	getDTCByStatusMask
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    80  /*按照状态掩码统计ECU中与之匹配的DTC，返回该DTC信息*/
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    81  uint16 getDTCByStatusMask(uint8 *p_dtc, uint8 status_mask)
+; Function getDTCByStatusMask
+.L62:
+getDTCByStatusMask:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    82  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    83      uint16 dtc_count = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    84      uint8 record_count;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    85  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    86      for(record_count = 0; record_count < sizeof(dtcDataTableList) / sizeof(dtc_data_table); record_count++)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    87      {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    88      	if(dtcDataTableList[record_count].dtc_code == 0)
+	mov	d2,#0
+	fcall	.cocofun_3
+.L10:
+	ld.w	d0,[a15]
+.L298:
+	jeq	d0,#0,.L11
+.L299:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    89  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    90  			continue;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    91  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    92      	if((dtcDataTableList[record_count].dtc_st.byteAll & status_mask))
+	ld.bu	d15,[a15]4
+.L300:
+	and	d15,d4
+.L301:
+	jeq	d15,#0,.L12
+.L302:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    93          {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    94              *p_dtc++ = GET_DTC_HIGH_BYTE(dtcDataTableList[record_count].dtc_code);
+	sha	d15,d0,#-16
+	st.b	[a4+],d15
+.L303:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    95              *p_dtc++ = GET_DTC_MID_BYTE(dtcDataTableList[record_count].dtc_code);
+	sha	d15,d0,#-8
+	st.b	[a4+],d15
+.L304:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    96              *p_dtc++ = GET_DTC_LOW_BYTE(dtcDataTableList[record_count].dtc_code);
+	st.b	[a4+],d0
+.L305:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    97  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    98              *p_dtc++ = dtcDataTableList[record_count].dtc_st.byteAll;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	    99              dtc_count++;
+	add	d2,#1
+.L250:
+	ld.bu	d15,[a15]4
+.L306:
+	extr.u	d2,d2,#0,#16
+	st.b	[a4+],d15
+.L12:
+.L11:
+	lea	a15,[a15]24
+	loop	a2,.L10
+.L307:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   100          }
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   101      }
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   102      return dtc_count;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   103  }
+	ret
+.L179:
+	
+__getDTCByStatusMask_function_end:
+	.size	getDTCByStatusMask,__getDTCByStatusMask_function_end-getDTCByStatusMask
+.L96:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.getDTCSupportedDtc',code,cluster('getDTCSupportedDtc')
+	.sect	'.text.uds_dtc.getDTCSupportedDtc'
+	.align	2
+	
+	.global	getDTCSupportedDtc
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   104  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   105  uint16 getDTCSupportedDtc(uint8 *p_dtc)      /*返回所有支持的DTC信息*/
+; Function getDTCSupportedDtc
+.L64:
+getDTCSupportedDtc:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   106  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   107      uint8 record_count;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   108      uint16 dtc_count = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   109      for(record_count = 0; record_count < DTC_DID_MAX_NUM; record_count++)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   110      {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   111      	uint32 did = dtcDataTableList[record_count].dtc_code;
+	mov	d2,#0
+	fcall	.cocofun_3
+.L14:
+	ld.w	d15,[a15]
+.L252:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   112      	if(did)
+	jeq	d15,#0,.L15
+.L312:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   113      	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   114      		*p_dtc++ = GET_DTC_HIGH_BYTE(did);
+	sh	d0,d15,#-16
+	st.b	[a4+],d0
+.L313:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   115  			*p_dtc++ = GET_DTC_MID_BYTE(did);
+	sh	d0,d15,#-8
+	st.b	[a4+],d0
+.L314:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   116  			*p_dtc++ = GET_DTC_LOW_BYTE(did);
+	st.b	[a4+],d15
+.L315:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   117  			*p_dtc++ = dtcDataTableList[record_count].dtc_st.byteAll;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   118  			dtc_count++;
+	add	d2,#1
+.L251:
+	ld.bu	d15,[a15]4
+.L253:
+	extr.u	d2,d2,#0,#16
+	st.b	[a4+],d15
+.L15:
+	lea	a15,[a15]24
+	loop	a2,.L14
+.L316:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   119      	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   120  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   121      }
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   122      return dtc_count;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   123  }
+	ret
+.L185:
+	
+__getDTCSupportedDtc_function_end:
+	.size	getDTCSupportedDtc,__getDTCSupportedDtc_function_end-getDTCSupportedDtc
+.L101:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.getDTCSanpData',code,cluster('getDTCSanpData')
+	.sect	'.text.uds_dtc.getDTCSanpData'
+	.align	2
+	
+	.global	getDTCSanpData
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   124  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   125  uint8 getDTCSanpData(uint32 dtc_code,uint8 record_idx,uint8 *p_data,uint8 *p_snap_len)
+; Function getDTCSanpData
+.L66:
+getDTCSanpData:	.type	func
+	mov	d8,d5
+	mov.aa	a12,a4
+.L258:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   126  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   127  	if((record_idx != 0xFF) && (record_idx > SANP_RECORD_MAX_NUM))
+	mov	d15,#255
+	mov.aa	a13,a5
+.L262:
+	sub.a	a10,#32
+.L254:
+	jeq	d15,d8,.L17
+.L332:
+	jge.u	d8,#5,.L18
+.L17:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   128  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   129  		return FALSE;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   130  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   131  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   132  	uint8 dataBuffer[SANP_DATA_PER_SIZE] = {0};
+	movh.a	a15,#@his(.2.ini)
+	lea	a15,[a15]@los(.2.ini)
+.L333:
+	mov.aa	a2,a10
+	lea	a4,31
+.L19:
+	ld.bu	d0,[a15+]
+	st.b	[a2+],d0
+	loop	a4,.L19
+.L210:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   133  	for(int i = 0; i < sizeof(dtcDataTableList) / sizeof(dtc_data_table); i++)
+	mov	d0,#0
+	j	.L20
+.L21:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   134  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   135  		if(dtcDataTableList[i].dtc_code == dtc_code)
+	mul	d15,d0,#24
+	movh.a	a15,#@his(dtcDataTableList)
+	lea	a15,[a15]@los(dtcDataTableList)
+.L334:
+	addsc.a	a14,a15,d15,#0
+.L335:
+	ld.w	d1,[a14]
+.L336:
+	jne	d1,d4,.L22
+.L337:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   136  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   137  			if(record_idx != 0xFF)	// 指定的快照编号
+	mov	d15,#255
+.L338:
+	jeq	d15,d8,.L23
+.L213:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   138  			{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   139  				// 获取地址
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   140  				uint16 actAddr = dtcDataTableList[i].dtcSnapData.base + record_idx * SANP_DATA_PER_SIZE;
+	sh	d15,d8,#5
+	ld.hu	d0,[a14]6
+.L257:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   141  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   142  				if(tl_read_from_eeprom(actAddr,dataBuffer,SANP_DATA_PER_SIZE))
+	mov	d5,#32
+	mov.aa	a4,a10
+.L256:
+	add	d0,d15
+.L339:
+	extr.u	d4,d0,#0,#16
+	call	tl_read_from_eeprom
+.L255:
+	jeq	d2,#0,.L24
+.L340:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   143  				{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   144  #ifdef TEST_SANP
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   145  					tl_memcpy(dataBuffer,&s_data,SANP_DATA_PER_SIZE);
+	mov.aa	a4,a10
+.L341:
+	fcall	.cocofun_5
+.L342:
+	call	tl_memcpy
+.L343:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   146  #endif
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   147  					// 读取成功
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   148  					// 填充快照编号
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   149  					*p_data++ = record_idx;
+	st.b	[a12],d8
+.L344:
+	lea	a2,[a12]1
+.L261:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   150  					(*p_snap_len)++;
+	fcall	.cocofun_8
+.L259:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   151  					// 填充快照中的成员数量
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   152  					*p_data++ = SANP_DATA_DID_NUM;
+	mov	d15,#8
+	st.b	[a2+],d15
+.L260:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   153  					(*p_snap_len)++;
+	fcall	.cocofun_6
+.L214:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   154  					// 填充每个成员的ID信息和数据
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   155  					for(int j = 0; j < SANP_DATA_PER_SIZE; j+=4)
+	mov.a	a4,#7
+.L25:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   156  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   157  						uint16 record_did = (uint16)((dataBuffer[j+1] << 8) | dataBuffer[j]);
+	addsc.a	a15,a10,d3,#0
+.L345:
+	fcall	.cocofun_4
+.L267:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   158  						uint16 record_data = (uint16)((dataBuffer[j+3] << 8) | dataBuffer[j+2]);
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   159  						// 填充ID
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   160  						*p_data++ = (uint8)((record_did & 0xFF00) >> 8);
+	st.b	[a2+],d2
+.L346:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   161  						(*p_snap_len)++;
+	ld.bu	d2,[a13]
+.L347:
+	add	d2,#1
+	st.b	[a13],d2
+.L348:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   162  						*p_data++ = (uint8)(record_did & 0x00FF);
+	st.b	[a2+],d0
+.L349:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   163  						(*p_snap_len)++;
+	fcall	.cocofun_7
+.L268:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   164  						// 填充数据
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   165  						*p_data++ = (uint8)((record_data & 0xFF00) >> 8);
+	st.b	[a2+],d15
+.L350:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   166  						(*p_snap_len)++;
+	fcall	.cocofun_8
+.L351:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   167  						*p_data++ = (uint8)(record_data & 0x00FF);
+	st.b	[a2+],d1
+.L352:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   168  						(*p_snap_len)++;
+	fcall	.cocofun_8
+.L217:
+	add	d3,#4
+	loop	a4,.L25
+.L215:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   169  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   170  				}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   171  				else
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   172  				{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   173  					// 读取失败
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   174  					return FALSE;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   175  				}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   176  				break;// 提前返回，中断循环
+	j	.L26
+.L23:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   177  			}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   178  			else	// 全部快照
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   179  			{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   180  				for(int j = 0; j < SANP_RECORD_MAX_NUM; j++)
+	mov	d8,#0
+	j	.L27
+.L28:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   181  				{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   182  					// 获取地址
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   183  					uint16 actAddr = dtcDataTableList[i].dtcSnapData.base + j * SANP_DATA_PER_SIZE;
+	sh	d0,d8,#5
+	ld.hu	d15,[a14]6
+.L353:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   184  					if(tl_read_from_eeprom(actAddr,dataBuffer,SANP_DATA_PER_SIZE))
+	mov	d5,#32
+	mov.aa	a4,a10
+.L354:
+	add	d15,d0
+.L355:
+	extr.u	d4,d15,#0,#16
+	call	tl_read_from_eeprom
+.L356:
+	jeq	d2,#0,.L29
+.L357:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   185  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   186  #ifdef TEST_SANP
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   187  						tl_memcpy(dataBuffer,&s_data,SANP_DATA_PER_SIZE);
+	mov.aa	a4,a10
+.L358:
+	fcall	.cocofun_5
+.L270:
+	call	tl_memcpy
+.L271:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   188  #endif
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   189  						// 填充快照编号
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   190  						*p_data++ = (uint8)j;
+	st.b	[a12+],d8
+.L359:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   191  						(*p_snap_len)++;
+	fcall	.cocofun_8
+.L360:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   192  						// 填充快照中的成员数量
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   193  						*p_data++ = SANP_DATA_DID_NUM;
+	mov	d15,#8
+	st.b	[a12+],d15
+.L272:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   194  						(*p_snap_len)++;
+	fcall	.cocofun_6
+.L224:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   195  						// 填充每个成员的ID信息和数据
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   196  						for(int j = 0; j < SANP_DATA_PER_SIZE; j+=4)
+	mov.a	a2,#7
+.L30:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   197  						{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   198  							uint16 record_did = (uint16)((dataBuffer[j+1] << 8) | dataBuffer[j]);
+	addsc.a	a15,a10,d3,#0
+.L361:
+	fcall	.cocofun_4
+.L273:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   199  							uint16 record_data = (uint16)((dataBuffer[j+3] << 8) | dataBuffer[j+2]);
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   200  							// 填充ID
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   201  							*p_data++ = (uint8)((record_did & 0xFF00) >> 8);
+	st.b	[a12+],d2
+.L274:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   202  							(*p_snap_len)++;
+	ld.bu	d2,[a13]
+.L362:
+	add	d2,#1
+	st.b	[a13],d2
+.L363:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   203  							*p_data++ = (uint8)(record_did & 0x00FF);
+	st.b	[a12+],d0
+.L364:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   204  							(*p_snap_len)++;
+	fcall	.cocofun_7
+.L275:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   205  							// 填充数据
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   206  							*p_data++ = (uint8)((record_data & 0xFF00) >> 8);
+	st.b	[a12+],d15
+.L365:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   207  							(*p_snap_len)++;
+	fcall	.cocofun_8
+.L366:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   208  							*p_data++ = (uint8)(record_data & 0x00FF);
+	st.b	[a12+],d1
+.L367:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   209  							(*p_snap_len)++;
+	fcall	.cocofun_8
+.L227:
+	add	d3,#4
+	loop	a2,.L30
+.L223:
+	add	d8,#1
+	j	.L31
+.L29:
+.L24:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   210  						}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   211  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   212  					else
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   213  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   214  						// 读取失败
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   215  						return FALSE;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   216  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   217  				}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   218  				break;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   219  			}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   220  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   221  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   222  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   223  	return TRUE;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   224  }
+.L18:
+	mov	d2,#0
+	ret
+.L31:
+.L27:
+	jlt.u	d8,#4,.L28
+.L220:
+	j	.L33
+.L22:
+	add	d0,#1
+.L20:
+	jlt.u	d0,#8,.L21
+.L33:
+.L26:
+	mov	d2,#1
+	ret
+.L203:
+	
+__getDTCSanpData_function_end:
+	.size	getDTCSanpData,__getDTCSanpData_function_end-getDTCSanpData
+.L116:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc..cocofun_8',code,cluster('.cocofun_8')
+	.sect	'.text.uds_dtc..cocofun_8'
+	.align	2
+; Function .cocofun_8
+.L68:
+.cocofun_8:	.type	func
+; Function body .cocofun_8, coco_iter:1
+	ld.bu	d15,[a13]
+.L446:
+	add	d15,#1
+	st.b	[a13],d15
+.L277:
+	fret
+.L166:
+	; End of function
+	.sdecl	'.text.uds_dtc..cocofun_7',code,cluster('.cocofun_7')
+	.sect	'.text.uds_dtc..cocofun_7'
+	.align	2
+; Function .cocofun_7
+.L70:
+.cocofun_7:	.type	func
+; Function body .cocofun_7, coco_iter:0
+	and	d15,d1,d4
+	ld.bu	d0,[a13]
+.L269:
+	sha	d15,#-8
+.L441:
+	add	d0,#1
+	st.b	[a13],d0
+.L276:
+	fret
+.L161:
+	; End of function
+	.sdecl	'.text.uds_dtc..cocofun_6',code,cluster('.cocofun_6')
+	.sect	'.text.uds_dtc..cocofun_6'
+	.align	2
+; Function .cocofun_6
+.L72:
+.cocofun_6:	.type	func
+; Function body .cocofun_6, coco_iter:0
+	fcall	.cocofun_8
+.L263:
+	mov	d3,#0
+.L264:
+	mov.u	d4,#65280
+	fret
+.L156:
+	; End of function
+	.sdecl	'.text.uds_dtc..cocofun_5',code,cluster('.cocofun_5')
+	.sect	'.text.uds_dtc..cocofun_5'
+	.align	2
+; Function .cocofun_5
+.L74:
+.cocofun_5:	.type	func
+; Function body .cocofun_5, coco_iter:0
+	movh.a	a5,#@his(s_data)
+	lea	a5,[a5]@los(s_data)
+.L432:
+	mov	d4,#32
+	fret
+.L151:
+	; End of function
+	.sdecl	'.text.uds_dtc..cocofun_4',code,cluster('.cocofun_4')
+	.sect	'.text.uds_dtc..cocofun_4'
+	.align	2
+; Function .cocofun_4
+.L76:
+.cocofun_4:	.type	func
+; Function body .cocofun_4, coco_iter:0
+	ld.bu	d15,[a15]1
+.L423:
+	ld.bu	d1,[a15]
+.L424:
+	sha	d0,d15,#8
+	ld.bu	d15,[a15]3
+.L265:
+	or	d0,d1
+.L425:
+	sha	d1,d15,#8
+	ld.bu	d15,[a15]2
+.L426:
+	and	d2,d0,d4
+.L266:
+	or	d1,d15
+.L427:
+	sha	d2,#-8
+	fret
+.L146:
+	; End of function
+	.sdecl	'.text.uds_dtc.clearDTCByGroup',code,cluster('clearDTCByGroup')
+	.sect	'.text.uds_dtc.clearDTCByGroup'
+	.align	2
+	
+	.global	clearDTCByGroup
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   225  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   226  void clearDTCByGroup(uint32 group)
+; Function clearDTCByGroup
+.L78:
+clearDTCByGroup:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   227  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   228  	for (uint16 i = 0; i < DTC_CODE_MAX_NUM; i++)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   229  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   230  		if (dtcDataTableList[i].dtc_code & group)
+	fcall	.cocofun_3
+.L35:
+	ld.w	d15,[a15]
+.L372:
+	and	d15,d4
+.L373:
+	jeq	d15,#0,.L36
+.L374:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   231  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   232  			dtcDataTableList[i].dtc_st.byteAll = 0x0u;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   233  			//bit4 and bit6 must be setted to 1
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   234  			dtcDataTableList[i].dtc_st.bit.TestNotCompleteSinceLastClear = 1;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   235  			dtcDataTableList[i].dtc_st.bit.TestNotCompleteThisMonitoringCycle = 1;
+	mov	d15,#80
+	st.b	[a15]4,d15
+.L36:
+	lea	a15,[a15]24
+	loop	a2,.L35
+.L232:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   236  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   237  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   238  }
+	ret
+.L230:
+	
+__clearDTCByGroup_function_end:
+	.size	clearDTCByGroup,__clearDTCByGroup_function_end-clearDTCByGroup
+.L121:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.isTestPeroidTimeOut',code,cluster('isTestPeroidTimeOut')
+	.sect	'.text.uds_dtc.isTestPeroidTimeOut'
+	.align	2
+	
+	.global	isTestPeroidTimeOut
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   239  // 诊断周期是否超时,超时返回1，否则返回0
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   240  uint8 isTestPeroidTimeOut(uint32 time)
+; Function isTestPeroidTimeOut
+.L80:
+isTestPeroidTimeOut:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   241  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   242  	// TODO
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   243  	// 添加硬件/软件定时器，定时时间检测代码
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   244  	return 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   245  }
+	mov	d2,#0
+	ret
+.L244:
+	
+__isTestPeroidTimeOut_function_end:
+	.size	isTestPeroidTimeOut,__isTestPeroidTimeOut_function_end-isTestPeroidTimeOut
+.L136:
+	; End of function
+	
+	.sdecl	'.text.uds_dtc.dtcTestMainProc',code,cluster('dtcTestMainProc')
+	.sect	'.text.uds_dtc.dtcTestMainProc'
+	.align	2
+	
+	.global	dtcTestMainProc
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   246  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   247  void dtcTestMainProc(void)
+; Function dtcTestMainProc
+.L82:
+dtcTestMainProc:	.type	func
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   248  {
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   249  	DTCTestResult currentResult = TEST_PASSED;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   250  	dtc_data_table *currentDTCObj = nullptr;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   251  	for(int i = 0; i < sizeof(dtcDataTableList) / sizeof(dtcDataTableList[0]); i++)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   252  	{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   253  		currentDTCObj = &dtcDataTableList[i];
+	movh.a	a12,#@his(dtcDataTableList)
+	lea	a12,[a12]@los(dtcDataTableList)
+.L379:
+	mov.a	a13,#7
+.L38:
+	mov.aa	a15,a12
+.L278:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   254  		if(isTestPeroidTimeOut(currentDTCObj->test_period))
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   255  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   256  			continue;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   257  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   258  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   259  		if(currentDTCObj->testFunHandler != nullptr)
+	ld.a	a2,[a15]16
+.L380:
+	lea	a12,[a12]24
+.L381:
+	jz.a	a2,.L39
+.L382:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   260  		{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   261  			currentResult = currentDTCObj->testFunHandler();
+	calli	a2
+.L279:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   262  			if(isDtcStatuCanUpdate == OFF)
+	ld.bu	d15,isDtcStatuCanUpdate
+.L383:
+	jeq	d15,#2,.L40
+.L384:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   263  			{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   264  				// 由0x85服务控制为不更新状态位
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   265  				continue;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   266  			}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   267  			switch (currentResult)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   268  			{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   269  			case TEST_PASSED://测试通过
+	jeq	d2,#0,.L41
+.L385:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   270  				if(currentDTCObj->fdt_cnt > FDT_MAX)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   271  				{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   272  					currentDTCObj->fdt_cnt--;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   273  					if(currentDTCObj->fdt_cnt <= FDT_MIN)
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   274  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   275  						currentDTCObj->dtc_st.bit.TestFailed = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   276  						currentDTCObj->dtc_st.bit.TestNotCompleteSinceLastClear = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   277  						currentDTCObj->dtc_st.bit.TestNotCompleteThisMonitoringCycle = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   278  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   279  				}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   280  				break;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   281  			case TEST_FAILED://测试失败
+	jeq	d2,#2,.L42
+.L386:
+	j	.L43
+.L41:
+	ld.h	d15,[a15]12
+.L387:
+	mov	d0,#127
+.L388:
+	jge	d0,d15,.L44
+.L389:
+	add	d15,#-1
+	st.h	[a15]12,d15
+.L390:
+	j	.L45
+.L42:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   282  				if(currentDTCObj->fdt_cnt < FDT_MAX)
+	ld.h	d15,[a15]12
+.L391:
+	mov	d0,#127
+.L392:
+	jge	d15,d0,.L46
+.L393:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   283  				{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   284  					if(currentDTCObj->fdt_cnt < 0)
+	jge	d15,#0,.L47
+.L394:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   285  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   286  						currentDTCObj->fdt_cnt = 1;
+	mov	d15,#1
+	j	.L48
+.L47:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   287  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   288  					else
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   289  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   290  						currentDTCObj->fdt_cnt += 2;
+	add	d15,#2
+.L48:
+	st.h	[a15]12,d15
+.L395:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   291  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   292  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   293  					if(currentDTCObj->fdt_cnt >= FDT_MAX)
+	jlt	d15,d0,.L49
+.L396:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   294  					{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   295  						currentDTCObj->dtc_st.bit.TestFailed = 1;
+	ld.bu	d15,[a15]4
+.L397:
+	mov	d0,#47
+.L398:
+	insert	d15,d15,d0,#0,#7
+	st.b	[a15]4,d15
+.L241:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   296  						currentDTCObj->dtc_st.bit.TestFailedThisMonitoringCycle = 1;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   297  						currentDTCObj->dtc_st.bit.PendingDTC = 1;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   298  						currentDTCObj->dtc_st.bit.ConfirmedDTC = 1;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   299  						currentDTCObj->dtc_st.bit.TestNotCompleteSinceLastClear = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   300  						currentDTCObj->dtc_st.bit.TestFailedSinceLastClear = 1;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   301  						currentDTCObj->dtc_st.bit.TestNotCompleteThisMonitoringCycle = 0;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   302  
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   303  						// 保存快照信息
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   304  						uint16 actAddr = currentDTCObj->dtcSnapData.base + currentDTCObj->dtcSnapData.current * SANP_DATA_PER_SIZE;
+	ld.hu	d15,[a15]8
+.L399:
+	ld.hu	d0,[a15]6
+.L400:
+	sh	d1,d15,#5
+.L401:
+	add	d0,d1
+	extr.u	d4,d0,#0,#16
+	call	dtcSaveSanpData
+.L280:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   305  						dtcSaveSanpData(actAddr);
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   306  						currentDTCObj->dtcSnapData.current++;
+	add	d15,#1
+	st.h	[a15]8,d15
+.L402:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   307  						if(currentDTCObj->dtcSnapData.current > SANP_RECORD_MAX_NUM)
+	ld.hu	d15,[a15]8
+.L403:
+	jlt.u	d15,#5,.L50
+.L404:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   308  						{
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   309  							currentDTCObj->dtcSnapData.current = 0;
+	mov	d15,#0
+	st.h	[a15]8,d15
+.L50:
+.L49:
+.L46:
+.L45:
+.L44:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   310  						}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   311  					}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   312  				}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   313  				break;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   314  			case TEST_NORESULT:
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   315  				break;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   316  			default:
+.L43:
+.L40:
+.L39:
+	loop	a13,.L38
+.L239:
+
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   317  				break;
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   318  			}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   319  		}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   320  	}
+; ..\AppSw\Tricore\App_UDS\uds_dtc.c	   321  }
+	ret
+.L234:
+	
+__dtcTestMainProc_function_end:
+	.size	dtcTestMainProc,__dtcTestMainProc_function_end-dtcTestMainProc
+.L126:
+	; End of function
+	
+	.sdecl	'.data.uds_dtc.s_data',data,cluster('s_data')
+	.sect	'.data.uds_dtc.s_data'
+	.global	s_data
+	.align	2
+s_data:	.type	object
+	.size	s_data,32
+	.half	45057,4369,45058,8738
+	.half	45059,13107,45060,17476
+	.half	45061,21845,45062,26214
+	.half	45063,30583,45064,34952
+	.sdecl	'.data.uds_dtc.dtcDataTableList',data,cluster('dtcDataTableList')
+	.sect	'.data.uds_dtc.dtcDataTableList'
+	.align	4
+dtcDataTableList:	.type	object
+	.size	dtcDataTableList,192
+	.word	1376281
+	.byte	1
+	.space	1
+	.half	40960
+	.space	16
+	.word	1376513
+	.byte	2
+	.space	1
+	.half	40960
+	.space	16
+	.word	1376769
+	.byte	2
+	.space	1
+	.half	40960
+	.space	16
+	.word	1377303
+	.byte	2
+	.space	1
+	.half	40960
+	.space	112
+	.sdecl	'.zdata.uds_dtc.isDtcStatuCanUpdate',data,cluster('isDtcStatuCanUpdate')
+	.sect	'.zdata.uds_dtc.isDtcStatuCanUpdate'
+	.global	isDtcStatuCanUpdate
+isDtcStatuCanUpdate:	.type	object
+	.size	isDtcStatuCanUpdate,1
+	.byte	1
+	.sdecl	'.zrodata.uds_dtc..1.ini',data,rom
+	.sect	'.zrodata.uds_dtc..1.ini'
+.1.ini:	.type	object
+	.size	.1.ini,1
+	.space	1
+	.sdecl	'.rodata.uds_dtc..2.ini',data,rom
+	.sect	'.rodata.uds_dtc..2.ini'
+.2.ini:	.type	object
+	.size	.2.ini,32
+	.space	32
+	.calls	'getDTCSanpData','tl_read_from_eeprom'
+	.calls	'getDTCSanpData','tl_memcpy'
+	.calls	'dtcTestMainProc','__INDIRECT__'
+	.calls	'dtcTestMainProc','dtcSaveSanpData'
+	.calls	'getStatusByDtcCode','.cocofun_3'
+	.calls	'getDTCCountByStatusMask','.cocofun_3'
+	.calls	'getDTCByStatusMask','.cocofun_3'
+	.calls	'getDTCSupportedDtc','.cocofun_3'
+	.calls	'getDTCSanpData','.cocofun_5'
+	.calls	'getDTCSanpData','.cocofun_8'
+	.calls	'getDTCSanpData','.cocofun_6'
+	.calls	'getDTCSanpData','.cocofun_4'
+	.calls	'getDTCSanpData','.cocofun_7'
+	.calls	'.cocofun_6','.cocofun_8'
+	.calls	'clearDTCByGroup','.cocofun_3'
+	.calls	'dtcSaveSanpData','',0
+	.calls	'getStatusByDtcCode','',0
+	.calls	'.cocofun_3','',0
+	.calls	'IsFaultConfirmed','',0
+	.calls	'getDTCCountByStatusMask','',0
+	.calls	'getDTCByStatusMask','',0
+	.calls	'getDTCSupportedDtc','',0
+	.calls	'getDTCSanpData','',32
+	.calls	'.cocofun_8','',0
+	.calls	'.cocofun_7','',0
+	.calls	'.cocofun_6','',0
+	.calls	'.cocofun_5','',0
+	.calls	'.cocofun_4','',0
+	.calls	'clearDTCByGroup','',0
+	.calls	'isTestPeroidTimeOut','',0
+	.extern	tl_memcpy
+	.extern	tl_read_from_eeprom
+	.extern	__INDIRECT__
+	.calls	'dtcTestMainProc','',0
+	.sdecl	'.debug_info',debug
+	.sect	'.debug_info'
+.L84:
+	.word	1764
+	.half	3
+	.word	.L85
+	.byte	4
+.L83:
+	.byte	1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L86
+	.byte	2
+	.byte	'void',0,3
+	.word	149
+	.byte	4
+	.word	149
+	.byte	3
+	.word	160
+.L211:
+	.byte	5
+	.byte	'int',0,4,5,6
+	.byte	'tl_memcpy',0,1,31,6,1,1,1,1,7
+	.byte	'dst',0,1,31,22
+	.word	155
+	.byte	7
+	.byte	'src',0,1,31,39
+	.word	165
+	.byte	7
+	.byte	'count',0,1,31,48
+	.word	170
+	.byte	0
+.L175:
+	.byte	5
+	.byte	'unsigned char',0,1,8
+.L189:
+	.byte	5
+	.byte	'unsigned long int',0,4,7
+.L180:
+	.byte	3
+	.word	234
+	.byte	8
+	.byte	'tl_read_from_eeprom',0,1,36,7
+	.word	234
+	.byte	1,1,1,1,7
+	.byte	'addr',0,1,36,34
+	.word	251
+	.byte	7
+	.byte	'pDstData',0,1,36,46
+	.word	272
+	.byte	7
+	.byte	'count',0,1,36,61
+	.word	234
+	.byte	0
+.L173:
+	.byte	5
+	.byte	'unsigned short int',0,2,7,9,2,94,2,1,10
+	.byte	'TestFailed',0,1
+	.word	234
+	.byte	1,7,2,35,0,10
+	.byte	'TestFailedThisMonitoringCycle',0,1
+	.word	234
+	.byte	1,6,2,35,0,10
+	.byte	'PendingDTC',0,1
+	.word	234
+	.byte	1,5,2,35,0,10
+	.byte	'ConfirmedDTC',0,1
+	.word	234
+	.byte	1,4,2,35,0,10
+	.byte	'TestNotCompleteSinceLastClear',0,1
+	.word	234
+	.byte	1,3,2,35,0,10
+	.byte	'TestFailedSinceLastClear',0,1
+	.word	234
+	.byte	1,2,2,35,0,10
+	.byte	'TestNotCompleteThisMonitoringCycle',0,1
+	.word	234
+	.byte	1,1,2,35,0,10
+	.byte	'WarningIndicatorRequested',0,1
+	.word	234
+	.byte	1,0,2,35,0,0
+.L191:
+	.byte	11,2,91,9,1,12
+	.byte	'byteAll',0
+	.word	234
+	.byte	1,2,35,0,12
+	.byte	'bit',0
+	.word	376
+	.byte	1,2,35,0,0,9,2,60,2,1,10
+	.byte	'TestFailed',0,1
+	.word	234
+	.byte	1,7,2,35,0,10
+	.byte	'TestFailedThisMonitoringCycle',0,1
+	.word	234
+	.byte	1,6,2,35,0,10
+	.byte	'PendingDTC',0,1
+	.word	234
+	.byte	1,5,2,35,0,10
+	.byte	'ConfirmedDTC',0,1
+	.word	234
+	.byte	1,4,2,35,0,10
+	.byte	'TestNotCompleteSinceLastClear',0,1
+	.word	234
+	.byte	1,3,2,35,0,10
+	.byte	'TestFailedSinceLastClear',0,1
+	.word	234
+	.byte	1,2,2,35,0,10
+	.byte	'TestNotCompleteThisMonitoringCycle',0,1
+	.word	234
+	.byte	1,1,2,35,0,10
+	.byte	'WarningIndicatorRequested',0,1
+	.word	234
+	.byte	1,0,2,35,0,0
+.L201:
+	.byte	11,2,57,9,1,12
+	.byte	'DTCStatusByte',0
+	.word	234
+	.byte	1,2,35,0,12
+	.byte	'DTCbit',0
+	.word	687
+	.byte	1,2,35,0,0
+.L208:
+	.byte	13,32
+	.word	234
+	.byte	14,31,0
+.L235:
+	.byte	15,2,26,9,1,16
+	.byte	'TEST_PASSED',0,0,16
+	.byte	'TEST_NORESULT',0,1,16
+	.byte	'TEST_FAILED',0,2,0,15,3,41,9,4,16
+	.byte	'P150019',0,153,128,212,0,16
+	.byte	'P150101',0,129,130,212,0,16
+	.byte	'P150201',0,129,132,212,0,16
+	.byte	'P150417',0,151,136,212,0,0,9,2,127,9,4,12
+	.byte	'base',0
+	.word	354
+	.byte	2,2,35,0,12
+	.byte	'current',0
+	.word	354
+	.byte	2,2,35,2,0,5
+	.byte	'short int',0,2,5,17
+	.word	1016
+	.byte	1,1,3
+	.word	1174
+	.byte	18
+	.byte	'DTCTestFunciton',0,2,32,25
+	.word	1181
+	.byte	9,2,134,1,9,24,12
+	.byte	'dtc_code',0
+	.word	1066
+	.byte	4,2,35,0,12
+	.byte	'dtc_st',0
+	.word	651
+	.byte	1,2,35,4,12
+	.byte	'dtcSnapData',0
+	.word	1124
+	.byte	4,2,35,6,12
+	.byte	'fec_cnt',0
+	.word	234
+	.byte	1,2,35,10,12
+	.byte	'fdt_cnt',0
+	.word	1161
+	.byte	2,2,35,12,12
+	.byte	'agn_cnt',0
+	.word	234
+	.byte	1,2,35,14,12
+	.byte	'testFunHandler',0
+	.word	1186
+	.byte	4,2,35,16,12
+	.byte	'test_period',0
+	.word	251
+	.byte	4,2,35,20,0
+.L237:
+	.byte	3
+	.word	1210
+	.byte	3
+	.word	1174
+	.byte	19
+	.byte	'__INDIRECT__',0,4,1,1,1,1,1,20,1,3
+	.word	1398
+	.byte	18
+	.byte	'__codeptr',0,4,1,1
+	.word	1400
+	.byte	18
+	.byte	'uint8',0,5,105,29
+	.word	234
+	.byte	18
+	.byte	'uint16',0,5,109,29
+	.word	354
+	.byte	18
+	.byte	'uint32',0,5,113,29
+	.word	251
+	.byte	18
+	.byte	'sint16',0,5,126,29
+	.word	1161
+	.byte	18
+	.byte	'dtc_did_name',0,3,47,2
+	.word	1066
+	.byte	13,8
+	.word	234
+	.byte	14,7,0,9,1,15,9,12,12
+	.byte	'id',0
+	.word	354
+	.byte	2,2,35,0,12
+	.byte	'data',0
+	.word	1503
+	.byte	8,2,35,2,0,18
+	.byte	'QueueMsgObject',0,1,19,2
+	.word	1512
+	.byte	18
+	.byte	'DTCTestResult',0,2,30,2
+	.word	1016
+	.byte	18
+	.byte	'DTCStatusType',0,2,71,3
+	.word	962
+	.byte	18
+	.byte	'dtc_status_t',0,2,105,3
+	.word	651
+	.byte	9,2,116,9,4,12
+	.byte	'record_did',0
+	.word	354
+	.byte	2,2,35,0,12
+	.byte	'record_data',0
+	.word	354
+	.byte	2,2,35,2,0,18
+	.byte	'snap_data_t',0,2,120,2
+	.word	1632
+	.byte	18
+	.byte	'SnapDataTypedef',0,2,132,1,2
+	.word	1124
+	.byte	18
+	.byte	'dtc_data_table',0,2,145,1,2
+	.word	1210
+.L246:
+	.byte	13,32
+	.word	1632
+	.byte	14,7,0
+.L247:
+	.byte	13,192,1
+	.word	1210
+	.byte	14,7,0,0
+	.sdecl	'.debug_abbrev',debug
+	.sect	'.debug_abbrev'
+.L85:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,16,6,0,0,2,59,0,3,8,0,0,3,15,0,73,19,0,0,4,38,0,73,19,0,0,5,36,0
+	.byte	3,8,11,15,62,15,0,0,6,46,1,3,8,58,15,59,15,57,15,54,15,39,12,63,12,60,12,0,0,7,5,0,3,8,58,15,59,15,57
+	.byte	15,73,19,0,0,8,46,1,3,8,58,15,59,15,57,15,73,19,54,15,39,12,63,12,60,12,0,0,9,19,1,58,15,59,15,57,15,11
+	.byte	15,0,0,10,13,0,3,8,11,15,73,19,13,15,12,15,56,9,0,0,11,23,1,58,15,59,15,57,15,11,15,0,0,12,13,0,3,8,73
+	.byte	19,11,15,56,9,0,0,13,1,1,11,15,73,19,0,0,14,33,0,47,15,0,0,15,4,1,58,15,59,15,57,15,11,15,0,0,16,40,0
+	.byte	3,8,28,13,0,0,17,21,0,73,19,54,15,39,12,0,0,18,22,0,3,8,58,15,59,15,57,15,73,19,0,0,19,46,0,3,8,58,15
+	.byte	59,15,57,15,54,15,63,12,60,12,0,0,20,21,0,54,15,0,0,0
+	.sdecl	'.debug_line',debug
+	.sect	'.debug_line'
+.L86:
+	.word	.L282-.L281
+.L281:
+	.half	3
+	.word	.L284-.L283
+.L283:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\AppSw\\Tricore\\App_UDS',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\iLLD_1_0_1_11_0\\Src\\BaseSw\\iLLD\\TC23A\\Tricore\\Cpu\\Std',0
+	.byte	0
+	.byte	'tool_class.h',0,1,0,0
+	.byte	'uds_dtc.h',0,1,0,0
+	.byte	'uds_cfg.h',0,1,0,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0
+	.byte	'Platform_Types.h',0,2,0,0,0
+.L284:
+.L282:
+	.sdecl	'.debug_info',debug,cluster('getDTCCountByStatusMask')
+	.sect	'.debug_info'
+.L87:
+	.word	284
+	.half	3
+	.word	.L88
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L90,.L89
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'getDTCCountByStatusMask',0,1,63,8
+	.word	.L173
+	.byte	1,1,1
+	.word	.L60,.L174,.L59
+	.byte	4
+	.byte	'status_mask',0,1,63,38
+	.word	.L175,.L176
+	.byte	5
+	.word	.L60,.L174
+	.byte	6
+	.byte	'dtc_count',0,1,65,9
+	.word	.L173,.L177
+	.byte	6
+	.byte	'record_count',0,1,66,8
+	.word	.L175,.L178
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getDTCCountByStatusMask')
+	.sect	'.debug_abbrev'
+.L88:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getDTCCountByStatusMask')
+	.sect	'.debug_line'
+.L89:
+	.word	.L286-.L285
+.L285:
+	.half	3
+	.word	.L288-.L287
+.L287:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L288:
+	.byte	5,19,7,0,5,2
+	.word	.L60
+	.byte	3,192,0,1,5,6,3,4,1,5,36,9
+	.half	.L7-.L60
+	.byte	1,5,3,9
+	.half	.L289-.L7
+	.byte	1,5,44,7,9
+	.half	.L290-.L289
+	.byte	3,4,1,5,53,9
+	.half	.L291-.L290
+	.byte	1,5,13,9
+	.half	.L292-.L291
+	.byte	3,2,1,5,102,9
+	.half	.L8-.L292
+	.byte	3,120,1,5,88,1,5,1,7,9
+	.half	.L293-.L8
+	.byte	3,12,1,7,9
+	.half	.L91-.L293
+	.byte	0,1,1
+.L286:
+	.sdecl	'.debug_ranges',debug,cluster('getDTCCountByStatusMask')
+	.sect	'.debug_ranges'
+.L90:
+	.word	-1,.L60,0,.L91-.L60,0,0
+	.sdecl	'.debug_info',debug,cluster('getDTCByStatusMask')
+	.sect	'.debug_info'
+.L92:
+	.word	297
+	.half	3
+	.word	.L93
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L95,.L94
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'getDTCByStatusMask',0,1,81,8
+	.word	.L173
+	.byte	1,1,1
+	.word	.L62,.L179,.L61
+	.byte	4
+	.byte	'p_dtc',0,1,81,34
+	.word	.L180,.L181
+	.byte	4
+	.byte	'status_mask',0,1,81,47
+	.word	.L175,.L182
+	.byte	5
+	.word	.L62,.L179
+	.byte	6
+	.byte	'dtc_count',0,1,83,12
+	.word	.L173,.L183
+	.byte	6
+	.byte	'record_count',0,1,84,11
+	.word	.L175,.L184
+	.byte	0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getDTCByStatusMask')
+	.sect	'.debug_abbrev'
+.L93:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getDTCByStatusMask')
+	.sect	'.debug_line'
+.L94:
+	.word	.L295-.L294
+.L294:
+	.half	3
+	.word	.L297-.L296
+.L296:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L297:
+	.byte	5,22,7,0,5,2
+	.word	.L62
+	.byte	3,210,0,1,5,9,3,5,1,5,39,9
+	.half	.L10-.L62
+	.byte	1,5,6,9
+	.half	.L298-.L10
+	.byte	1,5,47,7,9
+	.half	.L299-.L298
+	.byte	3,4,1,5,56,9
+	.half	.L300-.L299
+	.byte	1,5,6,9
+	.half	.L301-.L300
+	.byte	1,5,24,7,9
+	.half	.L302-.L301
+	.byte	3,2,1,5,22,1,5,24,9
+	.half	.L303-.L302
+	.byte	3,1,1,5,22,1,9
+	.half	.L304-.L303
+	.byte	3,1,1,9
+	.half	.L305-.L304
+	.byte	3,3,1,5,61,9
+	.half	.L250-.L305
+	.byte	3,127,1,5,22,9
+	.half	.L306-.L250
+	.byte	3,1,1,3,127,1,5,105,9
+	.half	.L11-.L306
+	.byte	3,116,1,5,91,1,5,1,7,9
+	.half	.L307-.L11
+	.byte	3,17,1,7,9
+	.half	.L96-.L307
+	.byte	0,1,1
+.L295:
+	.sdecl	'.debug_ranges',debug,cluster('getDTCByStatusMask')
+	.sect	'.debug_ranges'
+.L95:
+	.word	-1,.L62,0,.L96-.L62,0,0
+	.sdecl	'.debug_info',debug,cluster('getDTCSupportedDtc')
+	.sect	'.debug_info'
+.L97:
+	.word	299
+	.half	3
+	.word	.L98
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L100,.L99
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'getDTCSupportedDtc',0,1,105,8
+	.word	.L173
+	.byte	1,1,1
+	.word	.L64,.L185,.L63
+	.byte	4
+	.byte	'p_dtc',0,1,105,34
+	.word	.L180,.L186
+	.byte	5
+	.word	.L64,.L185
+	.byte	6
+	.byte	'record_count',0,1,107,11
+	.word	.L175,.L187
+	.byte	6
+	.byte	'dtc_count',0,1,108,12
+	.word	.L173,.L188
+	.byte	5
+	.word	.L14,.L15
+	.byte	6
+	.byte	'did',0,1,111,13
+	.word	.L189,.L190
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getDTCSupportedDtc')
+	.sect	'.debug_abbrev'
+.L98:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getDTCSupportedDtc')
+	.sect	'.debug_line'
+.L99:
+	.word	.L309-.L308
+.L308:
+	.half	3
+	.word	.L311-.L310
+.L310:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L311:
+	.byte	5,22,7,0,5,2
+	.word	.L64
+	.byte	3,235,0,1,5,19,3,3,1,5,49,9
+	.half	.L14-.L64
+	.byte	1,5,6,9
+	.half	.L252-.L14
+	.byte	3,1,1,5,18,7,9
+	.half	.L312-.L252
+	.byte	3,2,1,5,16,1,5,15,9
+	.half	.L313-.L312
+	.byte	3,1,1,5,13,1,9
+	.half	.L314-.L313
+	.byte	3,1,1,9
+	.half	.L315-.L314
+	.byte	3,2,1,5,52,9
+	.half	.L251-.L315
+	.byte	3,127,1,5,13,9
+	.half	.L253-.L251
+	.byte	3,1,1,3,127,1,5,71,9
+	.half	.L15-.L253
+	.byte	3,120,1,5,57,1,5,1,7,9
+	.half	.L316-.L15
+	.byte	3,14,1,7,9
+	.half	.L101-.L316
+	.byte	0,1,1
+.L309:
+	.sdecl	'.debug_ranges',debug,cluster('getDTCSupportedDtc')
+	.sect	'.debug_ranges'
+.L100:
+	.word	-1,.L64,0,.L101-.L64,0,0
+	.sdecl	'.debug_info',debug,cluster('getStatusByDtcCode')
+	.sect	'.debug_info'
+.L102:
+	.word	263
+	.half	3
+	.word	.L103
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L105,.L104
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'getStatusByDtcCode',0,1,39,14
+	.word	.L191
+	.byte	1,1,1
+	.word	.L54,.L192,.L53
+	.byte	4
+	.byte	'dtc',0,1,39,40
+	.word	.L189,.L193
+	.byte	5
+	.word	.L54,.L192
+	.byte	6
+	.byte	'status',0,1,41,15
+	.word	.L191,.L194
+	.byte	7
+	.word	.L195
+	.byte	6
+	.byte	'i',0,1,42,13
+	.word	.L173,.L199
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getStatusByDtcCode')
+	.sect	'.debug_abbrev'
+.L103:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,7,11,1,85,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getStatusByDtcCode')
+	.sect	'.debug_line'
+.L104:
+	.word	.L318-.L317
+.L317:
+	.half	3
+	.word	.L320-.L319
+.L319:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L320:
+	.byte	5,24,7,0,5,2
+	.word	.L54
+	.byte	3,40,1,5,6,9
+	.half	.L196-.L54
+	.byte	3,3,1,5,25,9
+	.half	.L2-.L196
+	.byte	1,5,3,9
+	.half	.L321-.L2
+	.byte	1,5,30,7,9
+	.half	.L322-.L321
+	.byte	3,2,1,5,1,9
+	.half	.L197-.L322
+	.byte	3,5,1,5,76,7,9
+	.half	.L3-.L197
+	.byte	3,119,1,5,73,1,5,1,7,9
+	.half	.L198-.L3
+	.byte	3,9,1,7,9
+	.half	.L106-.L198
+	.byte	0,1,1
+.L318:
+	.sdecl	'.debug_ranges',debug,cluster('getStatusByDtcCode')
+	.sect	'.debug_ranges'
+.L105:
+	.word	-1,.L54,0,.L106-.L54,0,0
+.L195:
+	.word	-1,.L54,.L196-.L54,.L197-.L54,.L3-.L54,.L198-.L54,-1,.L56,0,.L141-.L56,0,0
+	.sdecl	'.debug_info',debug,cluster('IsFaultConfirmed')
+	.sect	'.debug_info'
+.L107:
+	.word	224
+	.half	3
+	.word	.L108
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L110,.L109
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'IsFaultConfirmed',0,1,53,7
+	.word	.L175
+	.byte	1,1,1
+	.word	.L58,.L200,.L57
+	.byte	4
+	.byte	'status',0,1,53,38
+	.word	.L201,.L202
+	.byte	5
+	.word	.L58,.L200
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('IsFaultConfirmed')
+	.sect	'.debug_abbrev'
+.L108:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('IsFaultConfirmed')
+	.sect	'.debug_line'
+.L109:
+	.word	.L324-.L323
+.L323:
+	.half	3
+	.word	.L326-.L325
+.L325:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L326:
+	.byte	5,18,7,0,5,2
+	.word	.L58
+	.byte	3,54,1,5,2,9
+	.half	.L327-.L58
+	.byte	1,5,1,3,6,1,7,9
+	.half	.L111-.L327
+	.byte	0,1,1
+.L324:
+	.sdecl	'.debug_ranges',debug,cluster('IsFaultConfirmed')
+	.sect	'.debug_ranges'
+.L110:
+	.word	-1,.L58,0,.L111-.L58,0,0
+	.sdecl	'.debug_info',debug,cluster('getDTCSanpData')
+	.sect	'.debug_info'
+.L112:
+	.word	554
+	.half	3
+	.word	.L113
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L115,.L114
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'getDTCSanpData',0,1,125,7
+	.word	.L175
+	.byte	1,1,1
+	.word	.L66,.L203,.L65
+	.byte	4
+	.byte	'dtc_code',0,1,125,29
+	.word	.L189,.L204
+	.byte	4
+	.byte	'record_idx',0,1,125,44
+	.word	.L175,.L205
+	.byte	4
+	.byte	'p_data',0,1,125,62
+	.word	.L180,.L206
+	.byte	4
+	.byte	'p_snap_len',0,1,125,76
+	.word	.L180,.L207
+	.byte	5
+	.word	.L66,.L203
+	.byte	5
+	.word	.L17,.L203
+	.byte	6
+	.byte	'dataBuffer',0,1,132,1,8
+	.word	.L208,.L209
+	.byte	5
+	.word	.L210,.L26
+	.byte	6
+	.byte	'i',0,1,133,1,10
+	.word	.L211,.L212
+	.byte	5
+	.word	.L213,.L23
+	.byte	5
+	.word	.L214,.L215
+	.byte	6
+	.byte	'j',0,1,155,1,14
+	.word	.L211,.L216
+	.byte	5
+	.word	.L25,.L217
+	.byte	6
+	.byte	'record_did',0,1,157,1,14
+	.word	.L173,.L218
+	.byte	6
+	.byte	'record_data',0,1,158,1,14
+	.word	.L173,.L219
+	.byte	0,0,0,5
+	.word	.L23,.L220
+	.byte	6
+	.byte	'j',0,1,180,1,13
+	.word	.L211,.L221
+	.byte	7
+	.word	.L222
+	.byte	5
+	.word	.L224,.L223
+	.byte	6
+	.byte	'j',0,1,196,1,15
+	.word	.L211,.L225
+	.byte	7
+	.word	.L226
+	.byte	6
+	.byte	'record_did',0,1,198,1,15
+	.word	.L173,.L228
+	.byte	6
+	.byte	'record_data',0,1,199,1,15
+	.word	.L173,.L229
+	.byte	0,0,0,0,0,0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('getDTCSanpData')
+	.sect	'.debug_abbrev'
+.L113:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6
+	.byte	52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,7,11,1,85,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('getDTCSanpData')
+	.sect	'.debug_line'
+.L114:
+	.word	.L329-.L328
+.L328:
+	.half	3
+	.word	.L331-.L330
+.L330:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L331:
+	.byte	5,7,7,0,5,2
+	.word	.L66
+	.byte	3,252,0,1,5,20,9
+	.half	.L258-.L66
+	.byte	3,2,1,5,7,3,126,1,5,5,9
+	.half	.L254-.L258
+	.byte	3,2,1,5,41,7,9
+	.half	.L332-.L254
+	.byte	1,7,9
+	.half	.L17-.L332
+	.byte	3,5,1,5,39,9
+	.half	.L333-.L17
+	.byte	1,5,12,9
+	.half	.L210-.L333
+	.byte	3,1,1,5,70,1,5,22,9
+	.half	.L21-.L210
+	.byte	3,2,1,5,6,1,5,22,9
+	.half	.L334-.L21
+	.byte	1,5,25,9
+	.half	.L335-.L334
+	.byte	1,5,3,9
+	.half	.L336-.L335
+	.byte	1,5,21,7,9
+	.half	.L337-.L336
+	.byte	3,2,1,5,4,9
+	.half	.L338-.L337
+	.byte	1,5,61,7,9
+	.half	.L213-.L338
+	.byte	3,3,1,5,53,1,5,47,9
+	.half	.L257-.L213
+	.byte	3,2,1,5,36,1,5,59,9
+	.half	.L256-.L257
+	.byte	3,126,1,5,47,9
+	.half	.L339-.L256
+	.byte	3,2,1,5,5,9
+	.half	.L255-.L339
+	.byte	1,5,16,7,9
+	.half	.L340-.L255
+	.byte	3,3,1,5,28,9
+	.half	.L341-.L340
+	.byte	1,5,35,9
+	.half	.L342-.L341
+	.byte	1,5,16,9
+	.half	.L343-.L342
+	.byte	3,4,1,5,13,9
+	.half	.L344-.L343
+	.byte	1,5,8,9
+	.half	.L261-.L344
+	.byte	3,1,1,5,18,9
+	.half	.L259-.L261
+	.byte	3,2,1,5,16,1,5,8,9
+	.half	.L260-.L259
+	.byte	3,1,1,5,43,9
+	.half	.L214-.L260
+	.byte	3,2,1,5,71,9
+	.half	.L25-.L214
+	.byte	3,2,1,5,47,9
+	.half	.L345-.L25
+	.byte	1,5,17,9
+	.half	.L267-.L345
+	.byte	3,3,1,5,9,9
+	.half	.L346-.L267
+	.byte	3,1,1,5,20,9
+	.half	.L347-.L346
+	.byte	1,5,17,9
+	.half	.L348-.L347
+	.byte	3,1,1,5,9,9
+	.half	.L349-.L348
+	.byte	3,1,1,5,17,9
+	.half	.L268-.L349
+	.byte	3,2,1,5,9,9
+	.half	.L350-.L268
+	.byte	3,1,1,5,17,9
+	.half	.L351-.L350
+	.byte	3,1,1,5,9,9
+	.half	.L352-.L351
+	.byte	3,1,1,5,46,9
+	.half	.L217-.L352
+	.byte	3,115,1,5,43,1,5,5,7,9
+	.half	.L215-.L217
+	.byte	3,21,1,5,15,9
+	.half	.L23-.L215
+	.byte	3,4,1,5,43,1,5,62,9
+	.half	.L28-.L23
+	.byte	3,3,1,5,54,1,5,48,9
+	.half	.L353-.L28
+	.byte	3,1,1,5,37,1,5,60,9
+	.half	.L354-.L353
+	.byte	3,127,1,5,48,9
+	.half	.L355-.L354
+	.byte	3,1,1,5,6,9
+	.half	.L356-.L355
+	.byte	1,5,17,7,9
+	.half	.L357-.L356
+	.byte	3,3,1,5,29,9
+	.half	.L358-.L357
+	.byte	1,5,36,9
+	.half	.L270-.L358
+	.byte	1,5,17,9
+	.half	.L271-.L270
+	.byte	3,3,1,5,9,9
+	.half	.L359-.L271
+	.byte	3,1,1,5,19,9
+	.half	.L360-.L359
+	.byte	3,2,1,5,17,1,5,9,9
+	.half	.L272-.L360
+	.byte	3,1,1,5,44,9
+	.half	.L224-.L272
+	.byte	3,2,1,5,72,9
+	.half	.L30-.L224
+	.byte	3,2,1,5,48,9
+	.half	.L361-.L30
+	.byte	1,5,18,9
+	.half	.L273-.L361
+	.byte	3,3,1,5,10,9
+	.half	.L274-.L273
+	.byte	3,1,1,5,21,9
+	.half	.L362-.L274
+	.byte	1,5,18,9
+	.half	.L363-.L362
+	.byte	3,1,1,5,10,9
+	.half	.L364-.L363
+	.byte	3,1,1,5,18,9
+	.half	.L275-.L364
+	.byte	3,2,1,5,10,9
+	.half	.L365-.L275
+	.byte	3,1,1,5,18,9
+	.half	.L366-.L365
+	.byte	3,1,1,5,10,9
+	.half	.L367-.L366
+	.byte	3,1,1,5,47,9
+	.half	.L227-.L367
+	.byte	3,115,1,5,44,1,5,46,7,9
+	.half	.L223-.L227
+	.byte	3,112,1,5,44,3,16,1,5,14,9
+	.half	.L18-.L223
+	.byte	3,19,1,5,1,3,9,1,5,43,7,9
+	.half	.L27-.L18
+	.byte	3,84,1,5,5,7,9
+	.half	.L220-.L27
+	.byte	3,38,1,5,73,9
+	.half	.L22-.L220
+	.byte	3,171,127,1,5,70,9
+	.half	.L20-.L22
+	.byte	1,5,9,7,9
+	.half	.L26-.L20
+	.byte	3,218,0,1,5,1,3,1,1,7,9
+	.half	.L116-.L26
+	.byte	0,1,1
+.L329:
+	.sdecl	'.debug_ranges',debug,cluster('getDTCSanpData')
+	.sect	'.debug_ranges'
+.L115:
+	.word	-1,.L66,0,.L116-.L66,0,0
+.L222:
+	.word	-1,.L66,.L28-.L66,.L223-.L66,.L18-.L66,.L27-.L66,-1,.L72,0,.L156-.L72,-1,.L74,0,.L151-.L74,0,0
+.L226:
+	.word	-1,.L66,.L30-.L66,.L227-.L66,-1,.L68,0,.L166-.L68,-1,.L70,0,.L161-.L70,-1,.L76,0,.L146-.L76,0,0
+	.sdecl	'.debug_info',debug,cluster('clearDTCByGroup')
+	.sect	'.debug_info'
+.L117:
+	.word	246
+	.half	3
+	.word	.L118
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L120,.L119
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'clearDTCByGroup',0,1,226,1,6,1,1,1
+	.word	.L78,.L230,.L77
+	.byte	4
+	.byte	'group',0,1,226,1,29
+	.word	.L189,.L231
+	.byte	5
+	.word	.L78,.L230
+	.byte	5
+	.word	.L78,.L232
+	.byte	6
+	.byte	'i',0,1,228,1,14
+	.word	.L173,.L233
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('clearDTCByGroup')
+	.sect	'.debug_abbrev'
+.L118:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,1,17,1,18,1,0,0,6,52,0,3
+	.byte	8,58,15,59,15,57,15,73,16,2,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('clearDTCByGroup')
+	.sect	'.debug_line'
+.L119:
+	.word	.L369-.L368
+.L368:
+	.half	3
+	.word	.L371-.L370
+.L370:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L371:
+	.byte	5,7,7,0,5,2
+	.word	.L78
+	.byte	3,229,1,1,5,26,9
+	.half	.L35-.L78
+	.byte	1,5,36,9
+	.half	.L372-.L35
+	.byte	1,5,3,9
+	.half	.L373-.L372
+	.byte	1,5,70,7,9
+	.half	.L374-.L373
+	.byte	3,5,1,5,44,9
+	.half	.L36-.L374
+	.byte	3,121,1,5,41,1,5,1,7,9
+	.half	.L232-.L36
+	.byte	3,10,1,7,9
+	.half	.L121-.L232
+	.byte	0,1,1
+.L369:
+	.sdecl	'.debug_ranges',debug,cluster('clearDTCByGroup')
+	.sect	'.debug_ranges'
+.L120:
+	.word	-1,.L78,0,.L121-.L78,0,0
+	.sdecl	'.debug_info',debug,cluster('dtcTestMainProc')
+	.sect	'.debug_info'
+.L122:
+	.word	290
+	.half	3
+	.word	.L123
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L125,.L124
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'dtcTestMainProc',0,1,247,1,6,1,1,1
+	.word	.L82,.L234,.L81
+	.byte	4
+	.word	.L82,.L234
+	.byte	5
+	.byte	'currentResult',0,1,249,1,16
+	.word	.L235,.L236
+	.byte	5
+	.byte	'currentDTCObj',0,1,250,1,18
+	.word	.L237,.L238
+	.byte	4
+	.word	.L82,.L239
+	.byte	5
+	.byte	'i',0,1,251,1,10
+	.word	.L211,.L240
+	.byte	6
+	.word	.L241,.L39
+	.byte	0,0,0,0
+	.sdecl	'.debug_abbrev',debug,cluster('dtcTestMainProc')
+	.sect	'.debug_abbrev'
+.L123:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,11,1,17,1,18,1,0,0,5,52,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,6,11,0
+	.byte	17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('dtcTestMainProc')
+	.sect	'.debug_line'
+.L124:
+	.word	.L376-.L375
+.L375:
+	.half	3
+	.word	.L378-.L377
+.L377:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L378:
+	.byte	5,20,7,0,5,2
+	.word	.L82
+	.byte	3,252,1,1,5,75,9
+	.half	.L379-.L82
+	.byte	3,126,1,5,17,9
+	.half	.L38-.L379
+	.byte	3,2,1,5,19,9
+	.half	.L278-.L38
+	.byte	3,6,1,5,78,9
+	.half	.L380-.L278
+	.byte	3,120,1,5,3,9
+	.half	.L381-.L380
+	.byte	3,8,1,5,49,7,9
+	.half	.L382-.L381
+	.byte	3,2,1,5,7,9
+	.half	.L279-.L382
+	.byte	3,1,1,5,4,9
+	.half	.L383-.L279
+	.byte	1,5,9,7,9
+	.half	.L384-.L383
+	.byte	3,7,1,7,9
+	.half	.L385-.L384
+	.byte	3,12,1,7,9
+	.half	.L386-.L385
+	.byte	1,5,21,9
+	.half	.L41-.L386
+	.byte	3,117,1,5,33,9
+	.half	.L387-.L41
+	.byte	1,5,5,9
+	.half	.L388-.L387
+	.byte	1,5,28,7,9
+	.half	.L389-.L388
+	.byte	3,2,1,5,6,9
+	.half	.L390-.L389
+	.byte	3,1,1,5,21,9
+	.half	.L42-.L390
+	.byte	3,9,1,5,33,9
+	.half	.L391-.L42
+	.byte	1,5,5,9
+	.half	.L392-.L391
+	.byte	1,5,6,7,9
+	.half	.L393-.L392
+	.byte	3,2,1,5,32,7,9
+	.half	.L394-.L393
+	.byte	3,2,1,5,33,1,5,30,9
+	.half	.L47-.L394
+	.byte	3,4,1,5,6,9
+	.half	.L395-.L47
+	.byte	3,3,1,5,20,7,9
+	.half	.L396-.L395
+	.byte	3,2,1,5,46,9
+	.half	.L397-.L396
+	.byte	1,5,44,9
+	.half	.L398-.L397
+	.byte	1,5,84,9
+	.half	.L241-.L398
+	.byte	3,9,1,5,50,9
+	.half	.L399-.L241
+	.byte	1,5,84,9
+	.half	.L400-.L399
+	.byte	1,5,56,9
+	.half	.L401-.L400
+	.byte	1,5,41,9
+	.half	.L280-.L401
+	.byte	3,2,1,5,36,9
+	.half	.L402-.L280
+	.byte	3,1,1,5,7,9
+	.half	.L403-.L402
+	.byte	1,5,45,7,9
+	.half	.L404-.L403
+	.byte	3,2,1,5,43,1,5,75,9
+	.half	.L39-.L404
+	.byte	3,70,1,5,1,7,9
+	.half	.L239-.L39
+	.byte	3,198,0,1,7,9
+	.half	.L126-.L239
+	.byte	0,1,1
+.L376:
+	.sdecl	'.debug_ranges',debug,cluster('dtcTestMainProc')
+	.sect	'.debug_ranges'
+.L125:
+	.word	-1,.L82,0,.L126-.L82,0,0
+	.sdecl	'.debug_info',debug,cluster('dtcSaveSanpData')
+	.sect	'.debug_info'
+.L127:
+	.word	223
+	.half	3
+	.word	.L128
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L130,.L129
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'dtcSaveSanpData',0,1,29,6,1,1,1
+	.word	.L52,.L242,.L51
+	.byte	4
+	.byte	'eepromAddr',0,1,29,29
+	.word	.L173,.L243
+	.byte	5
+	.word	.L52,.L242
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('dtcSaveSanpData')
+	.sect	'.debug_abbrev'
+.L128:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,54,15
+	.byte	39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('dtcSaveSanpData')
+	.sect	'.debug_line'
+.L129:
+	.word	.L406-.L405
+.L405:
+	.half	3
+	.word	.L408-.L407
+.L407:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L408:
+	.byte	5,1,7,0,5,2
+	.word	.L52
+	.byte	3,35,1,7,9
+	.half	.L131-.L52
+	.byte	0,1,1
+.L406:
+	.sdecl	'.debug_ranges',debug,cluster('dtcSaveSanpData')
+	.sect	'.debug_ranges'
+.L130:
+	.word	-1,.L52,0,.L131-.L52,0,0
+	.sdecl	'.debug_info',debug,cluster('isTestPeroidTimeOut')
+	.sect	'.debug_info'
+.L132:
+	.word	227
+	.half	3
+	.word	.L133
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L135,.L134
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'isTestPeroidTimeOut',0,1,240,1,7
+	.word	.L175
+	.byte	1,1,1
+	.word	.L80,.L244,.L79
+	.byte	4
+	.byte	'time',0,1,240,1,34
+	.word	.L189,.L245
+	.byte	5
+	.word	.L80,.L244
+	.byte	0,0
+	.sdecl	'.debug_abbrev',debug,cluster('isTestPeroidTimeOut')
+	.sect	'.debug_abbrev'
+.L133:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,1,3,8,58,15,59,15,57,15,73,16
+	.byte	54,15,39,12,63,12,17,1,18,1,64,6,0,0,4,5,0,3,8,58,15,59,15,57,15,73,16,2,6,0,0,5,11,0,17,1,18,1,0,0,0
+	.sdecl	'.debug_line',debug,cluster('isTestPeroidTimeOut')
+	.sect	'.debug_line'
+.L134:
+	.word	.L410-.L409
+.L409:
+	.half	3
+	.word	.L412-.L411
+.L411:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L412:
+	.byte	5,9,7,0,5,2
+	.word	.L80
+	.byte	3,243,1,1,5,1,3,1,1,7,9
+	.half	.L136-.L80
+	.byte	0,1,1
+.L410:
+	.sdecl	'.debug_ranges',debug,cluster('isTestPeroidTimeOut')
+	.sect	'.debug_ranges'
+.L135:
+	.word	-1,.L80,0,.L136-.L80,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_3')
+	.sect	'.debug_info'
+.L137:
+	.word	183
+	.half	3
+	.word	.L138
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L140,.L139
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'.cocofun_3',0,1,39,14,1
+	.word	.L56,.L141,.L55
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_3')
+	.sect	'.debug_abbrev'
+.L138:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_3')
+	.sect	'.debug_line'
+.L139:
+	.word	.L414-.L413
+.L413:
+	.half	3
+	.word	.L416-.L415
+.L415:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L416:
+	.byte	5,6,7,0,5,2
+	.word	.L56
+	.byte	3,43,1,5,73,9
+	.half	.L417-.L56
+	.byte	3,126,1,9
+	.half	.L141-.L417
+	.byte	0,1,1,5,6,0,5,2
+	.word	.L56
+	.byte	3,196,0,1,5,88,9
+	.half	.L417-.L56
+	.byte	3,126,1,5,73,9
+	.half	.L418-.L417
+	.byte	3,103,1,7,9
+	.half	.L141-.L418
+	.byte	0,1,1,5,9,0,5,2
+	.word	.L56
+	.byte	3,215,0,1,5,91,9
+	.half	.L417-.L56
+	.byte	3,126,1,5,73,9
+	.half	.L418-.L417
+	.byte	3,84,1,7,9
+	.half	.L141-.L418
+	.byte	0,1,1,5,19,0,5,2
+	.word	.L56
+	.byte	3,238,0,1,5,57,9
+	.half	.L417-.L56
+	.byte	3,126,1,5,73,9
+	.half	.L418-.L417
+	.byte	3,189,127,1,7,9
+	.half	.L141-.L418
+	.byte	0,1,1,5,7,0,5,2
+	.word	.L56
+	.byte	3,229,1,1,5,41,9
+	.half	.L417-.L56
+	.byte	3,126,1,5,73,9
+	.half	.L418-.L417
+	.byte	3,198,126,1,7,9
+	.half	.L141-.L418
+	.byte	0,1,1
+.L414:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_3')
+	.sect	'.debug_ranges'
+.L140:
+	.word	-1,.L56,0,.L141-.L56,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_4')
+	.sect	'.debug_info'
+.L142:
+	.word	183
+	.half	3
+	.word	.L143
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L145,.L144
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'.cocofun_4',0,1,125,7,1
+	.word	.L76,.L146,.L75
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_4')
+	.sect	'.debug_abbrev'
+.L143:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_4')
+	.sect	'.debug_line'
+.L144:
+	.word	.L420-.L419
+.L419:
+	.half	3
+	.word	.L422-.L421
+.L421:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L422:
+	.byte	5,48,7,0,5,2
+	.word	.L76
+	.byte	3,197,1,1,5,72,9
+	.half	.L423-.L76
+	.byte	1,5,54,9
+	.half	.L424-.L423
+	.byte	1,5,49,3,1,1,5,60,9
+	.half	.L265-.L424
+	.byte	3,127,1,5,55,9
+	.half	.L425-.L265
+	.byte	3,1,1,5,73,1,5,40,9
+	.half	.L426-.L425
+	.byte	3,2,1,5,61,9
+	.half	.L266-.L426
+	.byte	3,126,1,5,50,9
+	.half	.L427-.L266
+	.byte	3,2,1,9
+	.half	.L146-.L427
+	.byte	0,1,1,5,47,0,5,2
+	.word	.L76
+	.byte	3,156,1,1,5,71,9
+	.half	.L423-.L76
+	.byte	1,5,53,9
+	.half	.L424-.L423
+	.byte	1,5,48,3,1,1,5,59,9
+	.half	.L265-.L424
+	.byte	3,127,1,5,54,9
+	.half	.L425-.L265
+	.byte	3,1,1,5,72,1,5,39,9
+	.half	.L426-.L425
+	.byte	3,2,1,5,60,9
+	.half	.L266-.L426
+	.byte	3,126,1,5,49,9
+	.half	.L427-.L266
+	.byte	3,2,1,5,50,3,41,1,7,9
+	.half	.L146-.L427
+	.byte	0,1,1
+.L420:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_4')
+	.sect	'.debug_ranges'
+.L145:
+	.word	-1,.L76,0,.L146-.L76,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_5')
+	.sect	'.debug_info'
+.L147:
+	.word	183
+	.half	3
+	.word	.L148
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L150,.L149
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'.cocofun_5',0,1,125,7,1
+	.word	.L74,.L151,.L73
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_5')
+	.sect	'.debug_abbrev'
+.L148:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_5')
+	.sect	'.debug_line'
+.L149:
+	.word	.L429-.L428
+.L428:
+	.half	3
+	.word	.L431-.L430
+.L430:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L431:
+	.byte	5,29,7,0,5,2
+	.word	.L74
+	.byte	3,186,1,1,5,36,9
+	.half	.L432-.L74
+	.byte	1,9
+	.half	.L151-.L432
+	.byte	0,1,1,5,28,0,5,2
+	.word	.L74
+	.byte	3,144,1,1,5,35,9
+	.half	.L432-.L74
+	.byte	1,5,36,3,42,1,7,9
+	.half	.L151-.L432
+	.byte	0,1,1
+.L429:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_5')
+	.sect	'.debug_ranges'
+.L150:
+	.word	-1,.L74,0,.L151-.L74,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_6')
+	.sect	'.debug_info'
+.L152:
+	.word	183
+	.half	3
+	.word	.L153
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L155,.L154
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'.cocofun_6',0,1,125,7,1
+	.word	.L72,.L156,.L71
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_6')
+	.sect	'.debug_abbrev'
+.L153:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_6')
+	.sect	'.debug_line'
+.L154:
+	.word	.L434-.L433
+.L433:
+	.half	3
+	.word	.L436-.L435
+.L435:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L436:
+	.byte	5,9,7,0,5,2
+	.word	.L72
+	.byte	3,193,1,1,5,17,9
+	.half	.L263-.L72
+	.byte	3,2,1,5,55,9
+	.half	.L264-.L263
+	.byte	3,119,1,9
+	.half	.L156-.L264
+	.byte	0,1,1,5,9,0,5,2
+	.word	.L72
+	.byte	3,193,1,1,5,16,9
+	.half	.L263-.L72
+	.byte	3,89,1,5,54,9
+	.half	.L264-.L263
+	.byte	3,118,1,5,55,3,42,1,7,9
+	.half	.L156-.L264
+	.byte	0,1,1
+.L434:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_6')
+	.sect	'.debug_ranges'
+.L155:
+	.word	-1,.L72,0,.L156-.L72,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_7')
+	.sect	'.debug_info'
+.L157:
+	.word	183
+	.half	3
+	.word	.L158
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L160,.L159
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'.cocofun_7',0,1,125,7,1
+	.word	.L70,.L161,.L69
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_7')
+	.sect	'.debug_abbrev'
+.L158:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_7')
+	.sect	'.debug_line'
+.L159:
+	.word	.L438-.L437
+.L437:
+	.half	3
+	.word	.L440-.L439
+.L439:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L440:
+	.byte	5,41,7,0,5,2
+	.word	.L70
+	.byte	3,205,1,1,5,10,3,126,1,5,51,9
+	.half	.L269-.L70
+	.byte	3,2,1,5,21,9
+	.half	.L441-.L269
+	.byte	3,126,1,5,51,9
+	.half	.L276-.L441
+	.byte	3,2,1,7,9
+	.half	.L161-.L276
+	.byte	0,1,1,5,40,0,5,2
+	.word	.L70
+	.byte	3,164,1,1,5,9,3,126,1,5,50,9
+	.half	.L269-.L70
+	.byte	3,2,1,5,20,9
+	.half	.L441-.L269
+	.byte	3,126,1,5,51,9
+	.half	.L276-.L441
+	.byte	3,43,1,7,9
+	.half	.L161-.L276
+	.byte	0,1,1
+.L438:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_7')
+	.sect	'.debug_ranges'
+.L160:
+	.word	-1,.L70,0,.L161-.L70,0,0
+	.sdecl	'.debug_info',debug,cluster('.cocofun_8')
+	.sect	'.debug_info'
+.L162:
+	.word	183
+	.half	3
+	.word	.L163
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1
+	.word	.L165,.L164
+	.byte	2
+	.word	.L83
+	.byte	3
+	.byte	'.cocofun_8',0,1,125,7,1
+	.word	.L68,.L166,.L67
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('.cocofun_8')
+	.sect	'.debug_abbrev'
+.L163:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,85,6,16,6,0,0,2,61,0,24,16,0,0,3,46,0,3,8,58,15,59,15,57,15,54,15
+	.byte	17,1,18,1,64,6,0,0,0
+	.sdecl	'.debug_line',debug,cluster('.cocofun_8')
+	.sect	'.debug_line'
+.L164:
+	.word	.L443-.L442
+.L442:
+	.half	3
+	.word	.L445-.L444
+.L444:
+	.byte	2,1,-4,9,10,0,1,1,1,1,0,0,0,1,0
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0,0,0,0,0
+.L445:
+	.byte	5,10,7,0,5,2
+	.word	.L68
+	.byte	3,206,1,1,5,21,9
+	.half	.L446-.L68
+	.byte	1,9
+	.half	.L166-.L446
+	.byte	0,1,1,5,8,0,5,2
+	.word	.L68
+	.byte	3,149,1,1,5,19,9
+	.half	.L446-.L68
+	.byte	1,5,21,9
+	.half	.L277-.L446
+	.byte	3,57,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1,5,9,0,5,2
+	.word	.L68
+	.byte	3,165,1,1,5,20,9
+	.half	.L446-.L68
+	.byte	1,5,21,9
+	.half	.L277-.L446
+	.byte	3,41,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1,5,9,0,5,2
+	.word	.L68
+	.byte	3,167,1,1,5,20,9
+	.half	.L446-.L68
+	.byte	1,5,21,9
+	.half	.L277-.L446
+	.byte	3,39,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1,5,9,0,5,2
+	.word	.L68
+	.byte	3,190,1,1,5,20,9
+	.half	.L446-.L68
+	.byte	1,5,21,9
+	.half	.L277-.L446
+	.byte	3,16,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1,5,10,0,5,2
+	.word	.L68
+	.byte	3,208,1,1,5,21,9
+	.half	.L446-.L68
+	.byte	1,9
+	.half	.L277-.L446
+	.byte	3,126,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1,5,9,0,5,2
+	.word	.L68
+	.byte	3,193,1,1,5,20,9
+	.half	.L446-.L68
+	.byte	1,5,21,9
+	.half	.L277-.L446
+	.byte	3,13,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1,5,8,0,5,2
+	.word	.L68
+	.byte	3,152,1,1,5,19,9
+	.half	.L446-.L68
+	.byte	1,5,21,9
+	.half	.L277-.L446
+	.byte	3,54,1,7,9
+	.half	.L166-.L277
+	.byte	0,1,1
+.L443:
+	.sdecl	'.debug_ranges',debug,cluster('.cocofun_8')
+	.sect	'.debug_ranges'
+.L165:
+	.word	-1,.L68,0,.L166-.L68,0,0
+	.sdecl	'.debug_info',debug,cluster('isDtcStatuCanUpdate')
+	.sect	'.debug_info'
+.L167:
+	.word	182
+	.half	3
+	.word	.L168
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1,2
+	.word	.L83
+	.byte	3
+	.byte	'isDtcStatuCanUpdate',0,4,25,7
+	.word	.L175
+	.byte	1,5,3
+	.word	isDtcStatuCanUpdate
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('isDtcStatuCanUpdate')
+	.sect	'.debug_abbrev'
+.L168:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('s_data')
+	.sect	'.debug_info'
+.L169:
+	.word	169
+	.half	3
+	.word	.L170
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1,2
+	.word	.L83
+	.byte	3
+	.byte	's_data',0,4,12,13
+	.word	.L246
+	.byte	1,5,3
+	.word	s_data
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('s_data')
+	.sect	'.debug_abbrev'
+.L170:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,63,12,2,9
+	.byte	0,0,0
+	.sdecl	'.debug_info',debug,cluster('dtcDataTableList')
+	.sect	'.debug_info'
+.L171:
+	.word	178
+	.half	3
+	.word	.L172
+	.byte	4,1
+	.byte	'..\\AppSw\\Tricore\\App_UDS\\uds_dtc.c',0
+	.byte	'TASKING VX-toolset for TriCore: C compiler',0
+	.byte	'E:\\workFiles\\IEBS\\IEBSBootloader\\App_DualBank\\Debug\\',0,12,1,2
+	.word	.L83
+	.byte	3
+	.byte	'dtcDataTableList',0,4,16,23
+	.word	.L247
+	.byte	5,3
+	.word	dtcDataTableList
+	.byte	0
+	.sdecl	'.debug_abbrev',debug,cluster('dtcDataTableList')
+	.sect	'.debug_abbrev'
+.L172:
+	.byte	1,17,1,3,8,37,8,27,8,19,15,128,70,12,0,0,2,61,0,24,16,0,0,3,52,0,3,8,58,15,59,15,57,15,73,16,2,9,0,0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_3')
+	.sect	'.debug_loc'
+.L55:
+	.word	-1,.L56,0,.L141-.L56
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_4')
+	.sect	'.debug_loc'
+.L75:
+	.word	-1,.L76,0,.L146-.L76
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_5')
+	.sect	'.debug_loc'
+.L73:
+	.word	-1,.L74,0,.L151-.L74
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_6')
+	.sect	'.debug_loc'
+.L71:
+	.word	-1,.L72,0,.L156-.L72
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_7')
+	.sect	'.debug_loc'
+.L69:
+	.word	-1,.L70,0,.L161-.L70
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('.cocofun_8')
+	.sect	'.debug_loc'
+.L67:
+	.word	-1,.L68,0,.L166-.L68
+	.half	2
+	.byte	138,0
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('IsFaultConfirmed')
+	.sect	'.debug_loc'
+.L57:
+	.word	-1,.L58,0,.L200-.L58
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L202:
+	.word	-1,.L58,0,.L200-.L58
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('clearDTCByGroup')
+	.sect	'.debug_loc'
+.L77:
+	.word	-1,.L78,0,.L230-.L78
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L231:
+	.word	-1,.L78,.L56-.L78,.L141-.L78
+	.half	1
+	.byte	84
+	.word	.L35-.L78,.L230-.L78
+	.half	1
+	.byte	84
+	.word	0,0
+.L233:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('dtcSaveSanpData')
+	.sect	'.debug_loc'
+.L51:
+	.word	-1,.L52,0,.L242-.L52
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L243:
+	.word	-1,.L52,0,.L242-.L52
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('dtcTestMainProc')
+	.sect	'.debug_loc'
+.L238:
+	.word	-1,.L82,.L278-.L82,.L234-.L82
+	.half	1
+	.byte	111
+	.word	0,0
+.L236:
+	.word	-1,.L82,.L279-.L82,.L280-.L82
+	.half	1
+	.byte	82
+	.word	0,0
+.L81:
+	.word	-1,.L82,0,.L234-.L82
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L240:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getDTCByStatusMask')
+	.sect	'.debug_loc'
+.L183:
+	.word	-1,.L62,.L248-.L62,.L141-.L62
+	.half	1
+	.byte	82
+	.word	0,.L250-.L62
+	.half	1
+	.byte	82
+	.word	.L11-.L62,.L179-.L62
+	.half	1
+	.byte	82
+	.word	0,0
+.L61:
+	.word	-1,.L62,0,.L179-.L62
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L181:
+	.word	-1,.L62,.L248-.L62,.L141-.L62
+	.half	1
+	.byte	100
+	.word	0,.L179-.L62
+	.half	1
+	.byte	100
+	.word	0,0
+.L184:
+	.word	0,0
+.L182:
+	.word	-1,.L62,.L248-.L62,.L141-.L62
+	.half	1
+	.byte	84
+	.word	0,.L179-.L62
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getDTCCountByStatusMask')
+	.sect	'.debug_loc'
+.L177:
+	.word	-1,.L60,.L248-.L60,.L141-.L60
+	.half	1
+	.byte	82
+	.word	0,.L249-.L60
+	.half	1
+	.byte	82
+	.word	.L8-.L60,.L174-.L60
+	.half	1
+	.byte	82
+	.word	0,0
+.L59:
+	.word	-1,.L60,0,.L174-.L60
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L178:
+	.word	0,0
+.L176:
+	.word	-1,.L60,.L248-.L60,.L141-.L60
+	.half	1
+	.byte	84
+	.word	0,.L174-.L60
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getDTCSanpData')
+	.sect	'.debug_loc'
+.L209:
+	.word	-1,.L66,.L74-.L66,.L151-.L66
+	.half	2
+	.byte	145,96
+	.word	.L68-.L66,.L166-.L66
+	.half	2
+	.byte	145,96
+	.word	0,.L260-.L66
+	.half	2
+	.byte	145,96
+	.word	.L263-.L66,.L156-.L66
+	.half	2
+	.byte	145,96
+	.word	.L76-.L66,.L146-.L66
+	.half	2
+	.byte	145,96
+	.word	.L70-.L66,.L161-.L66
+	.half	2
+	.byte	145,96
+	.word	.L214-.L66,.L270-.L66
+	.half	2
+	.byte	145,96
+	.word	.L271-.L66,.L272-.L66
+	.half	2
+	.byte	145,96
+	.word	.L30-.L66,.L273-.L66
+	.half	2
+	.byte	145,96
+	.word	.L70-.L66,.L276-.L66
+	.half	2
+	.byte	145,96
+	.word	.L68-.L66,.L277-.L66
+	.half	2
+	.byte	145,96
+	.word	.L274-.L66,.L203-.L66
+	.half	2
+	.byte	145,96
+	.word	0,0
+.L204:
+	.word	-1,.L66,0,.L255-.L66
+	.half	1
+	.byte	84
+	.word	.L23-.L66,.L28-.L66
+	.half	1
+	.byte	84
+	.word	.L22-.L66,.L26-.L66
+	.half	1
+	.byte	84
+	.word	0,0
+.L65:
+	.word	-1,.L66,0,.L254-.L66
+	.half	2
+	.byte	138,0
+	.word	.L254-.L66,.L31-.L66
+	.half	2
+	.byte	138,32
+	.word	.L31-.L66,.L31-.L66
+	.half	2
+	.byte	138,0
+	.word	.L31-.L66,.L203-.L66
+	.half	2
+	.byte	138,32
+	.word	.L203-.L66,.L203-.L66
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L212:
+	.word	-1,.L66,.L21-.L66,.L257-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L23-.L66,.L28-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L22-.L66,.L26-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L216:
+	.word	-1,.L66,.L264-.L66,.L156-.L66
+	.half	1
+	.byte	83
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	83
+	.word	.L70-.L66,.L161-.L66
+	.half	1
+	.byte	83
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	83
+	.word	.L214-.L66,.L23-.L66
+	.half	1
+	.byte	83
+	.word	0,0
+.L221:
+	.word	-1,.L66,.L28-.L66,.L270-.L66
+	.half	1
+	.byte	88
+	.word	.L74-.L66,.L151-.L66
+	.half	1
+	.byte	88
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	88
+	.word	.L271-.L66,.L272-.L66
+	.half	1
+	.byte	88
+	.word	.L263-.L66,.L156-.L66
+	.half	1
+	.byte	88
+	.word	.L30-.L66,.L273-.L66
+	.half	1
+	.byte	88
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	88
+	.word	.L70-.L66,.L276-.L66
+	.half	1
+	.byte	88
+	.word	.L68-.L66,.L277-.L66
+	.half	1
+	.byte	88
+	.word	.L274-.L66,.L18-.L66
+	.half	1
+	.byte	88
+	.word	.L27-.L66,.L22-.L66
+	.half	1
+	.byte	88
+	.word	0,0
+.L225:
+	.word	-1,.L66,.L264-.L66,.L156-.L66
+	.half	1
+	.byte	83
+	.word	.L30-.L66,.L273-.L66
+	.half	1
+	.byte	83
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	83
+	.word	.L70-.L66,.L276-.L66
+	.half	1
+	.byte	83
+	.word	.L68-.L66,.L277-.L66
+	.half	1
+	.byte	83
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	83
+	.word	.L274-.L66,.L18-.L66
+	.half	1
+	.byte	83
+	.word	0,0
+.L206:
+	.word	-1,.L66,0,.L19-.L66
+	.half	1
+	.byte	100
+	.word	.L74-.L66,.L151-.L66
+	.half	1
+	.byte	108
+	.word	.L258-.L66,.L259-.L66
+	.half	1
+	.byte	108
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	98
+	.word	.L261-.L66,.L260-.L66
+	.half	1
+	.byte	98
+	.word	.L263-.L66,.L156-.L66
+	.half	1
+	.byte	98
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	98
+	.word	.L70-.L66,.L161-.L66
+	.half	1
+	.byte	98
+	.word	.L214-.L66,.L23-.L66
+	.half	1
+	.byte	98
+	.word	.L23-.L66,.L270-.L66
+	.half	1
+	.byte	108
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	108
+	.word	.L271-.L66,.L272-.L66
+	.half	1
+	.byte	108
+	.word	.L263-.L66,.L156-.L66
+	.half	1
+	.byte	108
+	.word	.L30-.L66,.L273-.L66
+	.half	1
+	.byte	108
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	108
+	.word	.L70-.L66,.L276-.L66
+	.half	1
+	.byte	108
+	.word	.L68-.L66,.L277-.L66
+	.half	1
+	.byte	108
+	.word	.L274-.L66,.L26-.L66
+	.half	1
+	.byte	108
+	.word	0,0
+.L207:
+	.word	-1,.L66,0,.L255-.L66
+	.half	1
+	.byte	101
+	.word	.L74-.L66,.L151-.L66
+	.half	1
+	.byte	109
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	109
+	.word	.L262-.L66,.L260-.L66
+	.half	1
+	.byte	109
+	.word	.L263-.L66,.L156-.L66
+	.half	1
+	.byte	109
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	109
+	.word	.L70-.L66,.L161-.L66
+	.half	1
+	.byte	109
+	.word	.L214-.L66,.L270-.L66
+	.half	1
+	.byte	109
+	.word	.L23-.L66,.L28-.L66
+	.half	1
+	.byte	101
+	.word	.L271-.L66,.L272-.L66
+	.half	1
+	.byte	109
+	.word	.L30-.L66,.L273-.L66
+	.half	1
+	.byte	109
+	.word	.L70-.L66,.L276-.L66
+	.half	1
+	.byte	109
+	.word	.L68-.L66,.L277-.L66
+	.half	1
+	.byte	109
+	.word	.L274-.L66,.L203-.L66
+	.half	1
+	.byte	109
+	.word	.L22-.L66,.L26-.L66
+	.half	1
+	.byte	101
+	.word	0,0
+.L219:
+	.word	-1,.L66,.L266-.L66,.L146-.L66
+	.half	1
+	.byte	81
+	.word	.L70-.L66,.L161-.L66
+	.half	1
+	.byte	81
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	81
+	.word	.L267-.L66,.L23-.L66
+	.half	1
+	.byte	81
+	.word	0,0
+.L229:
+	.word	-1,.L66,.L266-.L66,.L146-.L66
+	.half	1
+	.byte	81
+	.word	.L70-.L66,.L276-.L66
+	.half	1
+	.byte	81
+	.word	.L68-.L66,.L277-.L66
+	.half	1
+	.byte	81
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	81
+	.word	.L274-.L66,.L18-.L66
+	.half	1
+	.byte	81
+	.word	0,0
+.L218:
+	.word	-1,.L66,.L265-.L66,.L146-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L267-.L66,.L268-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L70-.L66,.L269-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L228:
+	.word	-1,.L66,.L265-.L66,.L146-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L274-.L66,.L275-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	.L70-.L66,.L269-.L66
+	.half	5
+	.byte	144,32,157,32,0
+	.word	0,0
+.L205:
+	.word	-1,.L66,0,.L256-.L66
+	.half	1
+	.byte	85
+	.word	.L74-.L66,.L151-.L66
+	.half	1
+	.byte	88
+	.word	.L68-.L66,.L166-.L66
+	.half	1
+	.byte	88
+	.word	.L258-.L66,.L260-.L66
+	.half	1
+	.byte	88
+	.word	.L263-.L66,.L156-.L66
+	.half	1
+	.byte	88
+	.word	.L76-.L66,.L146-.L66
+	.half	1
+	.byte	88
+	.word	.L70-.L66,.L161-.L66
+	.half	1
+	.byte	88
+	.word	.L214-.L66,.L28-.L66
+	.half	1
+	.byte	88
+	.word	.L23-.L66,.L28-.L66
+	.half	1
+	.byte	85
+	.word	.L22-.L66,.L26-.L66
+	.half	1
+	.byte	88
+	.word	.L22-.L66,.L26-.L66
+	.half	1
+	.byte	85
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getDTCSupportedDtc')
+	.sect	'.debug_loc'
+.L190:
+	.word	-1,.L64,.L252-.L64,.L253-.L64
+	.half	1
+	.byte	95
+	.word	0,0
+.L188:
+	.word	-1,.L64,.L248-.L64,.L141-.L64
+	.half	1
+	.byte	82
+	.word	0,.L251-.L64
+	.half	1
+	.byte	82
+	.word	.L15-.L64,.L185-.L64
+	.half	1
+	.byte	82
+	.word	0,0
+.L63:
+	.word	-1,.L64,0,.L185-.L64
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L186:
+	.word	-1,.L64,.L248-.L64,.L141-.L64
+	.half	1
+	.byte	100
+	.word	0,.L185-.L64
+	.half	1
+	.byte	100
+	.word	0,0
+.L187:
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('getStatusByDtcCode')
+	.sect	'.debug_loc'
+.L193:
+	.word	-1,.L54,.L56-.L54,.L141-.L54
+	.half	1
+	.byte	84
+	.word	0,.L192-.L54
+	.half	1
+	.byte	84
+	.word	0,0
+.L53:
+	.word	-1,.L54,0,.L192-.L54
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L199:
+	.word	0,0
+.L194:
+	.word	-1,.L54,.L56-.L54,.L141-.L54
+	.half	1
+	.byte	82
+	.word	.L196-.L54,.L197-.L54
+	.half	1
+	.byte	82
+	.word	.L3-.L54,.L192-.L54
+	.half	1
+	.byte	82
+	.word	0,0
+	.sdecl	'.debug_loc',debug,cluster('isTestPeroidTimeOut')
+	.sect	'.debug_loc'
+.L79:
+	.word	-1,.L80,0,.L244-.L80
+	.half	2
+	.byte	138,0
+	.word	0,0
+.L245:
+	.word	-1,.L80,0,.L244-.L80
+	.half	1
+	.byte	84
+	.word	0,0
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L447:
+	.word	48
+	.word	-1
+	.byte	3,0,2,1,27,12,26,0,8,27,8,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36,8,37,8,38
+	.byte	8,39
+	.sdecl	'.debug_frame',debug,cluster('dtcSaveSanpData')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L447,.L52,.L242-.L52
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('getStatusByDtcCode')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L447,.L54,.L192-.L54
+	.byte	8,19,8,20,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('IsFaultConfirmed')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L447,.L58,.L200-.L58
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('getDTCCountByStatusMask')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L447,.L60,.L174-.L60
+	.byte	8,19,8,20,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('getDTCByStatusMask')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L447,.L62,.L179-.L62
+	.byte	8,19,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('getDTCSupportedDtc')
+	.sect	'.debug_frame'
+	.word	20
+	.word	.L447,.L64,.L185-.L64
+	.byte	8,19,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('getDTCSanpData')
+	.sect	'.debug_frame'
+	.word	52
+	.word	.L447,.L66,.L203-.L66
+	.byte	4
+	.word	(.L254-.L66)/2
+	.byte	19,32,22,26,3,19,138,32,4
+	.word	(.L31-.L254)/2
+	.byte	19,0,8,26,19,32,22,26,3,19,138,32,4
+	.word	(.L203-.L31)/2
+	.byte	19,0,8,26,0
+	.sdecl	'.debug_frame',debug,cluster('clearDTCByGroup')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L447,.L78,.L230-.L78
+	.byte	8,19,8,20,8,21,8,22,8,23,0,0
+	.sdecl	'.debug_frame',debug,cluster('isTestPeroidTimeOut')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L447,.L80,.L244-.L80
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('dtcTestMainProc')
+	.sect	'.debug_frame'
+	.word	12
+	.word	.L447,.L82,.L234-.L82
+	.sdecl	'.debug_frame',debug
+	.sect	'.debug_frame'
+.L448:
+	.word	52
+	.word	-1
+	.byte	3,0,2,1,40,12,26,0,9,40,27,155,0,7,26,8,28,8,29,8,30,8,31,8,34,8,35,8,32,8,33,8,16,8,17,8,24,8,25,8,36
+	.byte	8,37,8,38,8,39,0
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_3')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L448,.L56,.L141-.L56
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_8')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L448,.L68,.L166-.L68
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_7')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L448,.L70,.L161-.L70
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_6')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L448,.L72,.L156-.L72
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_5')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L448,.L74,.L151-.L74
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+	.sdecl	'.debug_frame',debug,cluster('.cocofun_4')
+	.sect	'.debug_frame'
+	.word	24
+	.word	.L448,.L76,.L146-.L76
+	.byte	8,18,8,19,8,20,8,21,8,22,8,23
+
+
+	; Module end
